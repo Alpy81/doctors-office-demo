@@ -127,17 +127,28 @@ export default function Vita() {
                   </div>
                 </div>
                 <div className="team-page-card__body">
+                  <h3 className="team-page-card__name">Nawel Chiali</h3>
                   <span className="team-page-card__role">
                     Diabetesberaterin DDG
                   </span>
-                  <h3 className="team-page-card__name">Nawel Chiali</h3>
                   <span className="team-page-card__extra-title">
                     Akademischer Hintergrund
                   </span>
                   <div className="team-page-card__extra-list">
-                    <span>Master Science Ernährungswissenschaften</span>
-                    <span>Master Gesundheitswissenschaften</span>
-                    <span>Bachelor Biologie (Zellbiologie und Genetik)</span>
+                    <span>
+                      Master Science Ernährungswissenschaften - Schwerpunkt:
+                      Ernährungsphysiologie und Gesundheit
+                    </span>
+                    <br />
+                    <span>
+                      Master Gesundheitswissenschaften - Schwerpunkt:
+                      Humanpathologie
+                    </span>
+                    <br />
+                    <span>
+                      Biologie (Bachelor Niveau) - Schwerpunkt: Zellbiologie und
+                      genetik
+                    </span>
                   </div>
                 </div>
               </div>
@@ -150,11 +161,12 @@ export default function Vita() {
                   </div>
                 </div>
                 <div className="team-page-card__body">
-                  <span className="team-page-card__role">Diabetesberatung</span>
-                  <h3 className="team-page-card__name">Wir wachsen weiter</h3>
-                  <span className="team-page-card__vacant-badge">
-                    <UserPlus size={14} />
-                    Verstärkung gesucht
+                  <h3 className="team-page-card__name">Christine Simon</h3>
+                  <span className="team-page-card__role">
+                    Diabetesberatung DDG
+                  </span>
+                  <span className="team-page-card__extra-title">
+                    Medizinische Fachangestellte (MFA)
                   </span>
                 </div>
               </div>
