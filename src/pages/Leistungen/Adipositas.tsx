@@ -44,7 +44,7 @@ const weitereLeistungen = [
   { label: "Arterielle Hypertonie", path: "/leistungen/hypertonie" },
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
   { label: "DMP-Programme", path: "/leistungen/dmp" },
-  { label: "Schulungen & Ernährungsberatung", path: "/leistungen/schulungen" },
+  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
   { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
 ];

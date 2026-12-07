@@ -138,12 +138,33 @@ const dmpCOPD = [
   },
 ];
 
+const dmpHerzinsuffizienz = [
+  {
+    icon: <Heart size={20} />,
+    text: "Regelmäßige ärztliche Verlaufskontrollen und Überwachung der Herzfunktion",
+  },
+  { icon: <Pill size={20} />, text: "Optimierung der medikamentösen Therapie" },
+  {
+    icon: <Stethoscope size={20} />,
+    text: "Kontrolle von Blutdruck, Puls und Körpergewicht",
+  },
+  {
+    icon: <Salad size={20} />,
+    text: "Beratung zu herzgesunder Ernährung, Bewegung und Alltagsgestaltung",
+  },
+  {
+    icon: <BookOpen size={20} />,
+    text: "Strukturierte Patientenschulungen zur Stärkung des Selbstmanagements und zum Erkennen von Warnzeichen",
+  },
+  {
+    icon: <Users size={20} />,
+    text: "Enge Zusammenarbeit mit kardiologischen Fachärzten",
+  },
+];
+
 const weitereLeistungen = [
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
-  {
-    label: "Schulungen & Ernährungsberatung",
-    path: "/leistungen/schulungen-diabetes",
-  },
+  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
   { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
   { label: "Arterielle Hypertonie", path: "/leistungen/hypertonie" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
@@ -199,7 +220,7 @@ export default function DMP() {
                 an: <br />
                 Diabetes mellitus Typ 1, Diabetes mellitus Typ 2, Koronare
                 Herzkrankheit (KHK), <br />
-                Asthma bronchiale und COPD.
+                Chronische Herzinsuffizienz, Asthma bronchiale und COPD.
               </p>
 
               {/* DMP Typ 1 */}
@@ -255,21 +276,22 @@ export default function DMP() {
                 </div>
               </div>
 
-              {/* DMP Asthma */}
+              {/* DMP Chronische Herzinsuffizienz */}
               <div>
                 <h2 className="leistung-content__section-title">
-                  DMP Asthma bronchiale
+                  DMP Chronische Herzinsuffizienz
                 </h2>
                 <p className="leistung-content__intro">
-                  Das Disease-Management-Programm (DMP) Asthma bronchiale
-                  unterstützt Menschen mit chronischem Asthma durch eine
-                  leitliniengerechte, langfristige und individuell abgestimmte
-                  Betreuung. Ziel ist es, Beschwerden zu reduzieren, die
-                  Lungenfunktion zu erhalten und die Lebensqualität nachhaltig
-                  zu verbessern.
+                  Das Disease-Management-Programm (DMP) Chronische
+                  Herzinsuffizienz begleitet Patientinnen und Patienten mit
+                  chronischer Herzschwäche durch eine strukturierte,
+                  leitliniengerechte und individuell abgestimmte Betreuung. Ziel
+                  ist es, Beschwerden zu lindern, einer Verschlechterung der
+                  Erkrankung vorzubeugen, Krankenhausaufenthalte zu vermeiden
+                  und die Lebensqualität nachhaltig zu verbessern.
                 </p>
                 <div className="leistung-list">
-                  {dmpAsthma.map((item, i) => (
+                  {dmpHerzinsuffizienz.map((item, i) => (
                     <div className="leistung-list__item" key={i}>
                       <div className="leistung-list__icon">{item.icon}</div>
                       <span className="leistung-list__text">{item.text}</span>
@@ -291,6 +313,29 @@ export default function DMP() {
                 </p>
                 <div className="leistung-list">
                   {dmpCOPD.map((item, i) => (
+                    <div className="leistung-list__item" key={i}>
+                      <div className="leistung-list__icon">{item.icon}</div>
+                      <span className="leistung-list__text">{item.text}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* DMP Asthma */}
+              <div>
+                <h2 className="leistung-content__section-title">
+                  DMP Asthma bronchiale
+                </h2>
+                <p className="leistung-content__intro">
+                  Das Disease-Management-Programm (DMP) Asthma bronchiale
+                  unterstützt Menschen mit chronischem Asthma durch eine
+                  leitliniengerechte, langfristige und individuell abgestimmte
+                  Betreuung. Ziel ist es, Beschwerden zu reduzieren, die
+                  Lungenfunktion zu erhalten und die Lebensqualität nachhaltig
+                  zu verbessern.
+                </p>
+                <div className="leistung-list">
+                  {dmpAsthma.map((item, i) => (
                     <div className="leistung-list__item" key={i}>
                       <div className="leistung-list__icon">{item.icon}</div>
                       <span className="leistung-list__text">{item.text}</span>

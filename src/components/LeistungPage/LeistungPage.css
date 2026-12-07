@@ -248,6 +248,12 @@
   justify-content: flex-end;
 }
 
+.leistung-sidebar--top {
+  justify-content: flex-start;
+  height: auto;
+  margin-top: 15.5rem;
+}
+
 .leistung-sidebar__card {
   background: var(--color-white);
   border-radius: var(--radius-lg);
@@ -495,6 +501,10 @@
 
   .leistung-main__inner {
     grid-template-columns: 1fr;
+  }
+
+  .leistung-sidebar--top {
+    margin-top: 0;
   }
 
   .leistung-content__section-title {

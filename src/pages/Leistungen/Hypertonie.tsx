@@ -43,7 +43,7 @@ const weitereLeistungen = [
   { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
   { label: "DMP-Programme", path: "/leistungen/dmp" },
-  { label: "Schulungen & Ernährungsberatung", path: "/leistungen/schulungen" },
+  { label: "Hypertonie-Schulungen", path: "/leistungen/schulungen-hypertonie" },
   { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
 ];

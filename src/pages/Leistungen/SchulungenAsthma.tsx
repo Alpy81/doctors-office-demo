@@ -124,7 +124,7 @@ export default function SchulungenAsthma() {
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar">
+            <aside className="leistung-sidebar leistung-sidebar--top">
               {/* Weitere Leistungen */}
               <div className="leistung-sidebar__card">
                 <h3 className="leistung-sidebar__title">Weitere Leistungen</h3>
