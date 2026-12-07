@@ -1,6 +1,22 @@
 import { NavLink } from "react-router-dom";
-import { Users, ChevronRight, User, UserPlus } from "lucide-react";
+import { Users, ChevronRight, User, GraduationCap } from "lucide-react";
 import "./Vita.css";
+
+// Akademische Abschlüsse Nawel Chiali
+const abschluesse = [
+  {
+    title: "Master Science Ernährungswissenschaften",
+    focus: "Schwerpunkt: Ernährungsphysiologie und Gesundheit",
+  },
+  {
+    title: "Master Gesundheitswissenschaften",
+    focus: "Schwerpunkt: Humanpathologie",
+  },
+  {
+    title: "Biologie (Bachelor Niveau)",
+    focus: "Schwerpunkt: Zellbiologie und Genetik",
+  },
+];
 
 export default function Vita() {
   return (
@@ -50,7 +66,7 @@ export default function Vita() {
                   Arzt und Praxisinhaber
                 </span>
                 <h2 className="team-page-doctor__name">
-                  Heur Docteur en Médecine/Univ. Oran Fayçal Chadli
+                  Herr Docteur en Médecine/Univ. Oran Fayçal Chadli
                 </h2>
                 <div className="team-page-doctor__tags">
                   <span className="team-page-doctor__tag">
@@ -134,30 +150,32 @@ export default function Vita() {
                   <span className="team-page-card__extra-title">
                     Akademischer Hintergrund
                   </span>
-                  <div className="team-page-card__extra-list">
-                    <span>
-                      Master Science Ernährungswissenschaften - Schwerpunkt:
-                      Ernährungsphysiologie und Gesundheit
-                    </span>
-                    <br />
-                    <span>
-                      Master Gesundheitswissenschaften - Schwerpunkt:
-                      Humanpathologie
-                    </span>
-                    <br />
-                    <span>
-                      Biologie (Bachelor Niveau) - Schwerpunkt: Zellbiologie und
-                      genetik
-                    </span>
-                  </div>
+                  {/* Abschlüsse */}
+                  <ul className="team-page-card__degrees">
+                    {abschluesse.map((a) => (
+                      <li className="team-page-card__degree" key={a.title}>
+                        <div className="team-page-card__degree-icon">
+                          <GraduationCap size={16} />
+                        </div>
+                        <div className="team-page-card__degree-text">
+                          <span className="team-page-card__degree-title">
+                            {a.title}
+                          </span>
+                          <span className="team-page-card__degree-focus">
+                            {a.focus}
+                          </span>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </div>
 
-              {/* Platzhalter — offene Stelle */}
-              <div className="team-page-card team-page-card--vacant">
+              {/* Christine Simon */}
+              <div className="team-page-card">
                 <div className="team-page-card__image">
                   <div className="team-page-card__image-placeholder">
-                    <UserPlus size={32} />
+                    <User size={32} />
                   </div>
                 </div>
                 <div className="team-page-card__body">
@@ -165,9 +183,9 @@ export default function Vita() {
                   <span className="team-page-card__role">
                     Diabetesberatung DDG
                   </span>
-                  <span className="team-page-card__extra-title">
+                  <p className="team-page-card__extra">
                     Medizinische Fachangestellte (MFA)
-                  </span>
+                  </p>
                 </div>
               </div>
             </div>

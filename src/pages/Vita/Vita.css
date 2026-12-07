@@ -269,6 +269,26 @@
   gap: var(--space-lg);
 }
 
+/* Beratung und Schulung: quer gestaltete Kacheln (Bild links, Text rechts) */
+.team-page-grid--two {
+  grid-template-columns: minmax(0, 760px);
+  grid-auto-rows: 1fr; /* beide Kacheln immer gleich hoch */
+  justify-content: center;
+}
+
+.team-page-grid--two .team-page-card {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  align-items: stretch;
+}
+
+/* Bildfläche: volle Kachelhöhe, mindestens so hoch wie 4:3 bei 320px Breite */
+.team-page-grid--two .team-page-card__image {
+  aspect-ratio: auto;
+  align-self: stretch;
+  min-height: 240px;
+}
+
 .team-page-card {
   background: var(--color-white);
   border-radius: var(--radius-lg);
@@ -374,6 +394,53 @@
   background: var(--color-secondary);
 }
 
+/* ── Akademische Abschlüsse ── */
+.team-page-card__degrees {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  width: 100%;
+  margin-top: var(--space-xs);
+  text-align: left;
+}
+
+.team-page-card__degree {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.team-page-card__degree-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(74, 184, 216, 0.15);
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-page-card__degree-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.team-page-card__degree-title {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: 1.4;
+}
+
+.team-page-card__degree-focus {
+  font-size: var(--fs-xs);
+  color: var(--color-text-light);
+  line-height: 1.5;
+}
+
 /* ── Vacant / Search Card ── */
 .team-page-card--vacant {
   border: 2px dashed rgba(74, 184, 216, 0.35);
@@ -453,7 +520,7 @@
   }
 
   .team-page-grid--two {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: minmax(0, 760px);
   }
 
   .team-page-card__body {
@@ -478,5 +545,10 @@
     grid-template-columns: 1fr;
     max-width: 400px;
     margin-inline: auto;
+  }
+
+  /* Beratung und Schulung: auf dem Smartphone wieder hochkant */
+  .team-page-grid--two .team-page-card {
+    grid-template-columns: 1fr;
   }
 }
