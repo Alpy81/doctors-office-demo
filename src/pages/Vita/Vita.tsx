@@ -1,5 +1,15 @@
 import { NavLink } from "react-router-dom";
-import { Users, ChevronRight, User, GraduationCap } from "lucide-react";
+import {
+  Users,
+  ChevronRight,
+  User,
+  GraduationCap,
+  Stethoscope,
+  Droplets,
+  HeartPulse,
+  Scale,
+  Ambulance,
+} from "lucide-react";
 import "./Vita.css";
 
 // Akademische Abschlüsse Nawel Chiali
@@ -16,6 +26,15 @@ const abschluesse = [
     title: "Biologie (Bachelor Niveau)",
     focus: "Schwerpunkt: Zellbiologie und Genetik",
   },
+];
+
+// Qualifikationen Dr. Chadli
+const qualifikationen = [
+  { icon: <Stethoscope size={16} />, text: "Facharzt für Innere Medizin" },
+  { icon: <Droplets size={16} />, text: "Diabetologe DDG/LAKH" },
+  { icon: <HeartPulse size={16} />, text: "Hypertensiologe DHL" },
+  { icon: <Scale size={16} />, text: "Adiposiologe DAG/DDG" },
+  { icon: <Ambulance size={16} />, text: "Notarzt" },
 ];
 
 export default function Vita() {
@@ -68,21 +87,18 @@ export default function Vita() {
                 <h2 className="team-page-doctor__name">
                   Herr Docteur en Médecine/Univ. Oran Fayçal Chadli
                 </h2>
-                <div className="team-page-doctor__tags">
-                  <span className="team-page-doctor__tag">
-                    Facharzt für Innere Medizin
-                  </span>
-                  <span className="team-page-doctor__tag">
-                    Diabetologe DDG/LAKH
-                  </span>
-                  <span className="team-page-doctor__tag">
-                    Hypertensiologe DHL
-                  </span>
-                  <span className="team-page-doctor__tag">
-                    Adiposiologe DAG/DDG
-                  </span>
-                  <span className="team-page-doctor__tag">Notarzt</span>
-                </div>
+                <ul className="team-page-doctor__qualis">
+                  {qualifikationen.map((q) => (
+                    <li className="team-page-doctor__quali" key={q.text}>
+                      <div className="team-page-doctor__quali-icon">
+                        {q.icon}
+                      </div>
+                      <span className="team-page-doctor__quali-text">
+                        {q.text}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
           </div>

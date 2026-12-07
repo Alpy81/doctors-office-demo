@@ -197,7 +197,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: auto; /* Bildfläche füllt die volle Kachelhöhe */
 }
 
 .team-page-doctor__image-placeholder {
@@ -258,6 +258,47 @@
   font-size: var(--fs-xs);
   color: var(--color-primary);
   font-weight: 500;
+}
+
+/* ── Qualifikationen Dr. Chadli ── */
+.team-page-doctor__quali-title {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-top: var(--space-xs);
+}
+
+.team-page-doctor__qualis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm) var(--space-lg);
+  margin-top: var(--space-md);
+  text-align: left;
+}
+
+.team-page-doctor__quali {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.team-page-doctor__quali-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(74, 184, 216, 0.15);
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-page-doctor__quali-text {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: 1.4;
 }
 
 /* ── Team Grid ── */
@@ -545,6 +586,10 @@
     grid-template-columns: 1fr;
     max-width: 400px;
     margin-inline: auto;
+  }
+
+  .team-page-doctor__qualis {
+    grid-template-columns: 1fr;
   }
 
   /* Beratung und Schulung: auf dem Smartphone wieder hochkant */
