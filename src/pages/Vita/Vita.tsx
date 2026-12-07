@@ -31,7 +31,7 @@ const abschluesse = [
 // Qualifikationen Dr. Chadli
 const qualifikationen = [
   { icon: <Stethoscope size={16} />, text: "Facharzt für Innere Medizin" },
-  { icon: <Droplets size={16} />, text: "Diabetologe DDG/LAKH" },
+  { icon: <Droplets size={16} />, text: "Diabetologe DDG/LÄKH" },
   { icon: <HeartPulse size={16} />, text: "Hypertensiologe DHL" },
   { icon: <Weight size={16} />, text: "Adiposiologe DAG/DDG" },
   { icon: <Ambulance size={16} />, text: "Notarzt" },
