@@ -164,7 +164,7 @@ export default function Vita() {
                     Diabetesberaterin DDG
                   </span>
                   <span className="team-page-card__extra-title">
-                    Akademischer Hintergrund
+                    Akademischer Hintergrund:
                   </span>
                   {/* Abschlüsse */}
                   <ul className="team-page-card__degrees">

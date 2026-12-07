@@ -401,7 +401,7 @@
 }
 
 .team-page-card__extra-title {
-  font-size: var(--fs-xs);
+  font-size: var(--fs-sm);
   font-weight: 600;
   color: var(--color-primary);
   margin-top: 8px;
@@ -470,7 +470,7 @@
 }
 
 .team-page-card__degree-title {
-  font-size: var(--fs-sm);
+  font-size: var(--fs-xs);
   font-weight: 600;
   color: var(--color-primary);
   line-height: 1.4;
