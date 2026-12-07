@@ -24,6 +24,7 @@ import Karriere from "./pages/Karriere/Karriere";
 import SchulungenDiabetes from "./pages/Leistungen/SchulungenDiabetes";
 import SchulungenHypertonie from "./pages/Leistungen/SchulungenHypertonie";
 import SchulungenAsthma from "./pages/Leistungen/SchulungenAsthma";
+import SchulungenHerzinsuffizienz from "./pages/Leistungen/SchulungenHerzinsuffizienz";
 import Bewerbung from "./pages/Karriere/Bewerbung";
 import AGB from "./pages/Legal/AGB";
 import Datenschutz from "./pages/Legal/Datenschutz";
@@ -81,6 +82,10 @@ function App() {
         <Route
           path="/leistungen/schulungen-asthma"
           element={<SchulungenAsthma />}
+        />
+        <Route
+          path="/leistungen/schulungen-herzinsuffizienz"
+          element={<SchulungenHerzinsuffizienz />}
         />
         <Route path="/leistungen/vorsorge" element={<Vorsorge />} />
         <Route path="/leistungen/impfungen" element={<Impfungen />} />
