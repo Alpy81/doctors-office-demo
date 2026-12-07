@@ -18,12 +18,15 @@ const leistungen = [
     label: "Psychosomatische Grundversorgung",
     path: "/leistungen/psychosomatik",
   },
-  { label: "Adipositas-Therapie & Hypertonie", path: "/leistungen/adipositas" },
+  { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
+  { label: "Arterielle Hypertonie", path: "/leistungen/hypertonie" },
   { label: "IGeL-Leistungen", path: "/leistungen/igel" },
 ];
 
 const diabetologie = [
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
+  { label: "DMP-Programme", path: "/leistungen/dmp" },
+  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
 ];
 const schulungen = [
   { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
@@ -139,11 +142,12 @@ export default function Navbar() {
           <NavLink to="/vita" className="navbar__link">
             Team
           </NavLink>
-          <NavLink to="/kontakt" className="navbar__link">
-            Kontakt
-          </NavLink>
+          {/* Karriere links neben Kontakt */}
           <NavLink to="/karriere" className="navbar__link">
             Karriere
+          </NavLink>
+          <NavLink to="/kontakt" className="navbar__link">
+            Kontakt
           </NavLink>
         </nav>
         {/* CTA */}
@@ -152,7 +156,7 @@ export default function Navbar() {
             Termin vereinbaren
           </NavLink>
         )}
-        ‚{/* Burger */}
+        {/* Burger */}
         <button
           className={`navbar__burger ${mobileOpen ? "open" : ""}`}
           onClick={() => setMobileOpen(!mobileOpen)}
@@ -288,19 +292,20 @@ export default function Navbar() {
           Team
         </NavLink>
         <NavLink
-          to="/kontakt"
-          className="navbar__mobile-link"
-          onClick={closeMobile}
-        >
-          Kontakt
-        </NavLink>
-        <NavLink
           to="/karriere"
           className="navbar__mobile-link"
           onClick={closeMobile}
         >
           Karriere
         </NavLink>
+        <NavLink
+          to="/kontakt"
+          className="navbar__mobile-link"
+          onClick={closeMobile}
+        >
+          Kontakt
+        </NavLink>
+
         <NavLink
           to="/kontakt"
           className="navbar__mobile-cta"

@@ -95,6 +95,7 @@
 .navbar__nav {
   display: flex;
   align-items: center;
+  margin-inline: auto;
   gap: clamp(1rem, 2.5vw, 2.5rem);
   overflow: visible;
 }

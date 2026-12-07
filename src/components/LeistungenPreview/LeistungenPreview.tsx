@@ -9,6 +9,7 @@ import {
   Brain,
   ClipboardList,
   Scale,
+  HeartPulse,
   Star,
   ArrowRight,
 } from "lucide-react";
@@ -74,9 +75,16 @@ const leistungen = [
   {
     icon: <Scale size={26} />,
     iconClass: "icon--teal",
-    title: "Adipositas & Hypertonie",
-    text: "Gewicht und Blutdruck im Griff — nachhaltige Therapiekonzepte für mehr Lebensqualität.",
+    title: "Adipositas-Therapie",
+    text: "Gewicht nachhaltig im Griff — individuelle Therapiekonzepte mit anerkannter Zusatzqualifikation.",
     path: "/leistungen/adipositas",
+  },
+  {
+    icon: <HeartPulse size={26} />,
+    iconClass: "icon--red",
+    title: "Arterielle Hypertonie",
+    text: "Blutdruck im Griff — moderne Diagnostik und individuelle Behandlung bei Bluthochdruck.",
+    path: "/leistungen/hypertonie",
   },
   {
     icon: <Star size={26} />,
@@ -109,7 +117,8 @@ export default function LeistungenPreview() {
             <NavLink
               key={item.path}
               to={item.path}
-              className="leistungen-preview__card">
+              className="leistungen-preview__card"
+            >
               <div className={`leistungen-preview__icon ${item.iconClass}`}>
                 {item.icon}
               </div>
@@ -126,7 +135,8 @@ export default function LeistungenPreview() {
         <div className="leistungen-preview__cta">
           <NavLink
             to="/leistungen/hausaerztlich"
-            className="leistungen-preview__cta-btn">
+            className="leistungen-preview__cta-btn"
+          >
             Alle Leistungen entdecken
             <ArrowRight size={18} />
           </NavLink>

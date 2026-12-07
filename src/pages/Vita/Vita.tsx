@@ -50,14 +50,14 @@ export default function Vita() {
                   Arzt und Praxisinhaber
                 </span>
                 <h2 className="team-page-doctor__name">
-                  Heur docteur en médecine Fayçal Chadli
+                  Heur Docteur en Médecine/Univ. Oran Fayçal Chadli
                 </h2>
                 <div className="team-page-doctor__tags">
                   <span className="team-page-doctor__tag">
                     Facharzt für Innere Medizin
                   </span>
                   <span className="team-page-doctor__tag">
-                    Diabetologe DDG/LAK
+                    Diabetologe DDG/LAKH
                   </span>
                   <span className="team-page-doctor__tag">
                     Hypertensiologe DHL
@@ -66,6 +66,27 @@ export default function Vita() {
                     Adiposiologe DAG/DDG
                   </span>
                   <span className="team-page-doctor__tag">Notarzt</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* ── Praxismanagement ── */}
+          <div className="team-page-section">
+            <span className="team-page-eyebrow">Ärztliches Team</span>
+
+            <div className="team-page-grid team-page-grid--one">
+              <div className="team-page-card">
+                <div className="team-page-card__image">
+                  <div className="team-page-card__image-placeholder">
+                    <User size={32} />
+                  </div>
+                </div>
+                <div className="team-page-card__body">
+                  <h3 className="team-page-card__name">Rami Srour</h3>
+                  <span className="team-page-card__role">
+                    Arzt in Weiterbildung
+                  </span>
                 </div>
               </div>
             </div>
@@ -158,9 +179,6 @@ export default function Vita() {
                   <span className="team-page-card__role">
                     Medizinische Fachangestellte (in Ausbildung)
                   </span>
-                  <p className="team-page-card__extra">
-                    Stellvertretende Teamleitung Medizinische Fachangestellte
-                  </p>
                 </div>
               </div>
 
@@ -171,7 +189,7 @@ export default function Vita() {
                   </div>
                 </div>
                 <div className="team-page-card__body">
-                  <h3 className="team-page-card__name">Karolina Paula</h3>
+                  <h3 className="team-page-card__name">Karolina Strazebski</h3>
                   <span className="team-page-card__role">
                     Medizinische Fachangestellte
                   </span>
@@ -190,6 +208,20 @@ export default function Vita() {
                     Medizinische Fachangestellte
                   </span>
                   <p className="team-page-card__extra">Derzeit in Elternzeit</p>
+                </div>
+              </div>
+
+              <div className="team-page-card">
+                <div className="team-page-card__image">
+                  <div className="team-page-card__image-placeholder">
+                    <User size={32} />
+                  </div>
+                </div>
+                <div className="team-page-card__body">
+                  <h3 className="team-page-card__name">Diba Zeyrek</h3>
+                  <span className="team-page-card__role">
+                    Medizinische Fachangestellte
+                  </span>
                 </div>
               </div>
             </div>

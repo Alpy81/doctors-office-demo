@@ -15,6 +15,7 @@ import Impfungen from "./pages/Leistungen/Impfungen";
 import Psychosomatik from "./pages/Leistungen/Psychosomatik";
 import DMP from "./pages/Leistungen/DMP";
 import Adipositas from "./pages/Leistungen/Adipositas";
+import Hypertonie from "./pages/Leistungen/Hypertonie";
 import IGeL from "./pages/Leistungen/IGeL";
 import Vita from "./pages/Vita/Vita";
 import Praxis from "./pages/Praxis/Praxis";
@@ -86,6 +87,7 @@ function App() {
         <Route path="/leistungen/psychosomatik" element={<Psychosomatik />} />
         <Route path="/leistungen/dmp" element={<DMP />} />
         <Route path="/leistungen/adipositas" element={<Adipositas />} />
+        <Route path="/leistungen/hypertonie" element={<Hypertonie />} />
         <Route path="/leistungen/igel" element={<IGeL />} />
         <Route path="/vita" element={<Vita />} />
         <Route path="/praxis" element={<Praxis />} />

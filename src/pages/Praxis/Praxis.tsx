@@ -83,10 +83,9 @@ export default function Praxis() {
             Willkommen in der Praxis Chadli in Frankfurt-Fechenheim
           </h1>
           <p className="praxis-hero__subtitle">
-            Wir verbinden moderne internistische Medizin mit persönlicher und
-            vertrauensvoller Betreuung. Unser Ziel ist es, Patientinnen und
-            Patienten in jeder Lebensphase kompetent, verständlich und
-            langfristig zu begleiten.
+            Willkommen in der Praxis Chadli in Frankfurt-Fechenehim. Wir sind
+            eine hausärztlich-internistische und diabetologische
+            Schwerpunktpraxis.
           </p>
         </div>
       </section>

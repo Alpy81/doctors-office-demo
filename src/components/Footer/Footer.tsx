@@ -11,7 +11,8 @@ const leistungen = [
   { label: "Impfungen", path: "/leistungen/impfungen" },
   { label: "Psychosomatik", path: "/leistungen/psychosomatik" },
   { label: "DMP-Programme", path: "/leistungen/dmp" },
-  { label: "Adipositas & Hypertonie", path: "/leistungen/adipositas" },
+  { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
+  { label: "Arterielle Hypertonie", path: "/leistungen/hypertonie" },
   { label: "IGeL-Leistungen", path: "/leistungen/igel" },
 ];
 
@@ -66,7 +67,8 @@ export default function Footer() {
                 <NavLink
                   key={item.path}
                   to={item.path}
-                  className="footer__col-link">
+                  className="footer__col-link"
+                >
                   {item.label}
                 </NavLink>
               ))}
@@ -81,7 +83,8 @@ export default function Footer() {
                 <NavLink
                   key={item.path}
                   to={item.path}
-                  className="footer__col-link">
+                  className="footer__col-link"
+                >
                   {item.label}
                 </NavLink>
               ))}
@@ -100,7 +103,8 @@ export default function Footer() {
               <NavLink
                 key={item.path}
                 to={item.path}
-                className="footer__bottom-link">
+                className="footer__bottom-link"
+              >
                 {item.label}
               </NavLink>
             ))}

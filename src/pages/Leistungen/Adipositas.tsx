@@ -7,10 +7,8 @@ import {
   Salad,
   ClipboardList,
   TrendingDown,
-  Stethoscope,
   ArrowRight,
   ChevronRight,
-  BarChart2,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
@@ -42,34 +40,8 @@ const adipositas = [
   },
 ];
 
-const hypertonie = [
-  {
-    icon: <BarChart2 size={20} />,
-    text: "Diagnostik und Klassifizierung des Bluthochdrucks — Ursachenabklärung und Risikobewertung",
-  },
-  {
-    icon: <Activity size={20} />,
-    text: "Langzeit-Blutdruckmessung (24-Stunden-ABDM) zur präzisen Verlaufskontrolle",
-  },
-  {
-    icon: <Stethoscope size={20} />,
-    text: "Individuelle medikamentöse Therapie und regelmäßige Anpassung der Behandlung",
-  },
-  {
-    icon: <Salad size={20} />,
-    text: "Beratung zu blutdrucksenkenden Lebensstilfaktoren: Ernährung, Bewegung, Stressreduktion",
-  },
-  {
-    icon: <Scale size={20} />,
-    text: "Gewichtsmanagement als wichtiger Bestandteil der Blutdrucktherapie",
-  },
-  {
-    icon: <Heart size={20} />,
-    text: "Prävention von Folgeerkrankungen wie Herzinfarkt, Schlaganfall und Niereninsuffizienz",
-  },
-];
-
 const weitereLeistungen = [
+  { label: "Arterielle Hypertonie", path: "/leistungen/hypertonie" },
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
   { label: "DMP-Programme", path: "/leistungen/dmp" },
   { label: "Schulungen & Ernährungsberatung", path: "/leistungen/schulungen" },
@@ -83,7 +55,7 @@ export default function Adipositas() {
       {/* Hero */}
       <section className="leistung-hero">
         <div className="leistung-hero__bg">
-          <img src={behandlungsraum} alt="Adipositas & Hypertonie" />
+          <img src={behandlungsraum} alt="Adipositas-Therapie" />
         </div>
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
@@ -96,22 +68,18 @@ export default function Adipositas() {
             <ChevronRight size={14} />
             <span>Leistungen</span>
             <ChevronRight size={14} />
-            <span>Adipositas & Hypertonie</span>
+            <span>Adipositas-Therapie</span>
           </div>
           <div className="leistung-hero__tag">
             <Scale size={14} />
-            Gewicht & Blutdruck im Griff
+            Gewicht nachhaltig im Griff
           </div>
-          <h1 className="leistung-hero__title">
-            Adipositas-Therapie &<br />
-            Arterielle Hypertonie
-          </h1>
+          <h1 className="leistung-hero__title">Adipositas-Therapie</h1>
           <p className="leistung-hero__subtitle">
-            Übergewicht und Bluthochdruck gehören zu den häufigsten
-            Risikofaktoren für schwerwiegende Folgeerkrankungen. In unserer
-            Praxis begleiten wir Sie mit individuellen Therapiekonzepten,
-            moderner Diagnostik und nachhaltiger Unterstützung — für mehr
-            Gesundheit und Lebensqualität.
+            Übergewicht gehört zu den häufigsten Risikofaktoren für
+            schwerwiegende Folgeerkrankungen. In unserer Praxis begleiten wir
+            Sie mit individuellen Therapiekonzepten, moderner Diagnostik und
+            nachhaltiger Unterstützung — für mehr Gesundheit und Lebensqualität.
           </p>
         </div>
       </section>
@@ -134,7 +102,7 @@ export default function Adipositas() {
               {/* Adipositas */}
               <div>
                 <h2 className="leistung-content__section-title">
-                  Adipositas-Therapie
+                  Unsere Leistungen
                 </h2>
                 <div className="leistung-list">
                   {adipositas.map((item, i) => (
@@ -144,32 +112,17 @@ export default function Adipositas() {
                     </div>
                   ))}
                 </div>
-              </div>
 
-              {/* Hypertonie */}
-              <div>
-                <h2 className="leistung-content__section-title">
-                  Arterielle Hypertonie (Bluthochdruck)
-                </h2>
-                <div className="leistung-list">
-                  {hypertonie.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Hinweis-Banner zu Hypertonie-Schulungen */}
+                {/* Hinweis-Banner zu Hypertonie */}
                 <div className="leistung-hint">
                   <div className="leistung-hint__text">
                     <span className="leistung-hint__label">Passend dazu</span>
                     <span className="leistung-hint__title">
-                      Unsere Hypertonie-Schulungen
+                      Arterielle Hypertonie (Bluthochdruck)
                     </span>
                   </div>
                   <NavLink
-                    to="/leistungen/schulungen-hypertonie"
+                    to="/leistungen/hypertonie"
                     className="leistung-hint__btn"
                   >
                     Mehr erfahren
