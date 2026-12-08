@@ -107,7 +107,7 @@ export default function Adipositas() {
                 </p>
 
                 {/* Neuer Inhalt: Adipositas-Sprechstunde */}
-                <div>
+                <div style={{ marginTop: "3rem" }}>
                   <h2 className="leistung-content__section-title">
                     Der erste Termin
                   </h2>
@@ -119,7 +119,7 @@ export default function Adipositas() {
                   </p>
                 </div>
 
-                <div>
+                <div style={{ marginTop: "3rem" }}>
                   <h2 className="leistung-content__section-title">
                     Therapiemöglichkeiten
                   </h2>
@@ -140,7 +140,7 @@ export default function Adipositas() {
                   </p>
                 </div>
 
-                <div>
+                <div style={{ marginTop: "3rem" }}>
                   <h2 className="leistung-content__section-title">
                     BMI und Körperzusammensetzung
                   </h2>
@@ -155,7 +155,7 @@ export default function Adipositas() {
                 </div>
 
                 {/* Adipositas */}
-                <div>
+                <div style={{ marginTop: "3rem" }}>
                   <h2 className="leistung-content__section-title">
                     Unsere Leistungen
                   </h2>
