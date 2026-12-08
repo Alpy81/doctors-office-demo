@@ -248,12 +248,13 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
-  height: 100%;
-  justify-content: flex-end;
+  height: auto;
+  justify-content: flex-start;
 }
 
-.leistung-sidebar.leistung-sidebar--top {
-  justify-content: flex-start;
+/* Diabetologie: "Weitere Leistungen" etwas tiefer, neben die Schulungs-Kachel */
+.leistung-sidebar--offset .leistung-sidebar__card:last-child {
+  margin-top: 8rem;
 }
 
 /* Asthma-Seite: Sidebar auf Höhe der Schulungs-Kachel */
@@ -573,6 +574,10 @@
   .leistung-sidebar {
     height: auto;
     justify-content: flex-start;
+  }
+
+  .leistung-sidebar--offset .leistung-sidebar__card:last-child {
+    margin-top: 0;
   }
 
   .leistung-sidebar__spacer {

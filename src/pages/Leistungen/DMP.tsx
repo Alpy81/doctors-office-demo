@@ -367,7 +367,7 @@ export default function DMP() {
               <div className="leistung-sidebar__card leistung-sidebar__card--cta">
                 <h3 className="leistung-sidebar__title">Jetzt einschreiben</h3>
                 <p className="leistung-sidebar__text">
-                  Sprechen Sie uns an — wir prüfen gemeinsam, ob eine
+                  Sprechen Sie uns an — <br /> wir prüfen gemeinsam, ob eine
                   Einschreibung ins DMP für Sie sinnvoll ist.
                 </p>
                 <NavLink to="/kontakt" className="leistung-sidebar__btn">

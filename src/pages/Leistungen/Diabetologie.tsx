@@ -43,10 +43,6 @@ const schwerpunkte = [
     icon: <BookOpen size={20} />,
     text: "Schulungen: Praxisnahe Einzel- und Gruppenschulungen für Patienten und Angehörige zur Stärkung von Wissen und Handlungssicherheit",
   },
-  {
-    icon: <ClipboardList size={20} />,
-    text: "Diabetische Fußsprechstunde, regelmäßige Kontrollen, Führung des Diabetes-Passes sowie Teilnahme an DMP für Typ-1- und Typ-2-Diabetes",
-  },
 ];
 
 const checkups = [
@@ -125,10 +121,7 @@ const dmpTyp2 = [
 const weitereLeistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
   { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
-  {
-    label: "Schulungen & Ernährungsberatung",
-    path: "/leistungen/schulungen-diabetes",
-  },
+  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
   { label: "DMP-Programme", path: "/leistungen/dmp" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
 ];
@@ -260,7 +253,7 @@ export default function Diabetologie() {
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar">
+            <aside className="leistung-sidebar leistung-sidebar--offset">
               {/* CTA Card */}
               <div className="leistung-sidebar__card leistung-sidebar__card--cta">
                 <h3 className="leistung-sidebar__title">Termin vereinbaren</h3>
