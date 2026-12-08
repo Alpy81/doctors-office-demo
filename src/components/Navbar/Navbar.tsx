@@ -14,7 +14,7 @@ const leistungen = [
     label: "Vorsorge- & Check-up-Untersuchungen",
     path: "/leistungen/vorsorge",
   },
-  { label: "Impfungen", path: "/leistungen/impfungen" },
+  { label: "Impfungen & Reisemedizin", path: "/leistungen/impfungen" },
   {
     label: "Psychosomatische Grundversorgung",
     path: "/leistungen/psychosomatik",
