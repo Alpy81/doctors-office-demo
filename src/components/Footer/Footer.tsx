@@ -9,7 +9,7 @@ const leistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
   { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
-  { label: "Schulungen & Ernährungsberatung", path: "/leistungen/schulungen" },
+  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
   { label: "Impfungen", path: "/leistungen/impfungen" },
   { label: "Psychosomatik", path: "/leistungen/psychosomatik" },

@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
 import {
-  Scale,
+  Weight,
   Heart,
   Activity,
   Salad,
@@ -30,7 +30,7 @@ const hypertonie = [
     text: "Beratung zu blutdrucksenkenden Lebensstilfaktoren: Ernährung, Bewegung, Stressreduktion",
   },
   {
-    icon: <Scale size={20} />,
+    icon: <Weight size={20} />,
     text: "Gewichtsmanagement als wichtiger Bestandteil der Blutdrucktherapie",
   },
   {

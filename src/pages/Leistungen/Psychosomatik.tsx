@@ -53,7 +53,7 @@ const weitereLeistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
   { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
-  { label: "Schulungen & Ernährung", path: "/leistungen/schulungen" },
+  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
   { label: "DMP-Programme", path: "/leistungen/dmp" },
 ];
 

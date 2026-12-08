@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
 import {
-  Scale,
+  Weight,
   Heart,
   Activity,
   ShieldCheck,
@@ -71,7 +71,7 @@ export default function Adipositas() {
             <span>Adipositas-Therapie</span>
           </div>
           <div className="leistung-hero__tag">
-            <Scale size={14} />
+            <Weight size={14} />
             Gewicht nachhaltig im Griff
           </div>
           <h1 className="leistung-hero__title">Adipositas-Therapie</h1>

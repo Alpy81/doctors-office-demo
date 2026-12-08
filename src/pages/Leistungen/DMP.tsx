@@ -297,6 +297,22 @@ export default function DMP() {
                       <span className="leistung-list__text">{item.text}</span>
                     </div>
                   ))}
+                  {/* Hinweis-Banner zur Herzinsuffizienz-Schulung */}
+                  <div className="leistung-hint">
+                    <div className="leistung-hint__text">
+                      <span className="leistung-hint__label">Passend dazu</span>
+                      <span className="leistung-hint__title">
+                        Herzinsuffizienz-Schulung
+                      </span>
+                    </div>
+                    <NavLink
+                      to="/leistungen/schulungen-herzinsuffizienz"
+                      className="leistung-hint__btn"
+                    >
+                      Mehr erfahren
+                      <ArrowRight size={16} />
+                    </NavLink>
+                  </div>
                 </div>
               </div>
 

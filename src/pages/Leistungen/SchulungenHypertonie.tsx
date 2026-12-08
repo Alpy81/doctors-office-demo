@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 import {
   HeartPulse,
   Activity,
-  Scale,
+  Weight,
   ArrowRight,
   ChevronRight,
 } from "lucide-react";
@@ -127,7 +127,7 @@ export default function SchulungenHypertonie() {
 
               <div>
                 <h2 className="leistung-content__section-title">
-                  <Scale
+                  <Weight
                     size={20}
                     style={{
                       display: "inline",
