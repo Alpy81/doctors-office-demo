@@ -186,7 +186,7 @@ export default function Adipositas() {
                   </div>
                 </div>
 
-                <div>
+                <div style={{ marginTop: "3rem" }}>
                   <h2 className="leistung-content__section-title">
                     Kosten der IGeL-Leistung
                   </h2>
