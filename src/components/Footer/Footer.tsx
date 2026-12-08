@@ -1,6 +1,9 @@
 import { NavLink } from "react-router-dom";
 import "./Footer.css";
 import logo from "../../assets/images/logo.png";
+// ── ClosingModal Import ──
+import { useState } from "react";
+import ClosingModal from "../ClosingModal/ClosingModal";
 
 const leistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
@@ -17,9 +20,11 @@ const leistungen = [
 ];
 
 const navigation = [
-  { label: "Praxis", path: "/praxis" },
-  { label: "Team", path: "/vita" },
-  { label: "Kontakt", path: "/kontakt" },
+  { label: "Über uns", path: "/praxis", modal: false },
+  { label: "Aktuelles", path: "", modal: true },
+  { label: "Team", path: "/vita", modal: false },
+  { label: "Karriere", path: "/karriere", modal: false },
+  { label: "Kontakt", path: "/kontakt", modal: false },
 ];
 
 const legalLinks = [
@@ -29,6 +34,9 @@ const legalLinks = [
 ];
 
 export default function Footer() {
+  // ── ClosingModal State ──
+  const [closingOpen, setClosingOpen] = useState(false);
+
   return (
     <footer className="footer">
       <div className="footer__accent" />
@@ -79,15 +87,26 @@ export default function Footer() {
           <div className="footer__col">
             <h4 className="footer__col-title">Navigation</h4>
             <nav className="footer__col-links">
-              {navigation.map((item) => (
-                <NavLink
-                  key={item.path}
-                  to={item.path}
-                  className="footer__col-link"
-                >
-                  {item.label}
-                </NavLink>
-              ))}
+              {navigation.map((item) =>
+                item.modal ? (
+                  <button
+                    key={item.label}
+                    type="button"
+                    className="footer__col-link"
+                    onClick={() => setClosingOpen(true)}
+                  >
+                    {item.label}
+                  </button>
+                ) : (
+                  <NavLink
+                    key={item.path}
+                    to={item.path}
+                    className="footer__col-link"
+                  >
+                    {item.label}
+                  </NavLink>
+                ),
+              )}
             </nav>
           </div>
         </div>
@@ -111,6 +130,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
+      <ClosingModal open={closingOpen} onClose={() => setClosingOpen(false)} />
     </footer>
   );
 }

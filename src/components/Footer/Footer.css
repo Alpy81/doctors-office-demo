@@ -19,7 +19,7 @@
   grid-template-columns: 1.6fr 1fr 1fr;
   gap: var(--space-2xl);
   padding-top: var(--space-2xl);
-  padding-bottom: var(--space-2xl);
+  padding-bottom: var(--space-md);
   border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
@@ -125,7 +125,7 @@
   font-family: var(--font-body);
   font-size: var(--fs-sm);
   font-weight: 600;
-  color:rgb(138, 229, 248);
+  color: rgb(138, 229, 248);
   letter-spacing: 0.02em;
   margin-bottom: 4px;
 }
@@ -143,7 +143,9 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  transition: color var(--transition-fast), gap var(--transition-fast);
+  transition:
+    color var(--transition-fast),
+    gap var(--transition-fast);
 }
 
 .footer__col-link::before {
@@ -153,7 +155,9 @@
   background: var(--color-secondary);
   border-radius: var(--radius-full);
   opacity: 0.5;
-  transition: width var(--transition-fast), opacity var(--transition-fast);
+  transition:
+    width var(--transition-fast),
+    opacity var(--transition-fast);
   flex-shrink: 0;
 }
 
@@ -165,6 +169,17 @@
 .footer__col-link:hover::before {
   width: 20px;
   opacity: 1;
+}
+
+button.footer__col-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  font-size: var(--fs-sm);
+  line-height: inherit;
+  text-align: left;
+  cursor: pointer;
 }
 
 /* ── Bottom ── */
@@ -190,7 +205,7 @@
 
 .footer__bottom-link {
   font-size: var(--fs-xs);
-  color:rgb(138, 229, 248);
+  color: rgb(138, 229, 248);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
@@ -208,6 +223,13 @@
   .footer__main {
     grid-template-columns: 1fr;
     gap: var(--space-xl);
+    padding-top: var(--space-lg); /* Logo weiter nach oben */
+    padding-bottom: var(--space-2xl); /* mehr Abstand: Kontakt → Strich */
+  }
+
+  /* Navigation näher an Leistungen heranziehen */
+  .footer__col:last-child {
+    margin-top: calc(var(--space-md) * -1);
   }
 
   .footer__bottom {

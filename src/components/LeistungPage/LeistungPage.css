@@ -139,6 +139,10 @@
   max-width: 620px;
 }
 
+#igel {
+  color: yellow;
+}
+
 /* ── Main Content ── */
 .leistung-main {
   padding-block: var(--space-3xl);

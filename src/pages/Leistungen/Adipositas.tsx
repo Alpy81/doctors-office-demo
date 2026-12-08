@@ -76,10 +76,16 @@ export default function Adipositas() {
           </div>
           <h1 className="leistung-hero__title">Adipositas-Therapie</h1>
           <p className="leistung-hero__subtitle">
-            Übergewicht gehört zu den häufigsten Risikofaktoren für
-            schwerwiegende Folgeerkrankungen. In unserer Praxis begleiten wir
-            Sie mit individuellen Therapiekonzepten, moderner Diagnostik und
-            nachhaltiger Unterstützung — für mehr Gesundheit und Lebensqualität.
+            <strong id="igel">
+              IGeL-Leistung – Die Kosten für diese Sprechstunde tragen Sie
+              selbst.
+            </strong>
+          </p>
+          <p className="leistung-hero__subtitle">
+            In der Praxis Chadli beraten und begleiten wir Sie persönlich bei
+            Übergewicht und Adipositas. Gemeinsam besprechen wir, welche
+            Behandlung zu Ihrer gesundheitlichen Situation und Ihrem Alltag
+            passt.
           </p>
         </div>
       </section>
@@ -90,15 +96,92 @@ export default function Adipositas() {
           <div className="leistung-main__inner">
             {/* Content */}
             <div className="leistung-content">
-              <p className="leistung-content__intro">
-                Übergewicht und Adipositas können die Gesundheit erheblich
-                belasten und das Risiko für Folgeerkrankungen wie Diabetes,
-                Bluthochdruck oder Herz-Kreislauf-Erkrankungen deutlich erhöhen.
-                Unsere Praxis verfügt über die anerkannte Zusatzqualifikation
-                Adipositas (DAG/DDG) und bietet Ihnen eine fachgerechte sowie
-                individuelle Betreuung an.
-              </p>
+              <div className="leistung-content__group">
+                <p className="leistung-content__intro">
+                  Übergewicht und Adipositas können die Gesundheit erheblich
+                  belasten und das Risiko für Folgeerkrankungen wie Diabetes,
+                  Bluthochdruck oder Herz-Kreislauf-Erkrankungen deutlich
+                  erhöhen. Unsere Praxis verfügt über die anerkannte
+                  Zusatzqualifikation Adipositas (DAG/DDG) und bietet Ihnen eine
+                  fachgerechte sowie individuelle Betreuung an.
+                </p>
 
+                {/* Neuer Inhalt: Adipositas-Sprechstunde */}
+                <div>
+                  <h2 className="leistung-content__section-title">
+                    Der erste Termin
+                  </h2>
+                  <p className="leistung-content__intro">
+                    Beim ersten Termin sprechen wir mit Ihnen über Ihre
+                    Gewichtsentwicklung, bisherige Behandlungen und Ihre Ziele.
+                    Dabei berücksichtigen wir auch Ihre Medikamente und mögliche
+                    Begleiterkrankungen wie Diabetes oder Bluthochdruck.
+                  </p>
+                </div>
+
+                <div>
+                  <h2 className="leistung-content__section-title">
+                    Therapiemöglichkeiten
+                  </h2>
+                  <p className="leistung-content__intro">
+                    <strong>Ernährung und Bewegung</strong> – Wir besprechen
+                    konkrete Schritte, die Sie in Ihrem Alltag umsetzen können.
+                  </p>
+                  <p className="leistung-content__intro">
+                    <strong>Medikamentöse Behandlung</strong> – Wenn eine
+                    medikamentöse Behandlung für Sie infrage kommt, besprechen
+                    wir mit Ihnen den möglichen Nutzen, die Risiken und den
+                    Ablauf.
+                  </p>
+                  <p className="leistung-content__intro">
+                    <strong>Ärztliche Verlaufskontrollen</strong> – Bei
+                    Folgeterminen besprechen wir, wie es Ihnen mit der
+                    Behandlung geht und ob wir etwas anpassen sollten.
+                  </p>
+                </div>
+
+                <div>
+                  <h2 className="leistung-content__section-title">
+                    BMI und Körperzusammensetzung
+                  </h2>
+                  <p className="leistung-content__intro">
+                    Beim ersten Termin messen wir Ihre Körpergröße und Ihr
+                    Gewicht und berechnen Ihren Body-Mass-Index (BMI). Bei
+                    Bedarf ergänzen wir die Untersuchung durch eine
+                    bioelektrische Impedanzanalyse (BIA). Damit können wir Ihre
+                    Fettmasse und fettfreie Masse einschätzen und die Werte bei
+                    Folgeterminen vergleichen.
+                  </p>
+                </div>
+
+                <div>
+                  <h2 className="leistung-content__section-title">
+                    Kosten der IGeL-Leistung
+                  </h2>
+                  <p className="leistung-content__intro">
+                    Unsere Adipositas-Sprechstunde ist eine{" "}
+                    <strong>individuelle Gesundheitsleistung (IGeL)</strong>.
+                    Das bedeutet, dass Sie die Kosten selbst tragen. Über die
+                    voraussichtlichen Kosten informieren wir Sie vorab.
+                  </p>
+                </div>
+
+                <div className="leistung-hint">
+                  <div className="leistung-hint__text">
+                    <span className="leistung-hint__label">
+                      Adipositas-Sprechstunde
+                    </span>
+                    <span className="leistung-hint__title">
+                      Termin zur Adipositas-Sprechstunde anfragen
+                    </span>
+                  </div>
+                  <NavLink to="/kontakt" className="leistung-hint__btn">
+                    Termin anfragen
+                    <ArrowRight size={16} />
+                  </NavLink>
+                </div>
+              </div>{" "}
+              {/* Ende leistung-content__group */}
               {/* Adipositas */}
               <div>
                 <h2 className="leistung-content__section-title">
