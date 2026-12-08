@@ -170,6 +170,10 @@
   margin-bottom: var(--space-md);
 }
 
+.leistung-content__spaced {
+  margin-top: var(--space-2xl);
+}
+
 .leistung-content__section-title {
   font-family: var(--font-heading);
   font-size: var(--fs-lg);

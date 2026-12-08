@@ -28,7 +28,7 @@ const adipositas = [
   },
   {
     icon: <Heart size={20} />,
-    text: "Begleitung bei bestehenden Begleiterkrankungen wie Diabetes, Bluthochdruck und Fettstoffwechselstörungen",
+    text: "Begleitung bei bestehenden Begleiterkrankungen.",
   },
   {
     icon: <ShieldCheck size={20} />,
@@ -154,6 +154,38 @@ export default function Adipositas() {
                   </p>
                 </div>
 
+                {/* Adipositas */}
+                <div>
+                  <h2 className="leistung-content__section-title">
+                    Unsere Leistungen
+                  </h2>
+                  <div className="leistung-list">
+                    {adipositas.map((item, i) => (
+                      <div className="leistung-list__item" key={i}>
+                        <div className="leistung-list__icon">{item.icon}</div>
+                        <span className="leistung-list__text">{item.text}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Hinweis-Banner zu Hypertonie */}
+                  <div className="leistung-hint">
+                    <div className="leistung-hint__text">
+                      <span className="leistung-hint__label">Passend dazu</span>
+                      <span className="leistung-hint__title">
+                        Arterielle Hypertonie (Bluthochdruck)
+                      </span>
+                    </div>
+                    <NavLink
+                      to="/leistungen/hypertonie"
+                      className="leistung-hint__btn"
+                    >
+                      Mehr erfahren
+                      <ArrowRight size={16} />
+                    </NavLink>
+                  </div>
+                </div>
+
                 <div>
                   <h2 className="leistung-content__section-title">
                     Kosten der IGeL-Leistung
@@ -177,38 +209,6 @@ export default function Adipositas() {
                   </div>
                   <NavLink to="/kontakt" className="leistung-hint__btn">
                     Termin anfragen
-                    <ArrowRight size={16} />
-                  </NavLink>
-                </div>
-              </div>{" "}
-              {/* Ende leistung-content__group */}
-              {/* Adipositas */}
-              <div>
-                <h2 className="leistung-content__section-title">
-                  Unsere Leistungen
-                </h2>
-                <div className="leistung-list">
-                  {adipositas.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Hinweis-Banner zu Hypertonie */}
-                <div className="leistung-hint">
-                  <div className="leistung-hint__text">
-                    <span className="leistung-hint__label">Passend dazu</span>
-                    <span className="leistung-hint__title">
-                      Arterielle Hypertonie (Bluthochdruck)
-                    </span>
-                  </div>
-                  <NavLink
-                    to="/leistungen/hypertonie"
-                    className="leistung-hint__btn"
-                  >
-                    Mehr erfahren
                     <ArrowRight size={16} />
                   </NavLink>
                 </div>
