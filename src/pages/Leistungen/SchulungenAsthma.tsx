@@ -71,7 +71,7 @@ export default function SchulungenAsthma() {
         <div className="container">
           <div className="leistung-main__inner">
             {/* Content */}
-            <div className="leistung-content">
+            <div className="leistung-content leistung-content--rows">
               <p className="leistung-content__intro">
                 Unser erfahrenes Team begleitet Sie Schritt für Schritt —
                 verständlich, praxisnah und individuell. Ziel ist es, Ihnen mehr
@@ -79,10 +79,13 @@ export default function SchulungenAsthma() {
                 geben.
               </p>
 
-              <div>
-                <h2 className="leistung-content__section-title">
-                  Unsere Schulungsprogramme
-                </h2>
+              {/* Überschrift Schulungsprogramme */}
+              <h2 className="leistung-content__section-title">
+                Unsere Schulungsprogramme
+              </h2>
+
+              {/* Schulungsprogramme (Sidebar steht auf gleicher Höhe) */}
+              <div className="leistung-row-programs">
                 <div className="leistung-programs">
                   {programme.map((p, i) => (
                     <div className="leistung-program" key={i}>
@@ -124,7 +127,7 @@ export default function SchulungenAsthma() {
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar leistung-sidebar--top">
+            <aside className="leistung-sidebar leistung-sidebar--aligned">
               {/* Weitere Leistungen */}
               <div className="leistung-sidebar__card">
                 <h3 className="leistung-sidebar__title">Weitere Leistungen</h3>

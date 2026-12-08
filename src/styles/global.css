@@ -148,3 +148,21 @@ ul {
   background: var(--color-secondary);
   color: var(--color-white);
 }
+
+/* ============================================
+   STICKY FOOTER (Footer immer am unteren Fensterrand)
+   ============================================ */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root > footer {
+  margin-top: auto;
+}
+
+/* Letzter Inhaltsbereich wächst bis zum Footer (keine weiße Lücke) */
+#root > section:has(+ footer) {
+  flex: 1;
+}

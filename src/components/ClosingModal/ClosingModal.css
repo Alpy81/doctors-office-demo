@@ -1,0 +1,244 @@
+/* ============================================
+   CLOSING MODAL (Praxisschließzeiten)
+   ============================================ */
+.closing-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+  background: rgba(13, 33, 69, 0.65);
+  backdrop-filter: blur(6px);
+  animation: closing-fade-in 260ms ease both;
+}
+
+.closing-modal--out {
+  animation: closing-fade-out 220ms ease both;
+}
+
+.closing-modal__card {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-sm);
+  padding: var(--space-xl) var(--space-lg) var(--space-lg);
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  animation: closing-pop-in 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.closing-modal--out .closing-modal__card {
+  animation: closing-pop-out 220ms ease both;
+}
+
+/* Farbstreifen oben */
+.closing-modal__card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: linear-gradient(
+    90deg,
+    var(--color-secondary),
+    var(--color-primary-light)
+  );
+}
+
+.closing-modal__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: var(--color-neutral-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.closing-modal__close:hover {
+  background: rgba(74, 184, 216, 0.2);
+  transform: rotate(90deg);
+}
+
+.closing-modal__icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: rgba(74, 184, 216, 0.15);
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closing-modal__tag {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+.closing-modal__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.25;
+}
+
+.closing-modal__text {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+}
+
+.closing-modal__list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: var(--space-xs);
+}
+
+.closing-modal__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: rgba(74, 184, 216, 0.1);
+  border: 1px solid rgba(74, 184, 216, 0.35);
+  border-radius: var(--radius-md);
+  text-align: left;
+}
+
+.closing-modal__dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-secondary);
+}
+
+.closing-modal__date {
+  flex: 1;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.closing-modal__year {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--color-text-light);
+}
+
+.closing-modal__note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: var(--space-xs);
+  font-size: var(--fs-xs);
+  color: var(--color-text-light);
+}
+
+.closing-modal__note svg {
+  color: var(--color-secondary);
+  flex-shrink: 0;
+}
+
+.closing-modal__btn {
+  margin-top: var(--space-sm);
+  padding: 12px 36px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(74, 184, 216, 0.35);
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.closing-modal__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(74, 184, 216, 0.45);
+}
+
+/* ── Animationen ── */
+@keyframes closing-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes closing-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes closing-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes closing-pop-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .closing-modal,
+  .closing-modal__card {
+    animation-duration: 1ms;
+  }
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .closing-modal__card {
+    padding: var(--space-lg) var(--space-md) var(--space-md);
+  }
+}

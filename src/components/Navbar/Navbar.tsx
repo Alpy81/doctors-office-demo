@@ -38,12 +38,19 @@ const schulungen = [
   },
 ];
 
+const praxis = [
+  { label: "Über uns", path: "/praxis" },
+  { label: "Aktuelles", path: "/aktuelles" },
+  { label: "Team", path: "/vita" },
+];
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [accordionOpen, setAccordionOpen] = useState(false);
   const [diabetologieOpen, setDiabetologieOpen] = useState(false);
   const [schulungenOpen, setSchulungenOpen] = useState(false);
+  const [praxisOpen, setPraxisOpen] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
   const isDiabetologiePage = location.pathname === "/leistungen/diabetologie";
@@ -84,9 +91,24 @@ export default function Navbar() {
         </NavLink>
         {/* Desktop Navigation */}
         <nav className="navbar__nav">
-          <NavLink to="/praxis" className="navbar__link">
-            Praxis
-          </NavLink>
+          {/* Praxis Dropdown */}
+          <div className="navbar__dropdown">
+            <button className="navbar__dropdown-trigger">
+              Praxis
+              <ChevronDown className="navbar__dropdown-icon" size={16} />
+            </button>
+            <div className="navbar__dropdown-menu">
+              {praxis.map((item) => (
+                <NavLink
+                  key={item.path}
+                  to={item.path}
+                  className="navbar__dropdown-item"
+                >
+                  {item.label}
+                </NavLink>
+              ))}
+            </div>
+          </div>
 
           {/* Leistungen Dropdown */}
           <div className="navbar__dropdown">
@@ -143,9 +165,6 @@ export default function Navbar() {
               ))}
             </div>
           </div>
-          <NavLink to="/vita" className="navbar__link">
-            Team
-          </NavLink>
           {/* Karriere links neben Kontakt */}
           <NavLink to="/karriere" className="navbar__link">
             Karriere
@@ -211,13 +230,42 @@ export default function Navbar() {
           )}
         </div>
 
-        <NavLink
-          to="/praxis"
-          className="navbar__mobile-link"
-          onClick={closeMobile}
-        >
-          Praxis
-        </NavLink>
+        {/* Praxis Accordion */}
+        <div className="navbar__mobile-accordion">
+          <button
+            className="navbar__mobile-accordion-trigger"
+            onClick={() => setPraxisOpen(!praxisOpen)}
+          >
+            Praxis
+            <ChevronDown
+              size={18}
+              style={{
+                transform: praxisOpen ? "rotate(180deg)" : "rotate(0deg)",
+                transition: "transform 0.3s ease",
+              }}
+            />
+          </button>
+          {praxisOpen && (
+            <div className="navbar__mobile-accordion-items">
+              {praxis.map((item) => (
+                <button
+                  key={item.path}
+                  className="navbar__mobile-accordion-item"
+                  onClick={() => handleDropdownItemClick(item.path)}
+                  style={{
+                    background: "none",
+                    border: "none",
+                    textAlign: "left",
+                    cursor: "pointer",
+                    width: "100%",
+                  }}
+                >
+                  {item.label}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
         <div className="navbar__mobile-accordion">
           <button
             className="navbar__mobile-accordion-trigger"
@@ -288,13 +336,6 @@ export default function Navbar() {
             </div>
           )}
         </div>
-        <NavLink
-          to="/vita"
-          className="navbar__mobile-link"
-          onClick={closeMobile}
-        >
-          Team
-        </NavLink>
         <NavLink
           to="/karriere"
           className="navbar__mobile-link"

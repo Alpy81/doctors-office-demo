@@ -286,6 +286,15 @@
   padding-left: calc(var(--space-sm) + 6px);
 }
 
+button.navbar__dropdown-item {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
 /* ── CTA Button ── */
 .navbar__cta {
   display: flex;

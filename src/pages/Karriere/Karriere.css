@@ -148,6 +148,10 @@
   background: var(--color-bg);
 }
 
+.karriere-main {
+  padding-bottom: calc(var(--space-3xl) + 4rem);
+}
+
 .karriere-main__inner {
   display: grid;
   grid-template-columns: 1fr 380px;
