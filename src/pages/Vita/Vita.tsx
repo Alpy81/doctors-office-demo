@@ -140,7 +140,7 @@ export default function Vita() {
                 <div className="team-page-card__body">
                   <h3 className="team-page-card__name">Nawel Chiali</h3>
                   <span className="team-page-card__role">
-                    Praxismanagerin (IHK) Praxisorganisation Personalmanagement
+                    Praxismanagerin (IHK)
                   </span>
                 </div>
               </div>
