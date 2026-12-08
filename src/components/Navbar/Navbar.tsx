@@ -3,6 +3,7 @@ import { NavLink, useNavigate, useLocation } from "react-router-dom";
 import { ChevronDown } from "lucide-react";
 import "./Navbar.css";
 import logo from "../../assets/images/logo.png";
+import ClosingModal from "../ClosingModal/ClosingModal";
 
 const leistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
@@ -39,9 +40,9 @@ const schulungen = [
 ];
 
 const praxis = [
-  { label: "Über uns", path: "/praxis" },
-  { label: "Aktuelles", path: "/aktuelles" },
-  { label: "Team", path: "/vita" },
+  { label: "Über uns", path: "/praxis", modal: false },
+  { label: "Aktuelles", path: "", modal: true },
+  { label: "Team", path: "/vita", modal: false },
 ];
 
 export default function Navbar() {
@@ -51,6 +52,8 @@ export default function Navbar() {
   const [diabetologieOpen, setDiabetologieOpen] = useState(false);
   const [schulungenOpen, setSchulungenOpen] = useState(false);
   const [praxisOpen, setPraxisOpen] = useState(false);
+  // ── ClosingModal State ──
+  const [closingOpen, setClosingOpen] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
   const isDiabetologiePage = location.pathname === "/leistungen/diabetologie";
@@ -76,6 +79,16 @@ export default function Navbar() {
     closeMobile();
   };
 
+  // ── Mobile: Praxis-Eintrag (Seite oder Modal) ──
+  const handlePraxisMobileClick = (item: (typeof praxis)[number]) => {
+    if (item.modal) {
+      closeMobile();
+      setClosingOpen(true);
+    } else {
+      handleDropdownItemClick(item.path);
+    }
+  };
+
   return (
     <header className={`navbar ${scrolled ? "scrolled" : ""}`}>
       <div className="navbar__inner">
@@ -98,15 +111,26 @@ export default function Navbar() {
               <ChevronDown className="navbar__dropdown-icon" size={16} />
             </button>
             <div className="navbar__dropdown-menu">
-              {praxis.map((item) => (
-                <NavLink
-                  key={item.path}
-                  to={item.path}
-                  className="navbar__dropdown-item"
-                >
-                  {item.label}
-                </NavLink>
-              ))}
+              {praxis.map((item) =>
+                item.modal ? (
+                  <button
+                    key={item.label}
+                    type="button"
+                    className="navbar__dropdown-item"
+                    onClick={() => setClosingOpen(true)}
+                  >
+                    {item.label}
+                  </button>
+                ) : (
+                  <NavLink
+                    key={item.path}
+                    to={item.path}
+                    className="navbar__dropdown-item"
+                  >
+                    {item.label}
+                  </NavLink>
+                ),
+              )}
             </div>
           </div>
 
@@ -249,9 +273,9 @@ export default function Navbar() {
             <div className="navbar__mobile-accordion-items">
               {praxis.map((item) => (
                 <button
-                  key={item.path}
+                  key={item.label}
                   className="navbar__mobile-accordion-item"
-                  onClick={() => handleDropdownItemClick(item.path)}
+                  onClick={() => handlePraxisMobileClick(item)}
                   style={{
                     background: "none",
                     border: "none",
@@ -359,6 +383,9 @@ export default function Navbar() {
           Termin vereinbaren
         </NavLink>
       </div>
+
+      {/* ── ClosingModal (Praxisschließzeiten) ── */}
+      <ClosingModal open={closingOpen} onClose={() => setClosingOpen(false)} />
     </header>
   );
 }
