@@ -20,7 +20,7 @@ const leistungen = [
     path: "/leistungen/psychosomatik",
   },
   { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
-  { label: "Arterielle Hypertonie", path: "/leistungen/hypertonie" },
+  { label: "Hypertonie", path: "/leistungen/hypertonie" },
   { label: "IGeL-Leistungen", path: "/leistungen/igel" },
 ];
 
