@@ -62,7 +62,7 @@ export default function Vita() {
           </h1>
           <p className="team-page-hero__subtitle">
             Hinter jeder guten Praxis stehen Menschen mit Leidenschaft. Lernen
-            Sie das Team der Praxis Dr. Chadli kennen — kompetent, herzlich und
+            Sie das Team der Praxis Chadli kennen — kompetent, herzlich und
             immer für Sie da.
           </p>
         </div>

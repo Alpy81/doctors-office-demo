@@ -18,11 +18,11 @@ import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 const igel = [
   {
     icon: <FlaskConical size={20} />,
-    text: "Erweiterte Blutuntersuchungen: Vitamin- und Mineralstoffbestimmungen (z. B. Vitamin D, B12, Eisen, Zink), Tumormarkerbestimmungen",
+    text: "Erweiterte Blutuntersuchungen: Vitamin- und Mineralstoffbestimmungen (z. B. Vitamin D, B12, Eisen, Zink)",
   },
   {
     icon: <Droplets size={20} />,
-    text: "Infusionen zur Stärkung und Unterstützung der Gesundheit — z. B. Vitamin- und Mineralstoffinfusionen",
+    text: "Infusionstherapie, Vitamin- und Mineralstoffinfusionen nach ärztlicher Beratung",
   },
   {
     icon: <FileText size={20} />,
@@ -30,23 +30,23 @@ const igel = [
   },
   {
     icon: <Scan size={20} />,
-    text: "Ultraschall der Halsschlagader — Intima-Media-Dicke zur Früherkennung von Arteriosklerose",
+    text: "Ultraschall der Halsschlagadern - Untersuchung nach individueller ärztlicher Beratung",
   },
   {
     icon: <Activity size={20} />,
-    text: "Erweiterte Herz-Kreislauf-Diagnostik: Belastungs-EKG und Langzeit-EKG als Selbstzahlerleistung",
+    text: "Adipositas-Sprechstunde, Ärztlich begleitete Gewichtsreduktion",
   },
   {
     icon: <ShieldCheck size={20} />,
-    text: "Screening auf Bauchaortenaneurysma — Ultraschalluntersuchung der Hauptschlagader",
+    text: "Körperzusammensetzungsanalyse (BIA) - Analyse der Fettmasse und fettfreien Masse",
   },
   {
     icon: <HeartPulse size={20} />,
-    text: "Erweiterte Vorsorgeuntersuchungen über das gesetzliche Maß hinaus — für einen umfassenden Gesundheitscheck",
+    text: "Erweiterte Vorsorgeuntersuchungen über den gesetzlichen Leistungsumfang hinaus",
   },
   {
     icon: <Stethoscope size={20} />,
-    text: "Reisemedizinische Beratung und Ausstellung internationaler Impfdokumente",
+    text: "Reisemedizinische Beratung, Individuelle Beratung zu Reiseimpfungen",
   },
 ];
 
@@ -100,12 +100,12 @@ export default function IGeL() {
             {/* Content */}
             <div className="leistung-content">
               <p className="leistung-content__intro">
-                Individuelle Gesundheitsleistungen (IGeL) gehen über den
-                gesetzlichen Leistungsrahmen hinaus und ermöglichen es Ihnen,
-                Ihre Gesundheit noch umfassender im Blick zu behalten. In
-                unserer Praxis legen wir großen Wert auf Transparenz — wir
-                beraten Sie ehrlich und ausführlich, bevor Sie eine Entscheidung
-                treffen.
+                Individuelle Gesundheitsleistungen (IGeL) sind freiwillige
+                Zusatzleistungen, die in der Regel nicht von den gesetzlichen
+                Krankenkassen übernommen werden. Vor der Durchführung
+                informieren wir Sie ausführlich über den möglichen Nutzen, die
+                Risiken und die entstehenden Kosten. Die Abrechnung ärztlicher
+                Leistungen erfolgt nach der Gebührenordnung für Ärzte (GOÄ).
               </p>
 
               <div>
