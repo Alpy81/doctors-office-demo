@@ -36,18 +36,18 @@ export default function AGB() {
         <div className="container">
           <div className="legal-content">
             <span className="legal-content__updated">
-              Stand: [Datum einfügen]
+              Stand: 09. Dezember 2026
             </span>
 
             <div className="legal-section">
               <h2 className="legal-section__title">1. Geltungsbereich</h2>
               <p className="legal-section__text">
                 Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für die
-                Inanspruchnahme von Leistungen der Praxis Dr. Chadli
-                (nachfolgend „Praxis") durch Patientinnen und Patienten sowie
-                für die Nutzung der Website der Praxis. Sie ergänzen die
-                gesetzlichen Regelungen zum Behandlungsvertrag (§§ 630a ff. BGB)
-                und gehen diesen nicht vor.
+                Inanspruchnahme von Leistungen der Praxis Chadli (nachfolgend
+                „Praxis") durch Patientinnen und Patienten sowie für die Nutzung
+                der Website der Praxis. Sie ergänzen die gesetzlichen Regelungen
+                zum Behandlungsvertrag (§§ 630a ff. BGB) und gehen diesen nicht
+                vor.
               </p>
             </div>
 

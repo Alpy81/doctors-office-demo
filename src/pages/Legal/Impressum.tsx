@@ -220,7 +220,7 @@ export default function Impressum() {
                 Verantwortlich für den Inhalt gemäß § 18 Abs. 2 MStV
               </h2>
               <p className="legal-section__text">
-                Faycal Mahmoud Chadli
+                Fayçal Mahmoud Chadli
                 <br />
                 Alt-Fechenheim 76
                 <br />
@@ -263,6 +263,14 @@ export default function Impressum() {
                 Rechteinhabers.
               </p>
             </div>
+          </div>
+          {/* Legal Nav */}
+          <div className="legal-nav">
+            <NavLink to="/impressum" className="active">
+              Impressum
+            </NavLink>
+            <NavLink to="/datenschutz">Datenschutz</NavLink>
+            <NavLink to="/agb">AGB</NavLink>
           </div>
         </div>
       </section>

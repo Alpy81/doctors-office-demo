@@ -35,9 +35,7 @@ export default function Datenschutz() {
       <section className="legal-main">
         <div className="container">
           <div className="legal-content">
-            <span className="legal-content__updated">
-              Stand: [Datum einfügen]
-            </span>
+            <span className="legal-content__updated">Stand: Dezember 2026</span>
 
             <div className="legal-section">
               <h2 className="legal-section__title">1. Verantwortlicher</h2>
@@ -46,11 +44,11 @@ export default function Datenschutz() {
                 Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
               </p>
               <p className="legal-section__text">
-                Praxis Dr. Chadli
+                Praxis Chadli
                 <br />
-                Docteur en médecine Fayçal Chadli
+                Fayçal Mahmoud Chadli
                 <br />
-                Alt-Fechenheim 76, 1. OG
+                Alt-Fechenheim 76
                 <br />
                 60386 Frankfurt am Main
                 <br />
