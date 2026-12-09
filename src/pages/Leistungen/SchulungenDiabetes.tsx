@@ -40,7 +40,8 @@ const typ1Programme = [
 const typ2Programme = [
   {
     title: "MEDIAS 2 BASIS",
-    audience: "Für Menschen mit Typ-2-Diabetes ohne Insulintherapie",
+    audience:
+      "Für Menschen mit Typ-2-Diabetes mit intensivierter Insulintherapie (ICT)",
     points: [
       "Diabetes verstehen",
       "Gesunde Ernährung",
@@ -58,6 +59,19 @@ const typ2Programme = [
       "Blutzuckerselbstkontrolle",
       "Hypoglykämien erkennen und behandeln",
       "Alltag mit Insulin",
+    ],
+  },
+  {
+    title: "MEDIAS 2 BOT + SIT + CT",
+    audience:
+      "Für Menschen mit Typ-2-Diabetes und einer nicht intensivierten Insulintherapie",
+    points: [
+      "Sicherer Umgang mit Insulin",
+      "Richtige Injektionstechnik",
+      "Blutzuckerselbstkontrolle",
+      "Anpassung der Insulindosis",
+      "Hypoglykämien erkennen und behandeln",
+      "Ernährung und Bewegung im Alltag",
     ],
   },
 ];
@@ -96,6 +110,18 @@ const spezialProgramme = [
       "Gesunde Ernährung und Bewegung",
       "Medikamentöse Behandlung",
       "Metabolisches Syndrom",
+    ],
+  },
+  {
+    title: "INPUT® – Insulinpumpenschulung",
+    audience: "Für Menschen mit Diabetes und Insulinpumpentherapie",
+    points: [
+      "Sicherer Umgang mit der Insulinpumpe",
+      "Individuelle Anpassung der Basalrate und Bolusabgabe",
+      "Optimierung der Insulinpumpentherapie",
+      "Erkennen und Vermeiden von Hypo- und Hyperglykämien",
+      "Umgang mit technischen Problemen und Notfallsituationen",
+      "Insulinpumpentherapie im Alltag, beim Sport und auf Reisen",
     ],
   },
 ];
@@ -292,12 +318,25 @@ export default function SchulungenDiabetes() {
                       </div>
                     </div>
                   ))}
+                  {/* Hinweis: Kassenleistung */}
+                  <div className="leistung-hint">
+                    <div className="leistung-hint__text">
+                      <span className="leistung-hint__label">
+                        Schulungen als Kassenleistung
+                      </span>
+                      <span className="leistung-hint__title">
+                        Unsere anerkannten Diabetes-Schulungen werden bei
+                        Vorliegen der entsprechenden Voraussetzungen von den
+                        gesetzlichen Krankenkassen übernommen.
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar">
+            <aside className="leistung-sidebar leistung-sidebar--sticky">
               {/* CTA Card */}
               <div className="leistung-sidebar__card leistung-sidebar__card--cta">
                 <h3 className="leistung-sidebar__title">

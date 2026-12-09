@@ -206,6 +206,10 @@
   gap: var(--space-sm);
 }
 
+.leistung-list > .leistung-hint {
+  grid-column: 1 / -1;
+}
+
 .leistung-list__item {
   display: flex;
   align-items: flex-start;
@@ -644,5 +648,13 @@
 
   .leistung-hero {
     min-height: 360px;
+  }
+}
+
+/* ── Sidebar sticky (nur große Viewports) ── */
+@media (min-width: 1025px) and (min-height: 800px) {
+  .leistung-sidebar--sticky {
+    position: sticky;
+    top: calc(var(--navbar-height) + var(--space-md));
   }
 }

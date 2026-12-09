@@ -69,11 +69,11 @@ const leistungen = [
     icon: <ClipboardList size={26} />,
     iconClass: "icon--navy",
     title: "DMP-Programme",
-    text: "Strukturierte Behandlungsprogramme bei Diabetes, KHK, Herzinsuffizienz, COPD und Asthma — langfristig und wirksam.",
+    text: "Strukturierte Behandlungsprogramme bei Diabetes mellitus Typ 1 und Typ 2 — langfristig und wirksam.",
     path: "/leistungen/dmp",
   },
   {
-    icon: <Weight size={14} />,
+    icon: <Weight size={26} />,
     iconClass: "icon--teal",
     title: "Adipositas-Therapie",
     text: "Gewicht nachhaltig im Griff — individuelle Therapiekonzepte mit anerkannter Zusatzqualifikation.",

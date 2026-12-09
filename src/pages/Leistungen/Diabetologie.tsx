@@ -25,7 +25,7 @@ const schwerpunkte = [
   },
   {
     icon: <Stethoscope size={20} />,
-    text: "Individuelle Therapie: Lebensstilberatung, Tabletten, GLP-1-Rezeptor-Agonisten bis hin zu verschiedenen Insulintherapien (konventionell, intensiviert, Insulinpumpe)",
+    text: "Individuelle Therapie: Lebensstilberatung, Tabletten, GLP-1 Rezeptor-Agonisten bis hin zu verschiedenen Insulintherapien (konventionelle und intensivierte Insulintherapie, Insulinpumptherapie und AID-Systeme)",
   },
   {
     icon: <Baby size={20} />,
@@ -71,7 +71,7 @@ const dmpTyp1 = [
   },
   {
     icon: <Activity size={20} />,
-    text: "Optimierung der Insulintherapie — konventionell, intensiviert oder per Insulinpumpe",
+    text: "Optimierung der Insulintherapie — intensivierte Insulintherapie, Insulinpumptherapie und AID-Systeme",
   },
   {
     icon: <ShieldCheck size={20} />,
@@ -151,10 +151,12 @@ export default function Diabetologie() {
             <Droplets size={14} />
             Alle Diabetesformen inkl. Schwangerschaftsdiabetes
           </div>
-          <h1 className="leistung-hero__title">Diabetologie</h1>
+          <h1 className="leistung-hero__title">
+            Diabetologische Schwerpunktpraxis
+          </h1>
           <p className="leistung-hero__subtitle">
             In unserer Praxis begleiten wir Menschen mit allen Formen von
-            Diabetes — von der ersten Diagnose bis zur langfristigen
+            Diabetes – von der ersten Diagnose bis zur langfristigen
             Therapieanpassung. Wir verbinden moderne Medizin mit verständlicher
             Aufklärung und persönlicher Unterstützung, damit Sie im Alltag
             sicher und selbstbestimmt handeln können.
@@ -219,17 +221,20 @@ export default function Diabetologie() {
                   ))}
                 </div>
 
-                {/* Hinweis-Banner zu DMP-Programme */}
+                {/* Hinweis-Banner zu Diabetes-Schulungen */}
                 <div className="leistung-hint">
                   <div className="leistung-hint__text">
                     <span className="leistung-hint__label">
-                      Weitere Programme
+                      Wissen & Sicherheit im Alltag
                     </span>
                     <span className="leistung-hint__title">
-                      DMP für KHK, Asthma & COPD
+                      Unsere Diabetes-Schulungen
                     </span>
                   </div>
-                  <NavLink to="/leistungen/dmp" className="leistung-hint__btn">
+                  <NavLink
+                    to="/leistungen/schulungen-diabetes"
+                    className="leistung-hint__btn"
+                  >
                     Mehr erfahren
                     <ArrowRight size={16} />
                   </NavLink>
