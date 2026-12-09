@@ -35,6 +35,7 @@ const igel = [
   {
     icon: <Activity size={20} />,
     text: "Adipositas-Sprechstunde, Ärztlich begleitete Gewichtsreduktion",
+    link: "/leistungen/adipositas",
   },
   {
     icon: <ShieldCheck size={20} />,
@@ -116,7 +117,18 @@ export default function IGeL() {
                   {igel.map((item, i) => (
                     <div className="leistung-list__item" key={i}>
                       <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
+                      <div className="leistung-list__content">
+                        <span className="leistung-list__text">{item.text}</span>
+                        {item.link && (
+                          <NavLink
+                            to={item.link}
+                            className="leistung-list__link"
+                          >
+                            Mehr erfahren
+                            <ArrowRight size={14} />
+                          </NavLink>
+                        )}
+                      </div>
                     </div>
                   ))}
                 </div>

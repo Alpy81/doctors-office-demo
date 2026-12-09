@@ -247,6 +247,32 @@
   padding-top: 2px;
 }
 
+/* Text + optionaler Link innerhalb einer Kachel */
+.leistung-list__content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.leistung-list__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-secondary);
+  text-decoration: none;
+  transition:
+    color var(--transition-fast),
+    gap var(--transition-fast);
+}
+
+.leistung-list__link:hover {
+  color: var(--color-primary);
+  gap: 10px;
+}
+
 /* ── Sidebar ── */
 .leistung-sidebar {
   display: flex;
