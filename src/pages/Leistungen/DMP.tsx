@@ -159,7 +159,7 @@ export default function DMP() {
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar leistung-sidebar--spread">
+            <aside className="leistung-sidebar leistung-sidebar--offset">
               {/* CTA Card */}
               <div className="leistung-sidebar__card leistung-sidebar__card--cta">
                 <h3 className="leistung-sidebar__title">Jetzt einschreiben</h3>

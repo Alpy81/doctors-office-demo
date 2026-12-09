@@ -83,13 +83,12 @@ export default function Vorsorge() {
             Früherkennung & Prävention
           </div>
           <h1 className="leistung-hero__title">
-            Vorsorge- & Check-up-Untersuchungen
+            Vorsorge und Gesundheits- Check-up
           </h1>
           <p className="leistung-hero__subtitle">
-            Vorsorge ist der beste Schutz — denn viele Erkrankungen lassen sich
-            frühzeitig erkennen und behandeln, bevor sie sich ernsthaft
-            entwickeln. Wir begleiten Sie mit umfassenden Check-ups und
-            individuellen Vorsorgeuntersuchungen für jede Lebensphase.
+            Mit Vorsorgeuntersuchungen können wir gesundheitliche Riskien
+            frühzeitig erkennen. Wir beraten Sie, welche Untersuchung für Sie
+            sinnvoll sind und besprechen die Ergebnisse mit Ihnen.
           </p>
         </div>
       </section>
