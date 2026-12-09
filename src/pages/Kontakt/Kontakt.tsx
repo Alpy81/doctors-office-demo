@@ -37,6 +37,7 @@ export default function Kontakt() {
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [consent, setConsent] = useState(false);
 
   const handleChange = (
     e: React.ChangeEvent<
@@ -210,14 +211,40 @@ export default function Kontakt() {
                     />
                   </div>
 
+                  {/* Einwilligung Datenschutz */}
+                  <label className="kontakt-form__consent">
+                    <input
+                      className="kontakt-form__checkbox"
+                      type="checkbox"
+                      checked={consent}
+                      onChange={(e) => setConsent(e.target.checked)}
+                    />
+                    <span>
+                      Ich habe die{" "}
+                      <NavLink
+                        to="/datenschutz"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Datenschutzerklärung
+                      </NavLink>{" "}
+                      zur Kenntnis genommen und willige in die Verarbeitung
+                      meiner Angaben zur Bearbeitung meiner Anfrage ein. *
+                    </span>
+                  </label>
+
                   <p className="kontakt-form__note">
-                    * Pflichtfelder. Ihre Daten werden vertraulich behandelt und
-                    nicht an Dritte weitergegeben.
+                    <span>*</span>
+                    <span>
+                      Pflichtfelder. Bitte senden Sie uns über dieses Formular
+                      keine Befunde oder sensiblen Gesundheitsdaten.
+                    </span>
                   </p>
 
                   <button
                     className="kontakt-form__submit"
                     onClick={handleSubmit}
+                    disabled={!consent}
                   >
                     <Send size={17} />
                     Nachricht absenden

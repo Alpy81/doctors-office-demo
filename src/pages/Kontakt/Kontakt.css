@@ -263,6 +263,46 @@
   font-size: var(--fs-xs);
   color: var(--color-text-light);
   line-height: 1.6;
+  display: flex;
+  gap: 6px;
+}
+
+/* ── Datenschutz-Einwilligung ── */
+.kontakt-form__consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.kontakt-form__checkbox {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  accent-color: var(--color-secondary);
+  cursor: pointer;
+}
+
+.kontakt-form__consent a {
+  color: var(--color-secondary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.kontakt-form__consent a:hover {
+  color: var(--color-primary);
+}
+
+/* Absenden-Button deaktiviert */
+.kontakt-form__submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
 }
 
 /* ── Sidebar ── */
