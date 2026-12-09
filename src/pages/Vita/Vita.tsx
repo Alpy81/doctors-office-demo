@@ -74,6 +74,11 @@ export default function Vita() {
           {/* ── Arzt ── */}
           <div className="team-page-section">
             <h2 className="team-page-section-title">Unser Praxisteam</h2>
+            <div className="team-page-divider" aria-hidden="true">
+              <span className="team-page-divider__line" />
+              <span className="team-page-divider__dot" />
+              <span className="team-page-divider__line" />
+            </div>
             <div className="team-page-doctor">
               <div className="team-page-doctor__image">
                 <div className="team-page-doctor__image-placeholder">

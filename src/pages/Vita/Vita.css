@@ -128,7 +128,7 @@
    MAIN
    ============================================ */
 .team-page-main {
-  padding-block: var(--space-3xl);
+  padding-block: var(--space-xl);
   background: var(--color-bg);
 }
 
@@ -162,11 +162,41 @@
 .team-page-section-title {
   display: flex;
   justify-content: center;
+  flex-direction: column;
+  align-items: center;
   font-family: var(--font-heading);
   font-size: var(--fs-xl);
   font-weight: 700;
   color: var(--color-primary);
+  margin-bottom: var(--space-xl);
+}
+
+/* ── Zierstrich unter Section-Titel ── */
+.team-page-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
   margin-bottom: var(--space-lg);
+}
+
+.team-page-divider__line {
+  width: 72px;
+  height: 2px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(90deg, transparent, var(--color-secondary));
+}
+
+.team-page-divider__line:last-child {
+  background: linear-gradient(90deg, var(--color-secondary), transparent);
+}
+
+.team-page-divider__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  box-shadow: 0 0 0 4px rgba(74, 184, 216, 0.18);
 }
 
 /* ── Arzt Feature Card ── */
@@ -197,7 +227,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  aspect-ratio: auto; /* Bildfläche füllt die volle Kachelhöhe */
+  aspect-ratio: auto;
 }
 
 .team-page-doctor__image-placeholder {
@@ -309,6 +339,15 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: var(--space-lg);
+}
+
+.team-page-grid--one {
+  grid-template-columns: minmax(0, 320px);
+  justify-content: center;
+}
+
+.team-page-grid--one .team-page-card__image {
+  aspect-ratio: 3 / 4;
 }
 
 /* Beratung und Schulung: quer gestaltete Kacheln (Bild links, Text rechts) */
@@ -569,6 +608,10 @@
 
   .team-page-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-page-grid--one {
+    grid-template-columns: minmax(0, 280px);
   }
 
   .team-page-grid--two {
