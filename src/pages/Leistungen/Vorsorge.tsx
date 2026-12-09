@@ -6,8 +6,6 @@ import {
   Activity,
   Microscope,
   Heart,
-  Stethoscope,
-  ClipboardList,
   ArrowRight,
   ChevronRight,
 } from "lucide-react";
@@ -38,14 +36,6 @@ const vorsorge = [
   {
     icon: <Microscope size={20} />,
     text: "Laboruntersuchungen: Blutbild, Cholesterin, Schilddrüsenwerte und weitere Stoffwechselparameter",
-  },
-  {
-    icon: <Stethoscope size={20} />,
-    text: "Gesundheits-Check-up ab 35 Jahren gemäß gesetzlicher Krankenkasse",
-  },
-  {
-    icon: <ClipboardList size={20} />,
-    text: "Krebsfrüherkennung und Darmkrebsvorsorge (immunologischer Stuhltest / iFOBT)",
   },
 ];
 
@@ -85,11 +75,37 @@ export default function Vorsorge() {
           <h1 className="leistung-hero__title">
             Vorsorge und Gesundheits- Check-up
           </h1>
-          <p className="leistung-hero__subtitle">
-            Mit Vorsorgeuntersuchungen können wir gesundheitliche Riskien
-            frühzeitig erkennen. Wir beraten Sie, welche Untersuchung für Sie
-            sinnvoll sind und besprechen die Ergebnisse mit Ihnen.
-          </p>
+          {/* Hero-Info: Kassenleistungen */}
+          <div className="leistung-hero__info">
+            <p className="leistung-hero__info-lead">
+              Die gesetzliche Krankenkasse übernimmt die Kosten für folgende
+              Vorsorgeuntersuchungen:
+            </p>
+            <ul className="leistung-hero__facts">
+              <li className="leistung-hero__fact">
+                <span className="leistung-hero__fact-badge">
+                  18 bis 34 Jahre
+                </span>
+                <span className="leistung-hero__fact-text">
+                  Einmaliger Gesundheits-Check-up.
+                </span>
+              </li>
+              <li className="leistung-hero__fact">
+                <span className="leistung-hero__fact-badge">Ab 35 Jahren</span>
+                <span className="leistung-hero__fact-text">
+                  Gesundheits-Check-up alle drei Jahre (im Hausarztprogramm
+                  [HZV] alle zwei Jahre).
+                </span>
+              </li>
+              <li className="leistung-hero__fact">
+                <span className="leistung-hero__fact-badge">Ab 50 Jahren</span>
+                <span className="leistung-hero__fact-text">
+                  Darmkrebsfrüherkennung mit einem immunologischen Stuhltest
+                  (iFOBT) alle zwei Jahre.
+                </span>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -110,7 +126,7 @@ export default function Vorsorge() {
 
               <div>
                 <h2 className="leistung-content__section-title">
-                  Unsere Vorsorge- & Check-up-Leistungen
+                  Weitere Untersuchungen in unserer Praxis
                 </h2>
                 <div className="leistung-list">
                   {vorsorge.map((item, i) => (

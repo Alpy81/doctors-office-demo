@@ -19,7 +19,7 @@ import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 const leistungen = [
   {
     icon: <FlaskConical size={20} />,
-    text: "Blutuntersuchungen (Diabetes-Screening, Fettwerte, Stuhl- & Urintests)",
+    text: "Laboruntersuchungen (Blut, Stuhl und Urin)",
   },
   { icon: <Activity size={20} />, text: "EKG" },
   { icon: <Clock size={20} />, text: "Langzeit-Blutdruckmessung" },
@@ -33,7 +33,11 @@ const leistungen = [
     text: "Betreuung bei chronischen Erkrankungen (DMP)",
   },
   { icon: <Scissors size={20} />, text: "Behandlung akuter Wunden" },
-  { icon: <CalendarCheck size={20} />, text: "Gesundheits-Check-ups" },
+  {
+    icon: <CalendarCheck size={20} />,
+    text: "Gesundheits-Check-ups",
+    link: "/leistungen/vorsorge",
+  },
   { icon: <Stethoscope size={20} />, text: "Vorbereitung auf Operationen" },
   { icon: <Brain size={20} />, text: "Psychosomatische Grundversorgung" },
 ];
@@ -73,9 +77,9 @@ export default function Hausaerztlich() {
           </div>
           <h1 className="leistung-hero__title">Hausärztliche Versorgung</h1>
           <p className="leistung-hero__subtitle">
-            Unsere Praxis bietet Ihnen eine umfassende und persönliche
-            medizinische Betreuung. Wir möchten Sie zuverlässig auf Ihrem Weg zu
-            Gesundheit und Wohlbefinden begleiten.
+            Wir sind Ihre erste Anlaufstelle bei akuten Beschwerden, für
+            Vorsorgeuntersuchungen und für die langfristige Betreuung bei
+            chronischen Erkrankungen.
           </p>
         </div>
       </section>
@@ -87,22 +91,33 @@ export default function Hausaerztlich() {
             {/* Content */}
             <div className="leistung-content">
               <p className="leistung-content__intro">
-                Als Ihre hausärztliche Praxis sind wir erste Anlaufstelle für
-                alle gesundheitlichen Anliegen — von der Vorsorge bis zur
-                Behandlung akuter Beschwerden. Mit modernster Diagnostik und
-                einem offenen Ohr begleiten wir Sie und Ihre Familie langfristig
-                und vertrauensvoll.
+                Wir begleiten Sie auch nach einem Krankenhausaufenthalt und
+                koordinieren bei Bedarf die weitere Behandlung mit
+                Facharztpraxen. Wenn Sie am Hausarztprogramm (HZV) teilnehmen
+                möchten, informieren wir Sie gerne über die Einschreibung in
+                unserer Praxis.
               </p>
 
               <div>
                 <h2 className="leistung-content__section-title">
-                  Unsere Angebote im Überblick
+                  Unsere hausärztlichen Leistungen im Überblick
                 </h2>
                 <div className="leistung-list">
                   {leistungen.map((item, i) => (
                     <div className="leistung-list__item" key={i}>
                       <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
+                      <div className="leistung-list__content">
+                        <span className="leistung-list__text">{item.text}</span>
+                        {item.link && (
+                          <NavLink
+                            to={item.link}
+                            className="leistung-list__link"
+                          >
+                            Mehr erfahren
+                            <ArrowRight size={14} />
+                          </NavLink>
+                        )}
+                      </div>
                     </div>
                   ))}
                 </div>

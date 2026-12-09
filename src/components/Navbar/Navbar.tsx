@@ -11,7 +11,7 @@ const leistungen = [
   { label: "DMP-Programme", path: "/leistungen/dmp" },
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
   {
-    label: "Vorsorge- & Check-up-Untersuchungen",
+    label: "Vorsorge und Check-up",
     path: "/leistungen/vorsorge",
   },
   { label: "Impfungen & Reisemedizin", path: "/leistungen/impfungen" },
@@ -19,7 +19,7 @@ const leistungen = [
     label: "Psychosomatische Grundversorgung",
     path: "/leistungen/psychosomatik",
   },
-  { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
+  { label: "Adipositas-Sprechstunde", path: "/leistungen/adipositas" },
   { label: "IGeL-Leistungen", path: "/leistungen/igel" },
 ];
 

@@ -143,6 +143,44 @@
   color: yellow;
 }
 
+/* ── Dezenter Hinweis ── */
+.leistung-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  background: rgba(74, 184, 216, 0.08);
+  border-left: 4px solid var(--color-secondary);
+  border-radius: var(--radius-md);
+}
+
+.leistung-note__icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--color-secondary);
+}
+
+.leistung-note__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.leistung-note__label {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--color-secondary);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.leistung-note__text {
+  margin: 0;
+  font-size: var(--fs-base);
+  color: var(--color-primary);
+  line-height: 1.7;
+}
+
 /* ── Main Content ── */
 .leistung-main {
   padding-block: var(--space-3xl);
@@ -255,6 +293,8 @@
 .leistung-list__content {
   display: flex;
   flex-direction: column;
+  flex: 1;
+  align-self: stretch;
   gap: 10px;
 }
 
@@ -270,6 +310,9 @@
   transition:
     color var(--transition-fast),
     gap var(--transition-fast);
+  align-self: flex-end;
+  margin-top: auto;
+  margin-bottom: -16px;
 }
 
 .leistung-list__link:hover {
@@ -595,6 +638,10 @@
     align-items: center;
   }
 
+  .leistung-list__link {
+    align-self: center;
+  }
+
   .leistung-program {
     text-align: center;
   }
@@ -656,5 +703,72 @@
   .leistung-sidebar--sticky {
     position: sticky;
     top: calc(var(--navbar-height) + var(--space-md));
+  }
+}
+
+/* ── Hero-Info (Vorsorge: Kassenleistungen) ── */
+.leistung-hero__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: 680px;
+}
+
+.leistung-hero__info-lead {
+  font-size: var(--fs-base);
+  font-weight: 600;
+  color: var(--color-white);
+  line-height: 1.7;
+}
+
+.leistung-hero__facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  text-align: left;
+}
+
+.leistung-hero__fact {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(4px);
+}
+
+.leistung-hero__fact-badge {
+  flex-shrink: 0;
+  min-width: 130px;
+  text-align: center;
+  padding: 6px 14px;
+  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  color: var(--color-white);
+  border-radius: var(--radius-full);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.leistung-hero__fact-text {
+  font-size: var(--fs-sm);
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .leistung-hero__fact {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-xs);
+  }
+
+  .leistung-hero__fact-badge {
+    min-width: 0;
   }
 }

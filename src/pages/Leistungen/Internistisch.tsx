@@ -8,6 +8,7 @@ import {
   Clock,
   ShieldCheck,
   Scan,
+  Info,
   ArrowRight,
   ChevronRight,
 } from "lucide-react";
@@ -17,11 +18,11 @@ import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 const leistungen = [
   {
     icon: <Scan size={20} />,
-    text: "Ultraschalluntersuchungen (Bauch, Schilddrüse u. v. m.)",
+    text: "Ultraschall der Bauchorgane und der Schilddrüse",
   },
   {
     icon: <Heart size={20} />,
-    text: "Ultraschall der Halsschlagader — Intima-Media-Dicke",
+    text: "Ultraschall der Halsschlagadern — (Messung der Gefäßwanddicke)",
   },
   {
     icon: <ShieldCheck size={20} />,
@@ -75,10 +76,9 @@ export default function Internistisch() {
           </div>
           <h1 className="leistung-hero__title">Internistische Leistungen</h1>
           <p className="leistung-hero__subtitle">
-            In unserer Praxis bieten wir Ihnen verschiedene internistische
-            Untersuchungen und Behandlungen an. Wir informieren Sie gerne,
-            welche Leistungen von den gesetzlichen Krankenkassen übernommen
-            werden und welche als Selbstzahler- bzw. Privatleistungen gelten.
+            Die innere Medizin ist ein Schwerpunkt unserer Praxis. Wir klären
+            Ihre Beschwerden ab, besprechen die Befunde mit Ihnen und planen
+            gemeinsam die weitere Behandlung.
           </p>
         </div>
       </section>
@@ -89,12 +89,18 @@ export default function Internistisch() {
           <div className="leistung-main__inner">
             {/* Content */}
             <div className="leistung-content">
-              <p className="leistung-content__intro">
-                Die Innere Medizin bildet das Herzstück unserer Praxis. Mit
-                modernster Diagnostik und langjähriger Erfahrung erkennen wir
-                Erkrankungen frühzeitig und leiten gezielte Therapien ein —
-                individuell auf Sie abgestimmt.
-              </p>
+              {/* Hinweis: Kosten */}
+              <div className="leistung-note">
+                <Info size={20} className="leistung-note__icon" />
+                <div className="leistung-note__body">
+                  <span className="leistung-note__label">Hinweis</span>
+                  <p className="leistung-note__text">
+                    Sollten für einzelne Leistungen Kosten für Sie anfallen,
+                    informieren wir Sie selbstverständlich vorab und
+                    transparent.
+                  </p>
+                </div>
+              </div>
 
               <div>
                 <h2 className="leistung-content__section-title">
