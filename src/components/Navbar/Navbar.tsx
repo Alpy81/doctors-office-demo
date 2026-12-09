@@ -20,7 +20,6 @@ const leistungen = [
     path: "/leistungen/psychosomatik",
   },
   { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
-  { label: "Hypertonie", path: "/leistungen/hypertonie" },
   { label: "IGeL-Leistungen", path: "/leistungen/igel" },
 ];
 
@@ -373,14 +372,6 @@ export default function Navbar() {
           onClick={closeMobile}
         >
           Kontakt
-        </NavLink>
-
-        <NavLink
-          to="/kontakt"
-          className="navbar__mobile-cta"
-          onClick={closeMobile}
-        >
-          Termin vereinbaren
         </NavLink>
       </div>
 

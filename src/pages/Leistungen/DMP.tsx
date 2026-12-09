@@ -11,12 +11,6 @@ import {
   ArrowRight,
   ChevronRight,
   Droplets,
-  Pill,
-  Salad,
-  Wind,
-  TrendingUp,
-  Leaf,
-  Cigarette,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
@@ -75,93 +69,6 @@ const dmpTyp2 = [
   },
 ];
 
-const dmpKHK = [
-  { icon: <Heart size={20} />, text: "Regelmäßige Kontrolluntersuchungen" },
-  { icon: <Pill size={20} />, text: "Optimierung der medikamentösen Therapie" },
-  {
-    icon: <Stethoscope size={20} />,
-    text: "Kontrolle von Blutdruck, Cholesterin und weiteren Risikofaktoren",
-  },
-  {
-    icon: <Salad size={20} />,
-    text: "Beratung zu herzgesunder Ernährung und Bewegung",
-  },
-  { icon: <Users size={20} />, text: "Enge Zusammenarbeit mit Kardiologen" },
-  {
-    icon: <ClipboardList size={20} />,
-    text: "Individuelle Betreuung nach aktuellen medizinischen Leitlinien",
-  },
-];
-
-const dmpAsthma = [
-  { icon: <Wind size={20} />, text: "Regelmäßige Verlaufskontrollen" },
-  { icon: <Activity size={20} />, text: "Optimierung der Inhalationstherapie" },
-  {
-    icon: <BookOpen size={20} />,
-    text: "Schulung der richtigen Inhalationstechnik",
-  },
-  {
-    icon: <TrendingUp size={20} />,
-    text: "Regelmäßige Lungenfunktionsuntersuchungen",
-  },
-  { icon: <Leaf size={20} />, text: "Vermeidung von Asthma-Auslösern" },
-  {
-    icon: <ClipboardList size={20} />,
-    text: "Individuelle Betreuung nach aktuellen medizinischen Leitlinien",
-  },
-];
-
-const dmpCOPD = [
-  {
-    icon: <Wind size={20} />,
-    text: "Regelmäßige Verlaufskontrollen und Lungenfunktionsuntersuchungen",
-  },
-  {
-    icon: <Activity size={20} />,
-    text: "Optimierung der medikamentösen Therapie und Inhalationstechnik",
-  },
-  {
-    icon: <Cigarette size={20} />,
-    text: "Unterstützung bei der Raucherentwöhnung",
-  },
-  {
-    icon: <TrendingUp size={20} />,
-    text: "Förderung regelmäßiger Bewegung und körperlicher Aktivität",
-  },
-  {
-    icon: <ShieldCheck size={20} />,
-    text: "Vorbeugung von Exazerbationen und Krankenhausaufenthalten",
-  },
-  {
-    icon: <ClipboardList size={20} />,
-    text: "Individuelle Betreuung nach aktuellen medizinischen Leitlinien",
-  },
-];
-
-const dmpHerzinsuffizienz = [
-  {
-    icon: <Heart size={20} />,
-    text: "Regelmäßige ärztliche Verlaufskontrollen und Überwachung der Herzfunktion",
-  },
-  { icon: <Pill size={20} />, text: "Optimierung der medikamentösen Therapie" },
-  {
-    icon: <Stethoscope size={20} />,
-    text: "Kontrolle von Blutdruck, Puls und Körpergewicht",
-  },
-  {
-    icon: <Salad size={20} />,
-    text: "Beratung zu herzgesunder Ernährung, Bewegung und Alltagsgestaltung",
-  },
-  {
-    icon: <BookOpen size={20} />,
-    text: "Strukturierte Patientenschulungen zur Stärkung des Selbstmanagements und zum Erkennen von Warnzeichen",
-  },
-  {
-    icon: <Users size={20} />,
-    text: "Enge Zusammenarbeit mit kardiologischen Fachärzten",
-  },
-];
-
 const weitereLeistungen = [
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
   { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
@@ -217,10 +124,7 @@ export default function DMP() {
             <div className="leistung-content">
               <p className="leistung-content__intro">
                 Unsere Praxis bietet folgende Disease-Management-Programme (DMP)
-                an: <br />
-                Diabetes mellitus Typ 1, Diabetes mellitus Typ 2, Koronare
-                Herzkrankheit (KHK), <br />
-                Chronische Herzinsuffizienz, Asthma bronchiale und COPD.
+                an: Diabetes mellitus Typ 1 und Diabetes mellitus Typ 2.
               </p>
 
               {/* DMP Typ 1 */}
@@ -252,117 +156,10 @@ export default function DMP() {
                   ))}
                 </div>
               </div>
-
-              {/* DMP KHK */}
-              <div>
-                <h2 className="leistung-content__section-title">
-                  DMP Koronare Herzkrankheit (KHK)
-                </h2>
-                <p className="leistung-content__intro">
-                  Das Disease-Management-Programm (DMP) KHK begleitet
-                  Patientinnen und Patienten mit koronarer Herzkrankheit nach
-                  den aktuellen medizinischen Leitlinien. Durch regelmäßige
-                  Kontrollen, eine optimale Therapie und gezielte Beratung
-                  sollen Herz-Kreislauf- Komplikationen verhindert und die
-                  Lebensqualität langfristig erhalten werden.
-                </p>
-                <div className="leistung-list">
-                  {dmpKHK.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* DMP Chronische Herzinsuffizienz */}
-              <div>
-                <h2 className="leistung-content__section-title">
-                  DMP Chronische Herzinsuffizienz
-                </h2>
-                <p className="leistung-content__intro">
-                  Das Disease-Management-Programm (DMP) Chronische
-                  Herzinsuffizienz begleitet Patientinnen und Patienten mit
-                  chronischer Herzschwäche durch eine strukturierte,
-                  leitliniengerechte und individuell abgestimmte Betreuung. Ziel
-                  ist es, Beschwerden zu lindern, einer Verschlechterung der
-                  Erkrankung vorzubeugen, Krankenhausaufenthalte zu vermeiden
-                  und die Lebensqualität nachhaltig zu verbessern.
-                </p>
-                <div className="leistung-list">
-                  {dmpHerzinsuffizienz.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
-                  {/* Hinweis-Banner zur Herzinsuffizienz-Schulung */}
-                  <div className="leistung-hint">
-                    <div className="leistung-hint__text">
-                      <span className="leistung-hint__label">Passend dazu</span>
-                      <span className="leistung-hint__title">
-                        Herzinsuffizienz-Schulung
-                      </span>
-                    </div>
-                    <NavLink
-                      to="/leistungen/schulungen-herzinsuffizienz"
-                      className="leistung-hint__btn"
-                    >
-                      Mehr erfahren
-                      <ArrowRight size={16} />
-                    </NavLink>
-                  </div>
-                </div>
-              </div>
-
-              {/* DMP COPD */}
-              <div>
-                <h2 className="leistung-content__section-title">DMP COPD</h2>
-                <p className="leistung-content__intro">
-                  Das Disease-Management-Programm (DMP) COPD begleitet
-                  Patientinnen und Patienten mit einer chronisch obstruktiven
-                  Lungenerkrankung nach den aktuellen medizinischen Leitlinien.
-                  Ziel ist es, Beschwerden zu lindern, Exazerbationen
-                  vorzubeugen, die Lungenfunktion möglichst lange zu erhalten
-                  und Ihre Lebensqualität nachhaltig zu verbessern.
-                </p>
-                <div className="leistung-list">
-                  {dmpCOPD.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* DMP Asthma */}
-              <div>
-                <h2 className="leistung-content__section-title">
-                  DMP Asthma bronchiale
-                </h2>
-                <p className="leistung-content__intro">
-                  Das Disease-Management-Programm (DMP) Asthma bronchiale
-                  unterstützt Menschen mit chronischem Asthma durch eine
-                  leitliniengerechte, langfristige und individuell abgestimmte
-                  Betreuung. Ziel ist es, Beschwerden zu reduzieren, die
-                  Lungenfunktion zu erhalten und die Lebensqualität nachhaltig
-                  zu verbessern.
-                </p>
-                <div className="leistung-list">
-                  {dmpAsthma.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar">
+            <aside className="leistung-sidebar leistung-sidebar--spread">
               {/* CTA Card */}
               <div className="leistung-sidebar__card leistung-sidebar__card--cta">
                 <h3 className="leistung-sidebar__title">Jetzt einschreiben</h3>

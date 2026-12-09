@@ -68,7 +68,7 @@ export default function Datenschutz() {
                 funktionsfähigen Website sowie unserer Inhalte und Leistungen
                 erforderlich ist. Die Verarbeitung erfolgt regelmäßig nur mit
                 Einwilligung der Nutzerin bzw. des Nutzers, soweit nicht eine
-                gesetzliche Erlaubnis die Verarbeitung gestattet.
+                gesetzliche Erlaubnis die Verçarbeitung gestattet.
               </p>
             </div>
 

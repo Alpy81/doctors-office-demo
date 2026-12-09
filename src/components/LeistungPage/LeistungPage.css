@@ -256,6 +256,11 @@
   justify-content: flex-start;
 }
 
+.leistung-sidebar--spread {
+  height: 100%;
+  justify-content: space-between;
+}
+
 /* Diabetologie: "Weitere Leistungen" etwas tiefer, neben die Schulungs-Kachel */
 .leistung-sidebar--offset .leistung-sidebar__card:last-child {
   margin-top: 8rem;
@@ -277,7 +282,7 @@
 
 .leistung-sidebar--aligned {
   grid-column: 2;
-  grid-row: 3;
+  grid-row: 1 / span 3;
   height: auto;
   justify-content: flex-start;
   align-self: start;
