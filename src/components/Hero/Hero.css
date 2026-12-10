@@ -166,6 +166,10 @@
   max-width: 520px;
 }
 
+#spezial {
+  color: red;
+}
+
 /* ── Statistiken ── */
 .hero__stats {
   display: flex;

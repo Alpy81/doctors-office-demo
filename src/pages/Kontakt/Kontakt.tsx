@@ -271,7 +271,7 @@ export default function Kontakt() {
                         href="tel:06941 2430"
                         className="kontakt-sidebar__item-value"
                       >
-                        069 41 24 30
+                        +49 (69) 941 392 118
                       </a>
                     </div>
                   </div>
@@ -281,11 +281,9 @@ export default function Kontakt() {
                       <Printer size={18} />
                     </div>
                     <div className="kontakt-sidebar__item-body">
-                      <span className="kontakt-sidebar__item-label">
-                        Telefax
-                      </span>
+                      <span className="kontakt-sidebar__item-label">Fax</span>
                       <span className="kontakt-sidebar__item-value">
-                        069 94 13 92 118
+                        +49 (69) 941 392 18
                       </span>
                     </div>
                   </div>

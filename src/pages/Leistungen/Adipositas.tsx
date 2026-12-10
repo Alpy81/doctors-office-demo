@@ -167,23 +167,6 @@ export default function Adipositas() {
                       </div>
                     ))}
                   </div>
-
-                  {/* Hinweis-Banner zu Hypertonie */}
-                  <div className="leistung-hint">
-                    <div className="leistung-hint__text">
-                      <span className="leistung-hint__label">Passend dazu</span>
-                      <span className="leistung-hint__title">
-                        Arterielle Hypertonie (Bluthochdruck)
-                      </span>
-                    </div>
-                    <NavLink
-                      to="/leistungen/hypertonie"
-                      className="leistung-hint__btn"
-                    >
-                      Mehr erfahren
-                      <ArrowRight size={16} />
-                    </NavLink>
-                  </div>
                 </div>
 
                 <div style={{ marginTop: "3rem" }}>

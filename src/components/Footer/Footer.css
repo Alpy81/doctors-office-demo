@@ -194,11 +194,13 @@ button.footer__col-link {
 
 .footer__bottom-copy {
   font-size: var(--fs-xs);
+  font-weight: 300;
   color: rgb(138, 229, 248);
 }
 
 .footer__bottom-links {
   display: flex;
+  font-weight: 300;
   gap: var(--space-md);
   flex-wrap: wrap;
 }

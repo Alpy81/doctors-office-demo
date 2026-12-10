@@ -8,14 +8,12 @@ import ClosingModal from "../ClosingModal/ClosingModal";
 const leistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
   { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
-  { label: "Diabetologie", path: "/leistungen/diabetologie" },
-  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
-  { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
-  { label: "Impfungen", path: "/leistungen/impfungen" },
-  { label: "Psychosomatik", path: "/leistungen/psychosomatik" },
   { label: "DMP-Programme", path: "/leistungen/dmp" },
-  { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
-  { label: "Arterielle Hypertonie", path: "/leistungen/hypertonie" },
+  { label: "Diabetologie", path: "/leistungen/diabetologie" },
+  { label: "Vorsorge und Check-up", path: "/leistungen/vorsorge" },
+  { label: "Impfungen und Reisemedizin", path: "/leistungen/impfungen" },
+  { label: "Psychosomatik", path: "/leistungen/psychosomatik" },
+  { label: "Adipositas-Sprechstunde", path: "/leistungen/adipositas" },
   { label: "IGeL-Leistungen", path: "/leistungen/igel" },
 ];
 

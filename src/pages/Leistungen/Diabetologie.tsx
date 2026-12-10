@@ -25,7 +25,7 @@ const schwerpunkte = [
   },
   {
     icon: <Stethoscope size={20} />,
-    text: "Individuelle Therapie: Lebensstilberatung, Tabletten, GLP-1 Rezeptor-Agonisten und duale GIP/GLP-1-Rezeptor-Agonisten bis hin zu verschiedenen Insulintherapien (konventionelle und intensivierte Insulintherapie, Insulinpumpentherapie und AID-Systeme",
+    text: "Individuelle Therapie: Lebensstilberatung, Tabletten, GLP-1 Rezeptor-Agonisten und duale GIP/GLP-1-Rezeptor-Agonisten bis hin zu verschiedenen Insulintherapien (konventionelle und intensivierte Insulintherapie, Insulinpumpentherapie und AID-Systeme)",
   },
   {
     icon: <Baby size={20} />,

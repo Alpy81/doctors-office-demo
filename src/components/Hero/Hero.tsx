@@ -39,11 +39,16 @@ export default function Hero() {
           <p className="hero__subtitle" style={{ marginBottom: "0.01em" }}>
             Willkommen in der Praxis Chadli in Frankfurt Fechenheim.
           </p>
-          <p className="hero__subtitle">
-            Wir verbinden moderne internistische Medizin mit persönlicher
-            Betreuung. Ob Vorsorge, Akutmedizin oder Diabetologie – wir
-            begleiten Sie kompetent, verständlich und langfristig.
+          <p className="hero__subtitle" style={{ marginBottom: "0.01em" }}>
+            Wir sind eine hausärztlich-internistische und auf{" "}
+            <span id="spezial">
+              Diabetologie spezialisierte Schwerpunktpraxis{" "}
+            </span>
+            . Dabei verbinden wir moderne Medizin mit persönlicher Betreuuung
+            und begleiten Sie individuell in allen Fragen rund um Ihre
+            Gesundheit.
           </p>
+          <p className="hero__subtitle"></p>
 
           {/* Buttons */}
           <div className="hero__actions">
