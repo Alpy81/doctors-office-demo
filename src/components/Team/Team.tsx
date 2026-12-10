@@ -28,8 +28,9 @@ const team = [
     isQuote: true,
     tags: [
       "Diabetesberaterin DDG",
-      "M.Sc. Ernährungswissenschaften",
-      "Praxismanagerin",
+      "Master Ernährungswissenschaften",
+      "Master Gesundheitswissenschaften",
+      "Praxismanagerin (IHK)",
     ],
   },
 

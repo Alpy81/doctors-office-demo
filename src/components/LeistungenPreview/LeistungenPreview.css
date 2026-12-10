@@ -63,8 +63,10 @@
 
 /* ── Grid ── */
 .leistungen-preview__grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  --per-row: 4;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: var(--space-md);
 }
 
@@ -81,10 +83,15 @@
   text-decoration: none;
   color: inherit;
   cursor: pointer;
-  transition: transform var(--transition-base),
-    box-shadow var(--transition-base), border-color var(--transition-base);
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
   position: relative;
   overflow: hidden;
+  flex: 0 0
+    calc((100% - (var(--per-row) - 1) * var(--space-md)) / var(--per-row));
+  min-width: 0;
 }
 
 .leistungen-preview__card::before {
@@ -177,6 +184,7 @@
   color: var(--color-text-light);
   line-height: 1.7;
   flex: 1;
+  white-space: pre-line;
 }
 
 .leistungen-preview__card-link {
@@ -216,7 +224,8 @@
   font-weight: 600;
   letter-spacing: 0.03em;
   text-decoration: none;
-  transition: transform var(--transition-fast),
+  transition:
+    transform var(--transition-fast),
     box-shadow var(--transition-fast);
   box-shadow: 0 6px 20px rgba(26, 58, 107, 0.3);
 }
@@ -226,23 +235,102 @@
   box-shadow: 0 12px 28px rgba(26, 58, 107, 0.4);
 }
 
+/* ── Kategorien ── */
+.leistungen-preview__categories {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.leistungen-category {
+  position: relative;
+  padding: var(--space-lg);
+  background: linear-gradient(
+    135deg,
+    rgba(74, 184, 216, 0.08),
+    rgba(26, 58, 107, 0.04)
+  );
+  border: 1px solid rgba(74, 184, 216, 0.22);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+/* Feine Akzentlinie am oberen Rand */
+.leistungen-category::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--color-secondary),
+    var(--color-primary)
+  );
+  opacity: 0.7;
+}
+
+.leistungen-category__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.leistungen-category__icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--color-white);
+  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  box-shadow: 0 4px 14px rgba(74, 184, 216, 0.4);
+}
+
+.leistungen-category__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.25;
+}
+
+.leistungen-category__text {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
 /* ============================================
      RESPONSIVE
      ============================================ */
 @media (max-width: 1200px) {
   .leistungen-preview__grid {
-    grid-template-columns: repeat(3, 1fr);
+    --per-row: 3;
   }
 }
 
 @media (max-width: 860px) {
   .leistungen-preview__grid {
-    grid-template-columns: repeat(2, 1fr);
+    --per-row: 2;
+  }
+
+  .leistungen-category {
+    padding: var(--space-md);
   }
 }
 
 @media (max-width: 520px) {
   .leistungen-preview__grid {
-    grid-template-columns: 1fr;
+    --per-row: 1;
+  }
+
+  .leistungen-category__head {
+    flex-direction: column;
+    text-align: center;
   }
 }

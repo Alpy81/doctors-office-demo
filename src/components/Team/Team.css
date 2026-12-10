@@ -152,17 +152,38 @@
 
 .team__card-tags {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
 }
 
 .team__card-tag {
-  padding: 4px 10px;
-  background: var(--color-neutral-light);
-  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 13px 5px 11px;
+
   font-size: var(--fs-xs);
+  font-weight: 600;
   color: var(--color-primary);
-  font-weight: 500;
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.team__card-tag::before {
+  content: "";
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  box-shadow: 0 0 0 3px rgba(74, 184, 216, 0.18);
+}
+
+.team__card-tag:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(74, 184, 216, 0.2);
 }
 
 .team__card-text--quote {
