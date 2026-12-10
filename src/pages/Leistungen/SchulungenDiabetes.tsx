@@ -24,15 +24,15 @@ const typ1Programme = [
     ],
   },
   {
-    title: "ICT- und Insulinpumpentherapie",
-    audience:
-      "Für Patientinnen und Patienten mit intensivierter Insulintherapie (ICT) oder Insulinpumpentherapie",
+    title: "INPUT® – Insulinpumpenschulung",
+    audience: "Für Menschen mit Diabetes und Insulinpumpentherapie",
     points: [
-      "Anpassung der Insulindosis",
-      "Blutzuckerselbstkontrolle",
-      "Kohlenhydratberechnung im Alltag",
-      "Vermeidung von Unter- und Überzuckerungen",
-      "Alltag, Sport und Reisen mit Insulin",
+      "Sicherer Umgang mit der Insulinpumpe",
+      "Individuelle Anpassung der Basalrate und Bolusabgabe",
+      "Optimierung der Insulinpumpentherapie",
+      "Erkennen und Vermeiden von Hypo- und Hyperglykämien",
+      "Umgang mit technischen Problemen und Notfallsituationen",
+      "Insulinpumpentherapie im Alltag, beim Sport und auf Reisen",
     ],
   },
 ];
@@ -110,18 +110,6 @@ const spezialProgramme = [
       "Gesunde Ernährung und Bewegung",
       "Medikamentöse Behandlung",
       "Metabolisches Syndrom",
-    ],
-  },
-  {
-    title: "INPUT® – Insulinpumpenschulung",
-    audience: "Für Menschen mit Diabetes und Insulinpumpentherapie",
-    points: [
-      "Sicherer Umgang mit der Insulinpumpe",
-      "Individuelle Anpassung der Basalrate und Bolusabgabe",
-      "Optimierung der Insulinpumpentherapie",
-      "Erkennen und Vermeiden von Hypo- und Hyperglykämien",
-      "Umgang mit technischen Problemen und Notfallsituationen",
-      "Insulinpumpentherapie im Alltag, beim Sport und auf Reisen",
     ],
   },
 ];
@@ -319,7 +307,7 @@ export default function SchulungenDiabetes() {
                     </div>
                   ))}
                   {/* Hinweis: Kassenleistung */}
-                  <div className="leistung-hint">
+                  <div className="leistung-hint leistung-hint--compact">
                     <div className="leistung-hint__text">
                       <span className="leistung-hint__label">
                         Schulungen als Kassenleistung

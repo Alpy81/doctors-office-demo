@@ -320,6 +320,23 @@
   gap: 10px;
 }
 
+/* Kompakte Variante (reiner Hinweistext ohne Button) */
+.leistung-hint--compact {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+}
+
+.leistung-hint--compact .leistung-hint__label {
+  font-size: 0.7rem;
+}
+
+.leistung-hint--compact .leistung-hint__title {
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  line-height: 1.6;
+}
+
 /* ── Sidebar ── */
 .leistung-sidebar {
   display: flex;

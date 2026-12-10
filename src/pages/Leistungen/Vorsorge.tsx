@@ -115,15 +115,6 @@ export default function Vorsorge() {
           <div className="leistung-main__inner">
             {/* Content */}
             <div className="leistung-content">
-              <p className="leistung-content__intro">
-                Zusätzlich zu den regulären Untersuchungen bieten wir in unserer
-                Praxis verschiedene Vorsorge- und Kontrolluntersuchungen zur
-                Früherkennung von Stoffwechselstörungen und weiteren
-                Erkrankungen an. Unser Ziel ist es, Risiken frühzeitig zu
-                erkennen und gemeinsam mit Ihnen gegenzusteuern — für ein langes
-                und gesundes Leben.
-              </p>
-
               <div>
                 <h2 className="leistung-content__section-title">
                   Weitere Untersuchungen in unserer Praxis
