@@ -208,10 +208,6 @@
   margin-bottom: var(--space-md);
 }
 
-.leistung-content__spaced {
-  margin-top: var(--space-2xl);
-}
-
 .leistung-content__section-title {
   font-family: var(--font-heading);
   font-size: var(--fs-lg);
@@ -344,11 +340,6 @@
   gap: var(--space-md);
   height: auto;
   justify-content: flex-start;
-}
-
-.leistung-sidebar--spread {
-  height: 100%;
-  justify-content: space-between;
 }
 
 /* Diabetologie: "Weitere Leistungen" etwas tiefer, neben die Schulungs-Kachel */
@@ -683,10 +674,6 @@
     margin-top: 0;
   }
 
-  .leistung-sidebar__spacer {
-    display: none;
-  }
-
   .leistung-sidebar__card {
     text-align: center;
     align-items: center;
@@ -723,61 +710,6 @@
   }
 }
 
-/* ── Hero-Info (Vorsorge: Kassenleistungen) ── */
-.leistung-hero__info {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-  max-width: 680px;
-}
-
-.leistung-hero__info-lead {
-  font-size: var(--fs-base);
-  font-weight: 600;
-  color: var(--color-white);
-  line-height: 1.7;
-}
-
-.leistung-hero__facts {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
-  text-align: left;
-}
-
-.leistung-hero__fact {
-  display: flex;
-  align-items: center;
-  gap: var(--space-md);
-  padding: 12px 16px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: var(--radius-md);
-  backdrop-filter: blur(4px);
-}
-
-.leistung-hero__fact-badge {
-  flex-shrink: 0;
-  min-width: 130px;
-  text-align: center;
-  padding: 6px 14px;
-  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
-  color: var(--color-white);
-  border-radius: var(--radius-full);
-  font-size: var(--fs-xs);
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-.leistung-hero__fact-text {
-  font-size: var(--fs-sm);
-  color: rgba(255, 255, 255, 0.9);
-  line-height: 1.6;
-}
-
 @media (max-width: 640px) {
   .leistung-hero__fact {
     flex-direction: column;
@@ -786,6 +718,81 @@
   }
 
   .leistung-hero__fact-badge {
+    min-width: 0;
+  }
+}
+
+/* ── Info-Box: Kassenleistungen (heller Inhaltsbereich) ── */
+.leistung-kasse {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background: linear-gradient(
+    135deg,
+    rgba(74, 184, 216, 0.08),
+    rgba(26, 58, 107, 0.06)
+  );
+  border: 1px solid rgba(74, 184, 216, 0.25);
+  border-radius: var(--radius-lg);
+}
+
+.leistung-kasse__lead {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--color-primary);
+}
+
+.leistung-kasse__facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.leistung-kasse__fact {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: 12px 16px;
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.leistung-kasse__badge {
+  flex-shrink: 0;
+  min-width: 130px;
+  padding: 6px 14px;
+  text-align: center;
+  white-space: nowrap;
+  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  color: var(--color-white);
+  border-radius: var(--radius-full);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+.leistung-kasse__text {
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+@media (max-width: 640px) {
+  .leistung-kasse__fact {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .leistung-kasse__badge {
     min-width: 0;
   }
 }

@@ -75,37 +75,11 @@ export default function Vorsorge() {
           <h1 className="leistung-hero__title">
             Vorsorge und Gesundheits- Check-up
           </h1>
-          {/* Hero-Info: Kassenleistungen */}
-          <div className="leistung-hero__info">
-            <p className="leistung-hero__info-lead">
-              Die gesetzliche Krankenkasse übernimmt die Kosten für folgende
-              Vorsorgeuntersuchungen:
-            </p>
-            <ul className="leistung-hero__facts">
-              <li className="leistung-hero__fact">
-                <span className="leistung-hero__fact-badge">
-                  18 bis 34 Jahre
-                </span>
-                <span className="leistung-hero__fact-text">
-                  Einmaliger Gesundheits-Check-up.
-                </span>
-              </li>
-              <li className="leistung-hero__fact">
-                <span className="leistung-hero__fact-badge">Ab 35 Jahren</span>
-                <span className="leistung-hero__fact-text">
-                  Gesundheits-Check-up alle drei Jahre (im Hausarztprogramm
-                  [HZV] alle zwei Jahre).
-                </span>
-              </li>
-              <li className="leistung-hero__fact">
-                <span className="leistung-hero__fact-badge">Ab 50 Jahren</span>
-                <span className="leistung-hero__fact-text">
-                  Darmkrebsfrüherkennung mit einem immunologischen Stuhltest
-                  (iFOBT) alle zwei Jahre.
-                </span>
-              </li>
-            </ul>
-          </div>
+          <p className="leistung-hero__subtitle">
+            Mit Vorsorgeuntersuchungen können wir gesundheitliche Risiken
+            frühzeitig erkennen. Wir beraten Sie, welche Untersuchungen für Sie
+            sinnvoll sind, und besprechen die Ergebnisse mit Ihnen.
+          </p>
         </div>
       </section>
 
@@ -115,6 +89,37 @@ export default function Vorsorge() {
           <div className="leistung-main__inner">
             {/* Content */}
             <div className="leistung-content">
+              {/* Info: Kassenleistungen */}
+              <div className="leistung-kasse">
+                <p className="leistung-kasse__lead">
+                  Die gesetzliche Krankenkasse übernimmt die Kosten für folgende
+                  Vorsorgeuntersuchungen:
+                </p>
+                <ul className="leistung-kasse__facts">
+                  <li className="leistung-kasse__fact">
+                    <span className="leistung-kasse__badge">
+                      18 bis 34 Jahre
+                    </span>
+                    <span className="leistung-kasse__text">
+                      Einmaliger Gesundheits-Check-up.
+                    </span>
+                  </li>
+                  <li className="leistung-kasse__fact">
+                    <span className="leistung-kasse__badge">Ab 35 Jahren</span>
+                    <span className="leistung-kasse__text">
+                      Gesundheits-Check-up alle drei Jahre (im Hausarztprogramm
+                      [HZV] alle zwei Jahre).
+                    </span>
+                  </li>
+                  <li className="leistung-kasse__fact">
+                    <span className="leistung-kasse__badge">Ab 50 Jahren</span>
+                    <span className="leistung-kasse__text">
+                      Darmkrebsfrüherkennung mit einem immunologischen Stuhltest
+                      (iFOBT) alle zwei Jahre.
+                    </span>
+                  </li>
+                </ul>
+              </div>
               <div>
                 <h2 className="leistung-content__section-title">
                   Weitere Untersuchungen in unserer Praxis
