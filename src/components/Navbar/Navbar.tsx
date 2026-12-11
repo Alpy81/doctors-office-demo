@@ -6,21 +6,22 @@ import logo from "../../assets/images/logo.png";
 import ClosingModal from "../ClosingModal/ClosingModal";
 
 const leistungen = [
-  { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
-  { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
-  { label: "DMP-Programme", path: "/leistungen/dmp" },
-
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
+  { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
+  { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
+  { label: "Adipositas-Sprechstunde", path: "/leistungen/adipositas" },
   {
     label: "Vorsorge und Check-up",
     path: "/leistungen/vorsorge",
   },
+  { label: "Disease-Mamangement-Programme (DMP)", path: "/leistungen/dmp" },
+
   { label: "Impfungen & Reisemedizin", path: "/leistungen/impfungen" },
   {
     label: "Psychosomatische Grundversorgung",
     path: "/leistungen/psychosomatik",
   },
-  { label: "Adipositas-Sprechstunde", path: "/leistungen/adipositas" },
+
   { label: "IGeL-Leistungen", path: "/leistungen/igel" },
 ];
 
