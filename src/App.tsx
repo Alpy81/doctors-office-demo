@@ -14,6 +14,7 @@ import Vorsorge from "./pages/Leistungen/Vorsorge";
 import Impfungen from "./pages/Leistungen/Impfungen";
 import Psychosomatik from "./pages/Leistungen/Psychosomatik";
 import DMP from "./pages/Leistungen/DMP";
+import DMPDiabetologie from "./pages/Leistungen/DMPDiabetologie";
 import Adipositas from "./pages/Leistungen/Adipositas";
 import Hypertonie from "./pages/Leistungen/Hypertonie";
 import IGeL from "./pages/Leistungen/IGeL";
@@ -92,6 +93,10 @@ function App() {
         <Route path="/leistungen/impfungen" element={<Impfungen />} />
         <Route path="/leistungen/psychosomatik" element={<Psychosomatik />} />
         <Route path="/leistungen/dmp" element={<DMP />} />
+        <Route
+          path="/leistungen/diabetologie/dmp"
+          element={<DMPDiabetologie />}
+        />
         <Route path="/leistungen/adipositas" element={<Adipositas />} />
         <Route path="/leistungen/hypertonie" element={<Hypertonie />} />
         <Route path="/leistungen/igel" element={<IGeL />} />

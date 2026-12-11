@@ -9,6 +9,7 @@ const leistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
   { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
   { label: "DMP-Programme", path: "/leistungen/dmp" },
+
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
   {
     label: "Vorsorge und Check-up",
@@ -25,7 +26,8 @@ const leistungen = [
 
 const diabetologie = [
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
-  { label: "DMP-Programme", path: "/leistungen/dmp" },
+  { label: "DMP-Programme", path: "/leistungen/diabetologie/dmp" },
+
   { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
 ];
 const schulungen = [
