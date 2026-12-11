@@ -71,7 +71,7 @@ const dmpTyp1 = [
   },
   {
     icon: <Activity size={20} />,
-    text: "Optimierung der Insulintherapie — intensivierte Insulintherapie, Insulinpumptherapie und AID-Systeme",
+    text: "Optimierung der Insulintherapie — intensivierte Insulintherapie, Insulinpumpentherapie und AID-Systeme",
   },
   {
     icon: <ShieldCheck size={20} />,

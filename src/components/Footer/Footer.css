@@ -13,6 +13,11 @@
   );
 }
 
+/* Footer etwas breiter als der Seiteninhalt (Navbar: 1440px) */
+.footer .container {
+  max-width: 1680px;
+}
+
 /* ── Main Grid ── */
 .footer__main {
   display: grid;
@@ -121,6 +126,12 @@
   padding-top: 6px;
 }
 
+.footer__col-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
 .footer__col-title {
   font-family: var(--font-body);
   font-size: var(--fs-sm);
@@ -215,7 +226,38 @@ button.footer__col-link {
 /* ============================================
      RESPONSIVE
      ============================================ */
-@media (max-width: 1024px) {
+
+/* Laptop & Desktop: Marke oben, vier Link-Spalten nebeneinander */
+@media (min-width: 1100px) {
+  .footer__main {
+    grid-template-columns: repeat(4, auto);
+    justify-content: space-between;
+    gap: var(--space-xl);
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+    margin-top: calc(var(--space-md) * -1);
+  }
+
+  .footer__col-link {
+    white-space: nowrap;
+  }
+}
+
+/* Große Bildschirme: Marke und alle Spalten in einer Zeile */
+@media (min-width: 1500px) {
+  .footer__main {
+    grid-template-columns: minmax(220px, 300px) repeat(4, auto);
+  }
+
+  .footer__brand {
+    grid-column: auto;
+  }
+}
+
+/* Tablet: zwei Spalten */
+@media (max-width: 1099px) {
   .footer__main {
     grid-template-columns: 1fr 1fr;
   }
@@ -225,12 +267,12 @@ button.footer__col-link {
   .footer__main {
     grid-template-columns: 1fr;
     gap: var(--space-xl);
-    padding-top: var(--space-lg); /* Logo weiter nach oben */
-    padding-bottom: var(--space-2xl); /* mehr Abstand: Kontakt → Strich */
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-2xl);
   }
 
   /* Navigation näher an Leistungen heranziehen */
-  .footer__col:last-child {
+  .footer__main > .footer__col:last-child {
     margin-top: calc(var(--space-md) * -1);
   }
 

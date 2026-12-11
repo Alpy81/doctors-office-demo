@@ -12,9 +12,28 @@ const leistungen = [
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
   { label: "Vorsorge und Check-up", path: "/leistungen/vorsorge" },
   { label: "Impfungen und Reisemedizin", path: "/leistungen/impfungen" },
-  { label: "Psychosomatik", path: "/leistungen/psychosomatik" },
+  {
+    label: "Psychosomatische Grundversorgung",
+    path: "/leistungen/psychosomatik",
+  },
   { label: "Adipositas-Sprechstunde", path: "/leistungen/adipositas" },
   { label: "IGeL-Leistungen", path: "/leistungen/igel" },
+];
+
+const diabetologie = [
+  { label: "Diabetologie", path: "/leistungen/diabetologie" },
+  { label: "DMP-Programme", path: "/leistungen/diabetologie/dmp" },
+  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
+];
+
+const schulungen = [
+  { label: "Diabetes-Schulung", path: "/leistungen/schulungen-diabetes" },
+  { label: "Hypertonie-Schulungen", path: "/leistungen/schulungen-hypertonie" },
+  { label: "Asthma-Schulung", path: "/leistungen/schulungen-asthma" },
+  {
+    label: "Herzinsuffizienz-Schulung",
+    path: "/leistungen/schulungen-herzinsuffizienz",
+  },
 ];
 
 const navigation = [
@@ -53,9 +72,8 @@ export default function Footer() {
             </NavLink>
             <div className="footer__divider" />
             <p className="footer__brand-text">
-              Ihre Praxis für Diabetologie und hausärztliche Versorgung in
-              Frankfurt am Main — mit Kompetenz, Fürsorge und modernster
-              Medizin.
+              Ihre diabetologische Schwerpunktpraxis und
+              hausärztlich-internistische Praxis in Frankfurt-Fechenheim.
             </p>
             <div className="footer__brand-badge">
               <span className="footer__brand-badge-dot" />
@@ -70,6 +88,37 @@ export default function Footer() {
             <h4 className="footer__col-title">Leistungen</h4>
             <nav className="footer__col-links">
               {leistungen.map((item) => (
+                <NavLink
+                  key={item.path}
+                  to={item.path}
+                  className="footer__col-link"
+                >
+                  {item.label}
+                </NavLink>
+              ))}
+            </nav>
+          </div>
+
+          {/* Diabetologie & Schulungen */}
+          <div className="footer__col">
+            <h4 className="footer__col-title">Diabetologie</h4>
+            <nav className="footer__col-links">
+              {diabetologie.map((item) => (
+                <NavLink
+                  key={item.path}
+                  to={item.path}
+                  className="footer__col-link"
+                >
+                  {item.label}
+                </NavLink>
+              ))}
+            </nav>
+          </div>
+
+          <div className="footer__col">
+            <h4 className="footer__col-title">Schulungen</h4>
+            <nav className="footer__col-links">
+              {schulungen.map((item) => (
                 <NavLink
                   key={item.path}
                   to={item.path}
@@ -112,8 +161,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="footer__bottom">
           <span className="footer__bottom-copy">
-            © {new Date().getFullYear()} Praxis Dr. Chadli · Alle Rechte
-            vorbehalten
+            © {new Date().getFullYear()} Praxis Chadli · Alle Rechte vorbehalten
           </span>
           <div className="footer__bottom-links">
             {legalLinks.map((item) => (
