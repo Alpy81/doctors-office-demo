@@ -156,29 +156,31 @@
   gap: 8px;
   transition:
     color var(--transition-fast),
-    gap var(--transition-fast);
+    transform var(--transition-fast);
 }
 
 .footer__col-link::before {
   content: "";
-  width: 14px;
+  width: 20px;
   height: 1px;
   background: var(--color-secondary);
   border-radius: var(--radius-full);
   opacity: 0.5;
+  transform: scaleX(0.7);
+  transform-origin: left center;
   transition:
-    width var(--transition-fast),
+    transform var(--transition-fast),
     opacity var(--transition-fast);
   flex-shrink: 0;
 }
 
 .footer__col-link:hover {
   color: var(--color-white);
-  gap: 12px;
+  transform: translateX(4px);
 }
 
 .footer__col-link:hover::before {
-  width: 20px;
+  transform: scaleX(1);
   opacity: 1;
 }
 
