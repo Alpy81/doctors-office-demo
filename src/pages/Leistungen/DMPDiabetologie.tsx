@@ -362,7 +362,7 @@ export default function DMPDiabetologie() {
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar">
+            <aside className="leistung-sidebar leistung-sidebar--offset-dmp">
               {/* CTA Card */}
               <div className="leistung-sidebar__card leistung-sidebar__card--cta">
                 <h3 className="leistung-sidebar__title">Jetzt einschreiben</h3>

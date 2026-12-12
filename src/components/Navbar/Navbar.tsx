@@ -14,7 +14,7 @@ const leistungen = [
     label: "Vorsorge und Check-up",
     path: "/leistungen/vorsorge",
   },
-  { label: "Disease-Mamangement-Programme (DMP)", path: "/leistungen/dmp" },
+  { label: "DMP-Programme", path: "/leistungen/dmp" },
 
   { label: "Impfungen & Reisemedizin", path: "/leistungen/impfungen" },
   {
@@ -26,8 +26,18 @@ const leistungen = [
 ];
 
 const diabetologie = [
-  { label: "Diabetologie", path: "/leistungen/diabetologie" },
-  { label: "DMP-Programme", path: "/leistungen/diabetologie/dmp" },
+  {
+    label: "Diabetologische Schwerpunktpraxis",
+    path: "/leistungen/diabetologie",
+  },
+  {
+    label: "Unser Leistungsspektrum",
+    path: "/leistungen/diabetologie/leistungsspektrum",
+  },
+  {
+    label: "Disease-Management-Programme (DMP)",
+    path: "/leistungen/diabetologie/dmp",
+  },
 
   { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
 ];

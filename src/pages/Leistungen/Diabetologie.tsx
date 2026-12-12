@@ -1,47 +1,64 @@
+import { useState, type ReactNode } from "react";
 import { NavLink } from "react-router-dom";
 import {
   Droplets,
-  Stethoscope,
   Baby,
   Activity,
-  Heart,
-  BookOpen,
-  ClipboardList,
   FlaskConical,
-  Microscope,
   ShieldCheck,
-  Users,
   CalendarCheck,
   ArrowRight,
   ChevronRight,
+  Dna,
+  ShieldAlert,
+  Pill,
+  RotateCcw,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import instrument from "../../assets/images/instrument.jpg";
 
-const schwerpunkte = [
+const diabetesTypen = [
   {
-    icon: <Microscope size={20} />,
-    text: "Diagnostik: Feststellung des Diabetestyps – Typ 1, Typ 2, Schwangerschaftsdiabetes sowie Sonderformen (LADA, MODY, pankreopriver Diabetes)",
+    icon: <Droplets size={22} />,
+    title: "Diabetes mellitus Typ 1",
+    front:
+      "Ein absoluter Mangel des lebenswichtigen Hormons Insulin kennzeichnet den Typ-1-Diabetes. Die Erkrankung kann auch im höheren Lebensalter auftreten.",
+    back: "Bei Typ-1-Diabetes handelt es sich um eine Autoimmunerkrankung. Das körpereigene Immunsystem zerstört die insulinproduzierenden Zellen der Bauchspeicheldrüse, sodass nicht mehr ausreichend Insulin gebildet werden kann. Die Erkrankung beginnt häufig im Kindes- oder Jugendalter und macht eine lebenslange Insulintherapie erforderlich.",
   },
   {
-    icon: <Stethoscope size={20} />,
-    text: "Individuelle Therapie: Lebensstilberatung, Tabletten, GLP-1 Rezeptor-Agonisten und duale GIP/GLP-1-Rezeptor-Agonisten bis hin zu verschiedenen Insulintherapien (konventionelle und intensivierte Insulintherapie, Insulinpumpentherapie und AID-Systeme)",
+    icon: <Activity size={22} />,
+    title: "Diabetes mellitus Typ 2",
+    front:
+      "Typ-2-Diabetes ist eine Stoffwechselerkrankung, bei der die Wirkung des Insulins vermindert ist. Infolgedessen steigen die Blutzuckerwerte an.",
+    back: "Durch eine gesunde Ernährung, regelmäßige Bewegung und bei Bedarf eine Gewichtsreduktion lässt sich der Typ-2-Diabetes häufig positiv beeinflussen. Abhängig vom Krankheitsverlauf kann zusätzlich eine medikamentöse Therapie notwendig sein.",
   },
   {
-    icon: <Baby size={20} />,
-    text: "Kinderwunsch & Schwangerschaft: Beratung bei Kinderwunsch sowie Behandlung und Schulung bei vorbestehendem Diabetes und Gestationsdiabetes",
+    icon: <Baby size={22} />,
+    title: "Schwangerschaftsdiabetes (Gestationsdiabetes)",
+    front:
+      "Gestationsdiabetes entwickelt sich während der Schwangerschaft. Hormonelle Veränderungen können die Insulinwirkung vermindern und dadurch zu erhöhten Blutzuckerwerten führen.",
+    back: "Durch eine rechtzeitige Diagnose und eine gezielte Behandlung während der Schwangerschaft lässt sich das Risiko für Komplikationen bei Mutter und Kind verringern. Auch das langfristige Diabetesrisiko sollte bei der weiteren Betreuung berücksichtigt werden.",
   },
   {
-    icon: <Activity size={20} />,
-    text: "Moderne Glukosemessung: Einsatz von rtCGM- und FGM-Systemen für eine präzise Blutzuckerkontrolle",
+    icon: <Dna size={22} />,
+    title: "MODY (Maturity Onset Diabetes of the Young)",
+    front:
+      "MODY bezeichnet eine seltene, genetisch bedingte Diabetesform, die sich häufig bereits in jungen Jahren bemerkbar macht.",
+    back: "Aufgrund seiner Erscheinungsform wird MODY häufig zunächst mit Typ-1- oder Typ-2-Diabetes verwechselt. Die Diagnose kann durch genetische Untersuchungen gesichert werden. Betroffen sind oftmals junge Menschen, auch ohne typische Risikofaktoren wie Übergewicht.",
   },
   {
-    icon: <Heart size={20} />,
-    text: "Folge- & Begleiterkrankungen: Früherkennung von diabetischem Fußsyndrom, Neuropathie, Gefäß-, Herz- und Nierenerkrankungen sowie Bluthochdruck und Fettstoffwechselstörungen",
+    icon: <ShieldAlert size={22} />,
+    title: "LADA (Latent Autoimmune Diabetes in Adults)",
+    front:
+      "LADA ist eine autoimmune Diabetesform im Erwachsenenalter, bei der die insulinproduzierenden Zellen der Bauchspeicheldrüse nach und nach zerstört werden.",
+    back: "Wegen des langsamen Krankheitsverlaufs wird LADA anfangs häufig als Typ-2-Diabetes diagnostiziert. Im weiteren Verlauf ist meist eine Insulintherapie erforderlich. Eine frühzeitige Erkennung und eine gezielte Behandlung sind wichtig, um diabetesbedingte Komplikationen zu vermeiden.",
   },
   {
-    icon: <BookOpen size={20} />,
-    text: "Schulungen: Praxisnahe Einzel- und Gruppenschulungen für Patienten und Angehörige zur Stärkung von Wissen und Handlungssicherheit",
+    icon: <Pill size={22} />,
+    title: "Sekundärer Diabetes",
+    front:
+      "Ein sekundärer Diabetes kann durch andere Erkrankungen oder die Einnahme bestimmter Medikamente, beispielsweise Kortison, entstehen. Dabei werden die Insulinproduktion oder die Insulinwirkung beeinträchtigt.",
+    back: "Zu den möglichen Ursachen zählen das Cushing-Syndrom, eine Pankreatitis sowie weitere hormonelle Störungen. Im Mittelpunkt der Behandlung stehen die Therapie der Grunderkrankung und, falls erforderlich, eine entsprechende Anpassung der Diabetesbehandlung.",
   },
 ];
 
@@ -64,60 +81,6 @@ const checkups = [
   },
 ];
 
-const dmpTyp1 = [
-  {
-    icon: <Droplets size={20} />,
-    text: "Regelmäßige HbA1c-Kontrollen und individuelle Therapieanpassung",
-  },
-  {
-    icon: <Activity size={20} />,
-    text: "Optimierung der Insulintherapie — intensivierte Insulintherapie, Insulinpumpentherapie und AID-Systeme",
-  },
-  {
-    icon: <ShieldCheck size={20} />,
-    text: "Früherkennung und Behandlung von Folgeerkrankungen wie Neuropathie, Nephropathie und Retinopathie",
-  },
-  {
-    icon: <BookOpen size={20} />,
-    text: "Strukturierte Schulungen zur Stärkung der Eigenverantwortung und Handlungssicherheit",
-  },
-  {
-    icon: <Heart size={20} />,
-    text: "Betreuung bei Begleiterkrankungen wie Bluthochdruck und Fettstoffwechselstörungen",
-  },
-  {
-    icon: <ClipboardList size={20} />,
-    text: "Führung und Aktualisierung des Diabetes-Passes sowie vollständige Dokumentation",
-  },
-];
-
-const dmpTyp2 = [
-  {
-    icon: <Stethoscope size={20} />,
-    text: "Umfassende Erstuntersuchung und Einschreibung ins DMP mit individuellem Behandlungsplan",
-  },
-  {
-    icon: <Droplets size={20} />,
-    text: "Regelmäßige Blutzucker- und HbA1c-Kontrollen sowie Anpassung der medikamentösen Therapie",
-  },
-  {
-    icon: <Activity size={20} />,
-    text: "Beratung zu Lebensstiländerungen: Ernährung, Bewegung und Gewichtsreduktion",
-  },
-  {
-    icon: <ShieldCheck size={20} />,
-    text: "Vorsorgeuntersuchungen zur Früherkennung diabetischer Folgeschäden an Augen, Nieren, Nerven und Gefäßen",
-  },
-  {
-    icon: <Users size={20} />,
-    text: "Einbeziehung von Angehörigen und koordinierte Zusammenarbeit mit Fachärzten und Therapeuten",
-  },
-  {
-    icon: <BookOpen size={20} />,
-    text: "Teilnahme an Schulungsprogrammen zur Stärkung von Wissen und Eigenverantwortung",
-  },
-];
-
 const weitereLeistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
   { label: "Internistische Leistungen", path: "/leistungen/internistisch" },
@@ -125,6 +88,60 @@ const weitereLeistungen = [
   { label: "DMP-Programme", path: "/leistungen/dmp" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
 ];
+
+type FlipCardProps = {
+  icon: ReactNode;
+  title: string;
+  front: string;
+  back: string;
+};
+
+function FlipCard({ icon, title, front, back }: FlipCardProps) {
+  const [flipped, setFlipped] = useState(false);
+
+  return (
+    <div className={`flipcard${flipped ? " flipcard--flipped" : ""}`}>
+      <div className="flipcard__inner">
+        {/* Vorderseite */}
+        <div
+          className="flipcard__face flipcard__face--front"
+          aria-hidden={flipped}
+        >
+          <div className="flipcard__icon">{icon}</div>
+          <h3 className="flipcard__title">{title}</h3>
+          <p className="flipcard__text">{front}</p>
+          <button
+            type="button"
+            className="flipcard__btn"
+            onClick={() => setFlipped(true)}
+            tabIndex={flipped ? -1 : 0}
+          >
+            Mehr erfahren
+            <ArrowRight size={14} />
+          </button>
+        </div>
+
+        {/* Rückseite */}
+        <div
+          className="flipcard__face flipcard__face--back"
+          aria-hidden={!flipped}
+        >
+          <h3 className="flipcard__title">{title}</h3>
+          <p className="flipcard__text">{back}</p>
+          <button
+            type="button"
+            className="flipcard__btn"
+            onClick={() => setFlipped(false)}
+            tabIndex={flipped ? 0 : -1}
+          >
+            <RotateCcw size={14} />
+            Zurück
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export default function Diabetologie() {
   return (
@@ -177,68 +194,35 @@ export default function Diabetologie() {
                 dass Sie Ihren Diabetes verstehen und sicher damit leben können.
               </p>
 
-              {/* Schwerpunkte */}
+              {/* Diabetes-Typen (Flip-Karten) */}
               <div>
                 <h2 className="leistung-content__section-title">
-                  Unsere Schwerpunkte im Überblick
+                  Diabetes-Typen im Überblick
                 </h2>
-                <div className="leistung-list">
-                  {schwerpunkte.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
+                <div className="flipcard-grid">
+                  {diabetesTypen.map((item) => (
+                    <FlipCard key={item.title} {...item} />
                   ))}
                 </div>
               </div>
 
-              {/* DMP Diabetes Typ 1 */}
-              <div>
-                <h2 className="leistung-content__section-title">
-                  DMP Diabetes Typ 1
-                </h2>
-                <div className="leistung-list">
-                  {dmpTyp1.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
+              {/* Hinweis-Banner zu Diabetes-Schulungen */}
+              <div className="leistung-hint">
+                <div className="leistung-hint__text">
+                  <span className="leistung-hint__label">
+                    Wissen & Sicherheit im Alltag
+                  </span>
+                  <span className="leistung-hint__title">
+                    Unsere Diabetes-Schulungen
+                  </span>
                 </div>
-              </div>
-
-              {/* DMP Diabetes Typ 2 */}
-              <div>
-                <h2 className="leistung-content__section-title">
-                  DMP Diabetes Typ 2
-                </h2>
-                <div className="leistung-list">
-                  {dmpTyp2.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Hinweis-Banner zu Diabetes-Schulungen */}
-                <div className="leistung-hint">
-                  <div className="leistung-hint__text">
-                    <span className="leistung-hint__label">
-                      Wissen & Sicherheit im Alltag
-                    </span>
-                    <span className="leistung-hint__title">
-                      Unsere Diabetes-Schulungen
-                    </span>
-                  </div>
-                  <NavLink
-                    to="/leistungen/schulungen-diabetes"
-                    className="leistung-hint__btn"
-                  >
-                    Mehr erfahren
-                    <ArrowRight size={16} />
-                  </NavLink>
-                </div>
+                <NavLink
+                  to="/leistungen/schulungen-diabetes"
+                  className="leistung-hint__btn"
+                >
+                  Mehr erfahren
+                  <ArrowRight size={16} />
+                </NavLink>
               </div>
 
               {/* Check-ups */}

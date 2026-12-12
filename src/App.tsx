@@ -10,6 +10,7 @@ import Home from "./pages/Home";
 import Hausaerztlich from "./pages/Leistungen/Hausaerztlich";
 import Internistisch from "./pages/Leistungen/Internistisch";
 import Diabetologie from "./pages/Leistungen/Diabetologie";
+import Leistungsspektrum from "./pages/Leistungen/Leistungsspektrum";
 import Vorsorge from "./pages/Leistungen/Vorsorge";
 import Impfungen from "./pages/Leistungen/Impfungen";
 import Psychosomatik from "./pages/Leistungen/Psychosomatik";
@@ -96,6 +97,10 @@ function App() {
         <Route
           path="/leistungen/diabetologie/dmp"
           element={<DMPDiabetologie />}
+        />
+        <Route
+          path="/leistungen/diabetologie/leistungsspektrum"
+          element={<Leistungsspektrum />}
         />
         <Route path="/leistungen/adipositas" element={<Adipositas />} />
         <Route path="/leistungen/hypertonie" element={<Hypertonie />} />
