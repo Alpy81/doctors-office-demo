@@ -4,12 +4,18 @@ import {
   ShieldCheck,
   Users,
   Sun,
-  Heart,
   ClipboardList,
   ArrowRight,
   ChevronRight,
-  Baby,
+  Wind,
+  Flame,
+  Thermometer,
+  Brain,
+  Bug,
+  CalendarCheck,
   Globe,
+  Plane,
+  Info,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
@@ -17,35 +23,76 @@ import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 const impfungen = [
   {
     icon: <ShieldCheck size={20} />,
-    text: "Grund- und Auffrischimpfungen nach STIKO-Empfehlungen: Tetanus, Diphtherie, Keuchhusten, Masern, Mumps, Röteln, Polio, Hepatitis B, Windpocken, Gürtelrose, HPV",
+    title: "Grund- und Auffrischimpfungen",
+    text: "Tetanus, Diphtherie, Pertussis (Keuchhusten), Poliomyelitis, Masern, Mumps, Röteln, Hepatitis B und Varizellen (Windpocken).",
   },
   {
     icon: <Sun size={20} />,
-    text: "Saisonale Impfungen: Grippeschutzimpfung und COVID-19",
+    title: "Saisonale Impfungen",
+    text: "Grippeschutzimpfung (Influenza) und COVID-19.",
+  },
+  {
+    icon: <Wind size={20} />,
+    title: "Pneumokokken-Impfung",
+    text: "Schutz vor schweren Pneumokokken-Erkrankungen.",
+  },
+  {
+    icon: <Flame size={20} />,
+    title: "Herpes-Zoster-Impfung",
+    text: "Schutz vor Gürtelrose.",
+  },
+  {
+    icon: <Thermometer size={20} />,
+    title: "RSV-Impfung",
+    text: "Schutz vor Erkrankungen durch das Respiratorische Synzytial-Virus bei Personen mit entsprechender Impfempfehlung.",
   },
   {
     icon: <Users size={20} />,
-    text: "Impfungen für Risikogruppen: Hepatitis B, Pneumokokken und weitere",
+    title: "HPV-Impfung",
+    text: "Schutz vor HPV-bedingten Erkrankungen bei Mädchen und Jungen.",
   },
   {
-    icon: <Baby size={20} />,
-    text: "HPV-Impfung für Mädchen und Jungen — Schutz vor Gebärmutterhalskrebs und weiteren HPV-bedingten Erkrankungen",
+    icon: <Brain size={20} />,
+    title: "Meningokokken-Impfung",
+    text: "Schutz vor schweren Meningokokken-Erkrankungen.",
   },
   {
-    icon: <Heart size={20} />,
-    text: "Meningokokken-Impfung — Schutz vor bakterieller Hirnhautentzündung",
-  },
-  {
-    icon: <Globe size={20} />,
-    text: "Reiseimpfungen und Reisemedizinische Beratung — optimal vorbereitet für Ihre Reise",
+    icon: <Bug size={20} />,
+    title: "FSME-Impfung",
+    text: "Schutz vor Frühsommer-Meningoenzephalitis.",
   },
   {
     icon: <ClipboardList size={20} />,
-    text: "Impfpassprüfung und -ergänzung — wir behalten Ihren Impfschutz im Blick",
+    title: "Impfpasskontrolle und Impfberatung",
+    text: "Überprüfung Ihres aktuellen Impfstatus und Ergänzung fehlender Impfungen.",
+  },
+  {
+    icon: <CalendarCheck size={20} />,
+    title: "Individueller Impfplan",
+    text: "Abgestimmt auf Ihr Alter, Ihren Gesundheitszustand und Ihre Lebenssituation.",
+  },
+];
+
+const reiseangebot = [
+  {
+    icon: <Globe size={20} />,
+    text: "Individuelle reisemedizinische Beratung",
+  },
+  {
+    icon: <ShieldCheck size={20} />,
+    text: "Überprüfung des vorhandenen Impfschutzes",
+  },
+  {
+    icon: <CalendarCheck size={20} />,
+    text: "Erstellung eines individuellen Reiseimpfplans",
   },
   {
     icon: <Syringe size={20} />,
-    text: "Erstellung eines individuellen Impfplans — abgestimmt auf Ihr Alter, Ihren Gesundheitszustand und Ihre Lebensweise",
+    text: "Reiseimpfungen, beispielsweise gegen Hepatitis A, Hepatitis B und Typhus",
+  },
+  {
+    icon: <Plane size={20} />,
+    text: "Empfehlungen zur Gesundheitsvorsorge während Ihrer Reise",
   },
 ];
 
@@ -63,7 +110,7 @@ export default function Impfungen() {
       {/* Hero */}
       <section className="leistung-hero">
         <div className="leistung-hero__bg">
-          <img src={behandlungsraum} alt="Impfungen" />
+          <img src={behandlungsraum} alt="Impfungen & Reisemedizin" />
         </div>
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
@@ -76,18 +123,17 @@ export default function Impfungen() {
             <ChevronRight size={14} />
             <span>Leistungen</span>
             <ChevronRight size={14} />
-            <span>Impfungen</span>
+            <span>Impfungen und Reisemedizin</span>
           </div>
           <div className="leistung-hero__tag">
             <Syringe size={14} />
-            Impfschutz & Prävention
+            Impfschutz und Prävention
           </div>
-          <h1 className="leistung-hero__title">Impfungen</h1>
+          <h1 className="leistung-hero__title">Impfungen und Reisemedizin</h1>
           <p className="leistung-hero__subtitle">
-            Ein aktueller Impfschutz ist ein wichtiger Bestandteil der
-            Gesundheitsvorsorge. Wir unterstützen Sie dabei, Ihre Impfungen im
-            Blick zu behalten, und beraten Sie individuell zu sinnvollen
-            Auffrischungen — für Sie und Ihre Familie.
+            Ein guter Impfschutz ist ein wichtiger Bestandteil der
+            Gesundheitsvorsorge. Impfungen schützen nicht nur Sie selbst,
+            sondern auch Ihre Familie und Ihr Umfeld.
           </p>
         </div>
       </section>
@@ -99,14 +145,14 @@ export default function Impfungen() {
             {/* Content */}
             <div className="leistung-content">
               <p className="leistung-content__intro">
-                Impfungen schützen nicht nur Sie selbst, sondern auch Ihr Umfeld
-                — besonders vulnerable Personen wie Säuglinge, ältere Menschen
-                und Immungeschwächte. In unserer Praxis beraten wir Sie
-                umfassend zu allen empfohlenen Impfungen und erstellen gemeinsam
-                mit Ihnen einen individuellen Impfplan, der zu Ihrem Leben
-                passt.
+                In der Praxis Chadli beraten wir Sie individuell zu empfohlenen
+                Schutzimpfungen gemäß den Empfehlungen der Ständigen
+                Impfkommission (STIKO). Dabei berücksichtigen wir Ihr Alter,
+                Ihren Gesundheitszustand, mögliche Vorerkrankungen und Ihre
+                persönlichen Bedürfnisse.
               </p>
 
+              {/* Impfangebot */}
               <div>
                 <h2 className="leistung-content__section-title">
                   Unser Impfangebot im Überblick
@@ -115,9 +161,122 @@ export default function Impfungen() {
                   {impfungen.map((item, i) => (
                     <div className="leistung-list__item" key={i}>
                       <div className="leistung-list__icon">{item.icon}</div>
+                      <span className="leistung-list__text">
+                        <strong>{item.title}:</strong> {item.text}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Reiseimpfungen & reisemedizinische Beratung */}
+              <div>
+                <h2 className="leistung-content__section-title">
+                  Reiseimpfungen und reisemedizinische Beratung
+                </h2>
+
+                <div className="leistung-note">
+                  <Info size={20} className="leistung-note__icon" />
+                  <div className="leistung-note__body">
+                    <span className="leistung-note__label">
+                      IGeL-Leistungen
+                    </span>
+                    <p className="leistung-note__text">
+                      Selbstzahlerleistungen
+                    </p>
+                  </div>
+                </div>
+
+                <p
+                  className="leistung-content__intro"
+                  style={{ marginTop: "var(--space-md)" }}
+                >
+                  Eine gute gesundheitliche Vorbereitung ist besonders bei
+                  Reisen ins Ausland wichtig. Wir beraten Sie individuell über
+                  mögliche Gesundheitsrisiken, empfohlene Reiseimpfungen und
+                  geeignete Schutzmaßnahmen für Ihr Reiseziel.
+                </p>
+
+                <p
+                  className="leistung-content__intro"
+                  style={{
+                    marginTop: "var(--space-md)",
+                    marginBottom: "var(--space-md)",
+                    fontWeight: 600,
+                  }}
+                >
+                  Unser Angebot umfasst:
+                </p>
+
+                <div className="leistung-list">
+                  {reiseangebot.map((item, i) => (
+                    <div className="leistung-list__item" key={i}>
+                      <div className="leistung-list__icon">{item.icon}</div>
                       <span className="leistung-list__text">{item.text}</span>
                     </div>
                   ))}
+                </div>
+
+                <p
+                  className="leistung-content__intro"
+                  style={{ marginTop: "var(--space-md)" }}
+                >
+                  Bitte vereinbaren Sie Ihren Beratungstermin möglichst
+                  frühzeitig vor Reisebeginn.
+                </p>
+              </div>
+
+              {/* Kostenübernahme */}
+              <div>
+                <h2 className="leistung-content__section-title">
+                  Kostenübernahme
+                </h2>
+                <p className="leistung-content__intro">
+                  Die von der gesetzlichen Krankenversicherung vorgesehenen
+                  Schutzimpfungen werden bei entsprechender Indikation von den
+                  gesetzlichen Krankenkassen übernommen.
+                </p>
+                <p
+                  className="leistung-content__intro"
+                  style={{ marginTop: "var(--space-md)" }}
+                >
+                  Reisemedizinische Beratungen und Reiseimpfungen für private
+                  Auslandsreisen sind in der Regel individuelle
+                  Gesundheitsleistungen (IGeL). Viele Krankenkassen erstatten
+                  diese Kosten ganz oder teilweise. Bitte informieren Sie sich
+                  vorab bei Ihrer Krankenkasse.
+                </p>
+                <p
+                  className="leistung-content__intro"
+                  style={{ marginTop: "var(--space-md)" }}
+                >
+                  Über die voraussichtlichen Kosten informieren wir Sie vor
+                  Beginn der Behandlung.
+                </p>
+              </div>
+
+              {/* Termin */}
+              <div>
+                <h2 className="leistung-content__section-title">
+                  Termin zur Impfberatung vereinbaren
+                </h2>
+                <p className="leistung-content__intro">
+                  Bitte bringen Sie zu Ihrem Termin Ihren Impfpass mit. Wir
+                  beraten Sie gerne und unterstützen Sie dabei, Ihren Impfschutz
+                  auf dem aktuellen Stand zu halten.
+                </p>
+
+                <div className="leistung-hint">
+                  <div className="leistung-hint__text">
+                    <span className="leistung-hint__label">Impfberatung</span>
+                    <span className="leistung-hint__title">
+                      Termin zur Impfberatung anfragen
+                    </span>
+                  </div>
+                  <NavLink to="/kontakt" className="leistung-hint__btn">
+                    Termin anfragen
+                    <ArrowRight size={16} />
+                  </NavLink>
                 </div>
               </div>
             </div>

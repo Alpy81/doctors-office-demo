@@ -1,4 +1,12 @@
-import { MapPin, Clock, Phone, Mail, ArrowRight } from "lucide-react";
+import {
+  MapPin,
+  Clock,
+  Phone,
+  Mail,
+  Printer,
+  Contact,
+  ArrowRight,
+} from "lucide-react";
 import "./KontaktPreview.css";
 
 const hours = [
@@ -93,7 +101,7 @@ export default function KontaktPreview() {
           <div className="kontakt-preview__block">
             <div className="kontakt-preview__block-header">
               <div className="kontakt-preview__block-icon">
-                <Phone size={20} />
+                <Contact size={20} />
               </div>
               <span className="kontakt-preview__block-label">Kontakt</span>
             </div>
@@ -116,6 +124,19 @@ export default function KontaktPreview() {
               </div>
               <div className="kontakt-preview__contact-item">
                 <div className="kontakt-preview__contact-icon">
+                  <Printer size={16} />
+                </div>
+                <div className="kontakt-preview__contact-info">
+                  <span className="kontakt-preview__contact-label">
+                    Telefax
+                  </span>
+                  <span className="kontakt-preview__contact-value">
+                    +49 (69) 94 13 92 18
+                  </span>
+                </div>
+              </div>
+              <div className="kontakt-preview__contact-item">
+                <div className="kontakt-preview__contact-icon">
                   <Mail size={16} />
                 </div>
                 <div className="kontakt-preview__contact-info">
@@ -124,7 +145,7 @@ export default function KontaktPreview() {
                     href="mailto:info@praxis-chadli.de"
                     className="kontakt-preview__contact-value"
                   >
-                    info@praxis-chadli.de
+                    kontakt@praxis-chadli.de
                   </a>
                 </div>
               </div>
