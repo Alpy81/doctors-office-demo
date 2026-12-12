@@ -118,7 +118,7 @@ export default function KontaktPreview() {
                     href="tel:+4969941392118"
                     className="kontakt-preview__contact-value"
                   >
-                    +49 (69) 94 13 92 118
+                    +49 (69) 41 24 30
                   </a>
                 </div>
               </div>

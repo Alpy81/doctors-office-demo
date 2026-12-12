@@ -271,7 +271,7 @@ export default function Kontakt() {
                         href="tel:06941 2430"
                         className="kontakt-sidebar__item-value"
                       >
-                        +49 (69) 941 392 118
+                        +49 (69) 41 24 30
                       </a>
                     </div>
                   </div>
