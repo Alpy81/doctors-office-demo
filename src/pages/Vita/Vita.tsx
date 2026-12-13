@@ -5,16 +5,16 @@ import "./Vita.css";
 // Akademische Abschlüsse Nawel Chiali
 const abschluesse = [
   {
-    title: "Master Science Ernährungswissenschaften",
-    focus: "Schwerpunkt: Ernährungsphysiologie und Gesundheit",
+    title: "Master - Ernährungswissenschaften",
+    focus: "Fachrichtung: Ernährungsphysiologie und Gesundheit",
   },
   {
-    title: "Master Gesundheitswissenschaften",
+    title: "Master - Gesundheitswissenschaften",
     focus: "Schwerpunkt: Humanpathologie",
   },
   {
-    title: "Biologie (Bachelor Niveau)",
-    focus: "Schwerpunkt: Zellbiologie und Genetik",
+    title: "Biologie (Bachelor Ebene)",
+    focus: "Fachrichtung: Zelluläre Biologie und Genetik",
   },
 ];
 

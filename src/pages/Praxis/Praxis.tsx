@@ -17,17 +17,17 @@ const raeume = [
   {
     image: behandlungsraum2,
     title: "Behandlungszimmer",
-    text: "Modernste Ausstattung für eine präzise Diagnostik und individuelle Behandlung.",
+    text: "Räume für medizinische Untersuchungen und Behandlungen.",
   },
   {
     image: sprechzimmer,
-    title: "Sprechzimmer",
-    text: "Ein ruhiger, angenehmer Raum für persönliche Gespräche und Beratungen.",
+    title: "Schulungsraum",
+    text: "Raum für Gruppenschulungen im Rahmen unserer verschiedenen Schulungsprogramme.",
   },
   {
     image: tresen,
     title: "Empfang & Anmeldung",
-    text: "Freundlicher Empfang, Rezeptausgabe und kompetente Beratung — immer für Sie da.",
+    text: "Ihre erste Anlaufstelle für Termine, Rezepte und organisatorische Fragen.",
   },
 ];
 
@@ -38,15 +38,16 @@ const philosophie = [
     text: "Wir nehmen uns Zeit für Ihre Fragen und begleiten Sie individuell und langfristig.",
   },
   {
+    icon: <Droplets size={22} />,
+    title: "Diabetologie und Prävention",
+    text: "Spezialisierte Betreuung bei Diabetes, strukturierte Diabetes-Schulungen und Disease-Management-Programme (DMP)",
+  },
+  {
     icon: <Stethoscope size={22} />,
     title: "Moderne Diagnostik",
     text: "Zeitgemäße Untersuchungsverfahren ermöglichen eine präzise Diagnostik und optimale Therapie.",
   },
-  {
-    icon: <Droplets size={22} />,
-    title: "Diabetologie & Prävention",
-    text: "Spezialisierte Betreuung bei Diabetes sowie strukturierte Schulungs- und DMP-Programme.",
-  },
+
   {
     icon: <ShieldCheck size={22} />,
     title: "Hausärztliche Versorgung",
@@ -247,9 +248,7 @@ export default function Praxis() {
         <div className="container">
           <div className="praxis-rooms__header">
             <span className="praxis-rooms__tag">Unsere Räume</span>
-            <h2 className="praxis-rooms__title">
-              Moderne Praxis —<br /> angenehme Atmosphäre
-            </h2>
+            <h2 className="praxis-rooms__title">Einblick in unsere Praxis</h2>
           </div>
           <div className="praxis-rooms__grid">
             {raeume.map((r, i) => (
