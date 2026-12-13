@@ -1,15 +1,5 @@
 import { NavLink } from "react-router-dom";
-import {
-  Users,
-  ChevronRight,
-  User,
-  GraduationCap,
-  Stethoscope,
-  Droplets,
-  HeartPulse,
-  Weight,
-  Ambulance,
-} from "lucide-react";
+import { Users, ChevronRight, User, GraduationCap } from "lucide-react";
 import "./Vita.css";
 
 // Akademische Abschlüsse Nawel Chiali
@@ -30,11 +20,11 @@ const abschluesse = [
 
 // Qualifikationen Dr. Chadli
 const qualifikationen = [
-  { icon: <Stethoscope size={16} />, text: "Facharzt für Innere Medizin" },
-  { icon: <Droplets size={16} />, text: "Diabetologe DDG/LÄKH" },
-  { icon: <HeartPulse size={16} />, text: "Hypertensiologe DHL" },
-  { icon: <Weight size={16} />, text: "Adiposiologe DAG/DDG" },
-  { icon: <Ambulance size={16} />, text: "Notarzt" },
+  "Facharzt für Innere Medizin",
+  "Diabetologe DDG/LÄKH",
+  "Hypertensiologe DHL",
+  "Adiposiologe DAG/DDG",
+  "Notarzt",
 ];
 
 export default function Vita() {
@@ -94,13 +84,12 @@ export default function Vita() {
                 </h2>
                 <ul className="team-page-doctor__qualis">
                   {qualifikationen.map((q) => (
-                    <li className="team-page-doctor__quali" key={q.text}>
-                      <div className="team-page-doctor__quali-icon">
-                        {q.icon}
+                    <li className="team-page-card__degree" key={q}>
+                      <div className="team-page-card__degree-text">
+                        <span className="team-page-card__degree-title">
+                          {q}
+                        </span>
                       </div>
-                      <span className="team-page-doctor__quali-text">
-                        {q.text}
-                      </span>
                     </li>
                   ))}
                 </ul>

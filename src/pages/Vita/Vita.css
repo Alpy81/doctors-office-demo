@@ -305,6 +305,7 @@
   gap: var(--space-sm) var(--space-lg);
   margin-top: var(--space-md);
   text-align: left;
+  width: 100%;
 }
 
 .team-page-doctor__quali {

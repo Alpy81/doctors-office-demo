@@ -167,7 +167,7 @@
 }
 
 #spezial {
-  color: red;
+  color: var(--color-secondary);
 }
 
 /* ── Statistiken ── */

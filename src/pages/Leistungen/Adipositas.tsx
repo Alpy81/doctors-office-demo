@@ -114,8 +114,7 @@ export default function Adipositas() {
                   <p className="leistung-content__intro">
                     Beim ersten Termin sprechen wir mit Ihnen über Ihre
                     Gewichtsentwicklung, bisherige Behandlungen und Ihre Ziele.
-                    Dabei berücksichtigen wir auch Ihre Medikamente und mögliche
-                    Begleiterkrankungen wie Diabetes oder Bluthochdruck.
+                    Dabei berücksichtigen wir auch Ihre Medikamente.
                   </p>
                 </div>
 

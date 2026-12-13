@@ -88,7 +88,7 @@ const reiseangebot = [
   },
   {
     icon: <Syringe size={20} />,
-    text: "Reiseimpfungen, beispielsweise gegen Hepatitis A, Hepatitis B und Typhus",
+    text: "Reiseimpfungen, beispielsweise gegen Hepatitis A, Tollwut und Typhus",
   },
   {
     icon: <Plane size={20} />,
