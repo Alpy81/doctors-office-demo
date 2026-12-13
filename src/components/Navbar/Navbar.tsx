@@ -14,12 +14,13 @@ const leistungen = [
     label: "Vorsorge und Check-up",
     path: "/leistungen/vorsorge",
   },
-
-  { label: "Impfungen & Reisemedizin", path: "/leistungen/impfungen" },
   {
     label: "DMP-Programme",
     path: "/leistungen/dmpdiabetologie",
   },
+
+  { label: "Impfungen & Reisemedizin", path: "/leistungen/impfungen" },
+
   {
     label: "Psychosomatische Grundversorgung",
     path: "/leistungen/psychosomatik",
