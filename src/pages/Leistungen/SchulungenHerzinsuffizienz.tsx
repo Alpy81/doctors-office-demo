@@ -143,10 +143,7 @@ export default function SchulungenHerzinsuffizienz() {
                       DMP Chronische Herzinsuffizienz
                     </span>
                   </div>
-                  <NavLink
-                    to="/leistungen/diabetologie/dmp"
-                    className="leistung-hint__btn"
-                  >
+                  <NavLink to="/leistungen/dmp" className="leistung-hint__btn">
                     Mehr erfahren
                     <ArrowRight size={16} />
                   </NavLink>

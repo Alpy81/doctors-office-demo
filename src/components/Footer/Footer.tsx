@@ -29,7 +29,6 @@ const diabetologie = [
     label: "Unser Leistungsspektrum",
     path: "/leistungen/diabetologie/leistungsspektrum",
   },
-  { label: "DMP-Programme", path: "/leistungen/diabetologie/dmp" },
   { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
 ];
 

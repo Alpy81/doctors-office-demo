@@ -92,10 +92,7 @@ function App() {
         <Route path="/leistungen/vorsorge" element={<Vorsorge />} />
         <Route path="/leistungen/impfungen" element={<Impfungen />} />
         <Route path="/leistungen/psychosomatik" element={<Psychosomatik />} />
-        <Route
-          path="/leistungen/dmpdiabetologie"
-          element={<DMPDiabetologie />}
-        />
+        <Route path="/leistungen/dmp" element={<DMPDiabetologie />} />
         <Route
           path="/leistungen/diabetologie/leistungsspektrum"
           element={<Leistungsspektrum />}
@@ -109,6 +106,7 @@ function App() {
         <Route path="/karriere" element={<Karriere />} />
         <Route path="/karriere/bewerbung" element={<Bewerbung />} />
         <Route path="/agb" element={<AGB />} />
+
         <Route path="/impressum" element={<Impressum />} />
         <Route path="/datenschutz" element={<Datenschutz />} />
       </Routes>

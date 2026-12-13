@@ -193,7 +193,7 @@ const weitereLeistungen = [
     label: "Diabetologische Schwerpunktpraxis",
     path: "/leistungen/diabetologie",
   },
-  { label: "DMP-Programme", path: "/leistungen/diabetologie/dmp" },
+  { label: "DMP-Programme", path: "/leistungen/dmp" },
   { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
@@ -293,10 +293,7 @@ export default function Leistungsspektrum() {
                       Disease-Management-Programme (DMP)
                     </span>
                   </div>
-                  <NavLink
-                    to="/leistungen/diabetologie/dmp"
-                    className="leistung-hint__btn"
-                  >
+                  <NavLink to="/leistungen/dmp" className="leistung-hint__btn">
                     Mehr erfahren
                     <ArrowRight size={16} />
                   </NavLink>
