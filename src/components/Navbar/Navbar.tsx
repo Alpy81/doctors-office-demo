@@ -16,7 +16,7 @@ const leistungen = [
   },
   {
     label: "DMP-Programme",
-    path: "/leistungen/dmpdiabetologie",
+    path: "/leistungen/dmp",
   },
 
   { label: "Impfungen & Reisemedizin", path: "/leistungen/impfungen" },
@@ -55,6 +55,7 @@ const praxis = [
   { label: "Über uns", path: "/praxis", modal: false },
   { label: "Aktuelles", path: "", modal: true },
   { label: "Team", path: "/vita", modal: false },
+  { label: "Karriere", path: "/karriere", modal: false },
 ];
 
 export default function Navbar() {
@@ -201,10 +202,6 @@ export default function Navbar() {
               ))}
             </div>
           </div>
-          {/* Karriere links neben Kontakt */}
-          <NavLink to="/karriere" className="navbar__link">
-            Karriere
-          </NavLink>
           <NavLink to="/kontakt" className="navbar__link">
             Kontakt
           </NavLink>
@@ -372,13 +369,6 @@ export default function Navbar() {
             </div>
           )}
         </div>
-        <NavLink
-          to="/karriere"
-          className="navbar__mobile-link"
-          onClick={closeMobile}
-        >
-          Karriere
-        </NavLink>
         <NavLink
           to="/kontakt"
           className="navbar__mobile-link"
