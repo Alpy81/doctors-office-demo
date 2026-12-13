@@ -23,30 +23,60 @@ import "./LeistungenPreview.css";
 
 const kategorien = [
   {
+    id: "diabetes",
+    icon: <Activity size={24} />,
+    title: "Diabetes und Stoffwechsel",
+    text: "Unser Schwerpunkt: spezialisierte und einfühlsame Betreuung.",
+    items: [
+      {
+        icon: <Droplets size={26} />,
+        iconClass: "icon--blue",
+        title: "Diabetologie",
+        text: "Spezialisierte Diagnostik, individuelle Therapie und umfassende Betreuung bei allen Diabetesformen, einschließlich Schwangerschaftsdiabetes.",
+        path: "/leistungen/diabetologie",
+      },
+      {
+        icon: <ClipboardList size={26} />,
+        iconClass: "icon--navy",
+        title: "DMP-Programme",
+        text: "Disease-Management-Programme (DMP). Leitliniengerechte Betreuung bei Diabetes mellitus Typ 1 und Typ 2 mit regelmäßigen Kontrolluntersuchungen und gezielter Prävention von Folgeerkrankungen.",
+        path: "/leistungen/dmp",
+      },
+      {
+        icon: <Weight size={26} />,
+        iconClass: "icon--teal",
+        title: "Adipositas-Therapie",
+        text: "Adipositas-Sprechstunde, Individuelle Beratung und moderne Therapiekonzepte zur nachhaltigen Gewichtsreduktion.\nIGeL-Leistung.",
+        path: "/leistungen/adipositas",
+      },
+    ],
+  },
+  {
     id: "grundversorgung",
     icon: <HeartHandshake size={24} />,
     title: "Grundversorgung",
     text: "Ihre erste Anlaufstelle bei allen gesundheitlichen Fragen.",
     items: [
       {
-        icon: <Stethoscope size={26} />,
-        iconClass: "icon--navy",
-        title: "Hausärztliche Versorgung",
-        text: "Umfassende Grundversorgung für Ihre Gesundheit — von der Diagnose bis zur Nachsorge.",
-        path: "/leistungen/hausaerztlich",
-      },
-      {
         icon: <Heart size={26} />,
         iconClass: "icon--red",
         title: "Internistische Leistungen",
-        text: "Innere Medizin auf höchstem Niveau — präzise Diagnostik und individuelle Therapie.",
+        text: "Umfassende Diagnostik, moderne Untersuchungsverfahren und gezielte Therapien auf Grundlage aktueller medizinischer Erkenntnisse.",
         path: "/leistungen/internistisch",
       },
+      {
+        icon: <Stethoscope size={26} />,
+        iconClass: "icon--navy",
+        title: "Hausärztliche Versorgung",
+        text: "Persönliche und umfassende medizinische Betreuung bei akuten und chronischen Erkrankungen sowie langfristige Begleitung in allen Lebensphasen.",
+        path: "/leistungen/hausaerztlich",
+      },
+
       {
         icon: <Brain size={26} />,
         iconClass: "icon--orange",
         title: "Psychosomatische Grundversorgung",
-        text: "Körper und Seele im Gleichgewicht durch einfühlsame psychosomatische Grundversorgung.",
+        text: "Einfühlsame medizinische Betreuung bei seelischen Belastungen und psychomotorischen Beschwerden - mit Blick auf Körper und Seele.",
         path: "/leistungen/psychosomatik",
       },
     ],
@@ -61,86 +91,58 @@ const kategorien = [
         icon: <ShieldCheck size={26} />,
         iconClass: "icon--green",
         title: "Vorsorge und Gesundheits-Check-up",
-        text: "Früherkennung schützt - professionelle Vorsorgeuntersuchungen für jede Lebensphase.",
+        text: "Gezielte Vorsorgeuntersuchungen zur frühzeitigen Erkennung von Erkrankungen und zum langfristigen Erhalt Ihrer Gesundheit.",
         path: "/leistungen/vorsorge",
       },
       {
         icon: <Syringe size={26} />,
         iconClass: "icon--purple",
-        title: "Impfungen",
-        text: "Sicher und gut beraten mit allen empfohlenen Schutzimpfungen für Kinder und Erwachsene.",
+        title: "Impfungen und Reisemedizin",
+        text: "Schutzimpfungen gemäß STIKO-Empfehlungen, individuelle Impfberatung und Reiseimpfungen zum Schutz Ihrer Gesundheit im Alltag und auf Reisen.",
         path: "/leistungen/impfungen",
       },
       {
         icon: <Star size={26} />,
         iconClass: "icon--pink",
         title: "IGeL-Leistungen",
-        text: "Individuelle Gesundheitsleistungen für alle, die mehr für ihre Gesundheit tun möchten.",
+        text: "Ergänzende medizinische Leistungen außerhalb des gesetzlichen Leistungskatalogs, abgestimmt auf Ihre individuellen gesundheitlichen Bedürfnisse.",
         path: "/leistungen/igel",
       },
     ],
   },
-  {
-    id: "diabetes",
-    icon: <Activity size={24} />,
-    title: "Diabetes und Stoffwechsel",
-    text: "Unser Schwerpunkt: spezialisierte und einfühlsame Betreuung.",
-    items: [
-      {
-        icon: <Droplets size={26} />,
-        iconClass: "icon--blue",
-        title: "Diabetologie",
-        text: "Alle Diabetesformen inkl. Schwangerschaftsdiabetes, spezialisierte und einfühlsame Betreuung.",
-        path: "/leistungen/diabetologie",
-      },
-      {
-        icon: <ClipboardList size={26} />,
-        iconClass: "icon--navy",
-        title: "DMP-Programme",
-        text: "Strukturierte Behandlungsprogramme bei Diabetes mellitus Typ 1 und Typ 2 — langfristig und wirksam.",
-        path: "/leistungen/dmp",
-      },
-      {
-        icon: <Weight size={26} />,
-        iconClass: "icon--teal",
-        title: "Adipositas-Therapie",
-        text: "Gewicht nachhaltig im Griff durch individuelle Therapiekonzepte mit anerkannter Zusatzqualifikation.",
-        path: "/leistungen/adipositas",
-      },
-    ],
-  },
+
   {
     id: "schulungen",
     icon: <GraduationCap size={24} />,
     title: "Patientenschulungen",
-    text: "Wissen ist Gesundheit — strukturierte Schulungen für mehr Sicherheit im Alltag.",
+    text: "Strukturierte Schulungen für einen sicheren und selbstständigen Umgang mit Ihrer Erkrankung im Alltag.",
     items: [
       {
         icon: <BookOpen size={26} />,
         iconClass: "icon--teal",
         title: "Diabetes-Schulungen",
-        text: "Wissen ist Gesundheit.\nWir begleiten Sie mit strukturierten Schulungen im Umgang mit Ihrem Diabetes.",
+        text: "Wir unterstützen Sie mit strukturierten Schulungen dabei, Ihren Diabetes besser zu verstehen und sicher im Alltag damit umzugehen.",
         path: "/leistungen/schulungen-diabetes",
       },
       {
         icon: <Gauge size={26} />,
         iconClass: "icon--red",
         title: "Hypertonie-Schulung",
-        text: "Blutdruck verstehen und im Griff behalten — Schulung für Menschen mit Bluthochdruck.",
+        text: "Wir unterstützen Sie dabei, Ihren Blutdruck besser zu verstehen, selbstständig zu kontrollieren und Ihre Therapie im Alltag umzusetzen.",
         path: "/leistungen/schulungen-hypertonie",
       },
       {
         icon: <Wind size={26} />,
         iconClass: "icon--blue",
         title: "Asthma-Schulung",
-        text: "Sicher atmen im Alltag — Schulung zum Umgang mit Asthma und Ihrer Therapie.",
+        text: "Praktische Unterstützung im Umgang mit Asthma, der richtigen Anwendung Ihrer Medikamente und dem Erkennen von Warnzeichen.",
         path: "/leistungen/schulungen-asthma",
       },
       {
         icon: <HeartPulse size={26} />,
         iconClass: "icon--pink",
         title: "HI-Schulung",
-        text: "Herzinsuffienz im Blick — Schulung zu Warnzeichen, Selbstmanagement und Therapie.",
+        text: "Wir unterstützen Sie im Umgang mit Ihrer Erkrankung, beim frühzeitigen Erkennen von Warnzeichen und bei der Umsetzung Ihrer Therapie im Alltag.",
         path: "/leistungen/schulungen-herzinsuffizienz",
       },
     ],
@@ -199,17 +201,6 @@ export default function LeistungenPreview() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* CTA */}
-        <div className="leistungen-preview__cta">
-          <NavLink
-            to="/leistungen/hausaerztlich"
-            className="leistungen-preview__cta-btn"
-          >
-            Alle Leistungen entdecken
-            <ArrowRight size={18} />
-          </NavLink>
         </div>
       </div>
     </section>
