@@ -52,7 +52,8 @@ const typ2Programme = [
   },
   {
     title: "MEDIAS 2 ICT",
-    audience: "Für Menschen mit Typ-2-Diabetes mit Insulintherapie",
+    audience:
+      "Für Menschen mit Typ-2-Diabetes mit intensivierter Insulintherapie (ICT)",
     points: [
       "Sicherer Umgang mit Insulin",
       "Anpassung der Insulindosis",

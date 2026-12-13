@@ -4,8 +4,6 @@ import {
   Droplets,
   Baby,
   Activity,
-  FlaskConical,
-  ShieldCheck,
   CalendarCheck,
   ArrowRight,
   ChevronRight,
@@ -59,25 +57,6 @@ const diabetesTypen = [
     front:
       "Ein sekundärer Diabetes kann durch andere Erkrankungen oder die Einnahme bestimmter Medikamente, beispielsweise Kortison, entstehen. Dabei werden die Insulinproduktion oder die Insulinwirkung beeinträchtigt.",
     back: "Zu den möglichen Ursachen zählen das Cushing-Syndrom, eine Pankreatitis sowie weitere hormonelle Störungen. Im Mittelpunkt der Behandlung stehen die Therapie der Grunderkrankung und, falls erforderlich, eine entsprechende Anpassung der Diabetesbehandlung.",
-  },
-];
-
-const checkups = [
-  {
-    icon: <Droplets size={20} />,
-    text: "Blutzuckermessung (Nüchternblutzucker)",
-  },
-  {
-    icon: <FlaskConical size={20} />,
-    text: "Oraler Glukosetoleranztest (OGTT): Messung des Blutzuckers über mehrere Stunden nach Einnahme einer Glukoselösung",
-  },
-  {
-    icon: <Activity size={20} />,
-    text: "Berechnung des HOMA-Index zur Abklärung einer möglichen Insulinresistenz",
-  },
-  {
-    icon: <ShieldCheck size={20} />,
-    text: "Screening bei Risikopatienten zur frühzeitigen Erkennung von Prädiabetes oder metabolischem Syndrom",
   },
 ];
 
@@ -223,21 +202,6 @@ export default function Diabetologie() {
                   Mehr erfahren
                   <ArrowRight size={16} />
                 </NavLink>
-              </div>
-
-              {/* Check-ups */}
-              <div>
-                <h2 className="leistung-content__section-title">
-                  Weitere Check-ups
-                </h2>
-                <div className="leistung-list">
-                  {checkups.map((item, i) => (
-                    <div className="leistung-list__item" key={i}>
-                      <div className="leistung-list__icon">{item.icon}</div>
-                      <span className="leistung-list__text">{item.text}</span>
-                    </div>
-                  ))}
-                </div>
               </div>
             </div>
 

@@ -195,6 +195,7 @@ export default function Kontakt() {
                     >
                       <option value="">Bitte wählen...</option>
                       <option value="diabetologie">Diabetologie</option>
+                      <option value="adipositas">Adipositas</option>
                     </select>
                   </div>
 
