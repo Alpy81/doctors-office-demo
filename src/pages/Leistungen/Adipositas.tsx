@@ -68,13 +68,13 @@ export default function Adipositas() {
             <ChevronRight size={14} />
             <span>Leistungen</span>
             <ChevronRight size={14} />
-            <span>Adipositas-Therapie</span>
+            <span>Adipositas-Sprechstunde</span>
           </div>
           <div className="leistung-hero__tag">
             <Weight size={14} />
             Gewicht nachhaltig im Griff
           </div>
-          <h1 className="leistung-hero__title">Adipositas-Therapie</h1>
+          <h1 className="leistung-hero__title">Adipositas-Sprechstunde</h1>
           <p className="leistung-hero__subtitle">
             <strong id="igel">
               IGeL-Leistung – Die Kosten für diese Sprechstunde tragen Sie

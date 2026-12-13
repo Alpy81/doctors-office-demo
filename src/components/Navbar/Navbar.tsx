@@ -14,9 +14,12 @@ const leistungen = [
     label: "Vorsorge und Check-up",
     path: "/leistungen/vorsorge",
   },
-  { label: "DMP-Programme", path: "/leistungen/dmp" },
 
   { label: "Impfungen & Reisemedizin", path: "/leistungen/impfungen" },
+  {
+    label: "DMP-Programme",
+    path: "/leistungen/dmpdiabetologie",
+  },
   {
     label: "Psychosomatische Grundversorgung",
     path: "/leistungen/psychosomatik",
@@ -33,10 +36,6 @@ const diabetologie = [
   {
     label: "Unser Leistungsspektrum",
     path: "/leistungen/diabetologie/leistungsspektrum",
-  },
-  {
-    label: "Disease-Management-Programme (DMP)",
-    path: "/leistungen/diabetologie/dmp",
   },
 
   { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
