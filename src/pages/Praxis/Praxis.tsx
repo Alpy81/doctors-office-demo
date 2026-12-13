@@ -5,7 +5,6 @@ import {
   Droplets,
   ShieldCheck,
   ChevronRight,
-  Building2,
 } from "lucide-react";
 import "./Praxis.css";
 import praxisteam from "../../assets/images/praxisteam.jpg";
@@ -75,9 +74,8 @@ export default function Praxis() {
             <span>Praxis</span>
           </div>
           <div className="praxis-hero__tag">
-            <Building2 size={14} />
             Innere Medizin · Diabetologie · Hausärztliche Versorgung ·
-            Notfallmedizin
+            Adiposiologie
           </div>
           <h1 className="praxis-hero__title">
             Willkommen in der Praxis Chadli in Frankfurt-Fechenheim
