@@ -35,7 +35,7 @@ const programme = [
 
 const weitereLeistungen = [
   { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
-  { label: "Adipositas-Therapie", path: "/leistungen/adipositas" },
+  { label: "Adipositas-Sprechstunde", path: "/leistungen/adipositas" },
   { label: "Arterielle Hypertonie", path: "/leistungen/hypertonie" },
   { label: "Diabetologie", path: "/leistungen/diabetologie" },
   { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },

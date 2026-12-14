@@ -14,7 +14,7 @@ import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 const typ1Programme = [
   {
     title: "PRIMAS®",
-    audience: "Für Menschen mit Typ-1-Diabetes",
+    audience: "Für Menschen mit Typ-2 Diabetes ohne Insulintherapie",
     points: [
       "Selbstständiger Umgang mit dem Diabetes",
       "Insulintherapie im Alltag",

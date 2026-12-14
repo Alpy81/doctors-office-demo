@@ -141,7 +141,7 @@ const kategorien = [
       {
         icon: <HeartPulse size={26} />,
         iconClass: "icon--pink",
-        title: "HI-Schulung",
+        title: "Herzinsuffizienz-Schulung",
         text: "Wir unterstützen Sie im Umgang mit Ihrer Erkrankung, beim frühzeitigen Erkennen von Warnzeichen und bei der Umsetzung Ihrer Therapie im Alltag.",
         path: "/leistungen/schulungen-herzinsuffizienz",
       },
