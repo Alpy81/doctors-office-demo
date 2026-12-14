@@ -294,6 +294,10 @@
   box-shadow: 0 4px 14px rgba(74, 184, 216, 0.4);
 }
 
+.leistungen-category__icon {
+  display: none;
+}
+
 .leistungen-category__title {
   font-family: var(--font-heading);
   font-size: var(--fs-lg);
