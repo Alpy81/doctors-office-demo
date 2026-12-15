@@ -414,42 +414,45 @@
 /* ============================================
      RESPONSIVE
      ============================================ */
-.hero__content {
-  grid-template-columns: 1fr;
-  text-align: left;
-  padding-bottom: var(--space-2xl);
-}
+@media (max-width: 1024px) {
+  .hero__content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-bottom: var(--space-2xl);
+  }
 
-.hero__subtitle {
-  max-width: 560px;
-}
+  .hero__subtitle {
+    max-width: 560px;
+    margin-inline: auto;
+  }
 
-.hero__badge {
-  margin-inline: 0;
-}
+  .hero__badge {
+    margin-inline: auto;
+  }
 
-.hero__stats {
-  justify-content: flex-start;
-}
+  .hero__stats {
+    justify-content: center;
+  }
 
-.hero__actions {
-  justify-content: flex-start;
-}
+  .hero__actions {
+    justify-content: center;
+  }
 
-.hero__right {
-  justify-content: center;
-}
+  .hero__right {
+    justify-content: center;
+  }
 
-.hero__image-card {
-  max-width: 420px;
-}
+  .hero__image-card {
+    max-width: 420px;
+  }
 
-.hero__float-card--top {
-  left: -10px;
-}
+  .hero__float-card--top {
+    left: -10px;
+  }
 
-.hero__float-card--bottom {
-  left: -10px;
+  .hero__float-card--bottom {
+    left: -10px;
+  }
 }
 
 @media (max-width: 600px) {

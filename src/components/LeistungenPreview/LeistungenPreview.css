@@ -336,4 +336,16 @@
   .leistungen-preview__grid {
     --per-row: 1;
   }
+
+  .leistungen-preview__card-title {
+    font-size: var(--fs-base);
+  }
+
+  .leistungen-preview__card-text {
+    font-size: var(--fs-sm);
+  }
+
+  .leistungen-preview__card-link {
+    font-size: var(--fs-sm);
+  }
 }

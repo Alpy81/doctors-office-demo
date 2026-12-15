@@ -269,14 +269,9 @@ button.footer__col-link {
 @media (max-width: 600px) {
   .footer__main {
     grid-template-columns: 1fr;
-    gap: var(--space-lg);
+    gap: var(--space-md);
     padding-top: var(--space-lg);
     padding-bottom: var(--space-lg);
-  }
-
-  /* Navigation näher an Leistungen heranziehen */
-  .footer__main > .footer__col:last-child {
-    margin-top: calc(var(--space-md) * -1);
   }
 
   .footer__col {
