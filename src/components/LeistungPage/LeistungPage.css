@@ -709,8 +709,60 @@
     grid-template-columns: 1fr;
   }
 
+  .leistung-content {
+    gap: var(--section-gap);
+  }
+
+  .leistung-content__intro {
+    margin-bottom: 0;
+  }
+
+  .leistung-sidebar__card {
+    padding: var(--space-md);
+    text-align: left;
+    align-items: stretch;
+  }
+
+  .leistung-sidebar__links {
+    gap: 2px;
+    max-width: 100%;
+    margin-inline: 0;
+  }
+
+  .leistung-main__inner {
+    gap: var(--section-gap);
+  }
+
   .leistung-hero {
-    min-height: 360px;
+    min-height: 0;
+    padding-bottom: 3rem;
+  }
+
+  .leistung-hero__content {
+    padding-top: calc(var(--navbar-height) + var(--space-lg));
+    gap: var(--space-md);
+  }
+
+  .leistung-main {
+    padding-block: var(--section-pad);
+  }
+
+  .leistung-list__item {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    padding: var(--space-sm) var(--space-md);
+    gap: var(--space-sm);
+  }
+
+  .leistung-list__text {
+    padding-top: 0;
+    white-space: pre-line;
+  }
+
+  .leistung-list__link {
+    align-self: flex-start;
+    margin-bottom: 0;
   }
 }
 

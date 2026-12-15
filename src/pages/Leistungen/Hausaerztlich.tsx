@@ -19,7 +19,7 @@ import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 const leistungen = [
   {
     icon: <FlaskConical size={20} />,
-    text: "Laboruntersuchungen (Blut, Stuhl und Urin)",
+    text: "Laboruntersuchungen\n(Blut, Stuhl und Urin)",
   },
   { icon: <Activity size={20} />, text: "EKG" },
   { icon: <Clock size={20} />, text: "Langzeit-Blutdruckmessung" },
