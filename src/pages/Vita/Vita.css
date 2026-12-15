@@ -647,6 +647,59 @@
     grid-template-columns: 1fr;
   }
 
+  .team-page-doctor__body {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .team-page-doctor__name {
+    font-size: var(--fs-xl);
+  }
+
+  .team-page-section {
+    margin-bottom: calc(var(--section-gap) * 2);
+  }
+
+  .team-page-eyebrow {
+    margin-bottom: var(--space-lg);
+  }
+
+  .team-page-section-title {
+    margin-bottom: var(--space-md);
+  }
+
+  .team-page-divider {
+    margin-bottom: var(--space-md);
+  }
+
+  .team-page-hero {
+    min-height: 0;
+    padding-bottom: 3rem;
+  }
+
+  .team-page-hero__content {
+    padding-top: calc(var(--navbar-height) + var(--space-lg));
+  }
+
+  .team-page-grid--one .team-page-card__image,
+  .team-page-grid--two .team-page-card__image {
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+  }
+
+  .team-page-doctor__image-placeholder,
+  .team-page-card__image-placeholder {
+    width: 80px;
+    height: 80px;
+  }
+
+  .team-page-grid--two {
+    grid-auto-rows: auto;
+  }
+
+  .team-page-grid--two .team-page-card__image {
+    align-self: start;
+  }
+
   /* Beratung und Schulung: auf dem Smartphone wieder hochkant */
   .team-page-grid--two .team-page-card {
     grid-template-columns: 1fr;
