@@ -197,13 +197,13 @@
 
 .why-us__feature-title {
   font-family: var(--font-heading);
-  font-size: var(--fs-sm);
+  font-size: calc(var(--fs-sm) * 1.2);
   font-weight: 600;
   color: var(--color-primary);
 }
 
 .why-us__feature-text {
-  font-size: var(--fs-xs);
+  font-size: calc(var(--fs-lg) * 0.6);
   color: var(--color-text-light);
   line-height: 1.7;
 }

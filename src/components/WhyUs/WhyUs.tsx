@@ -15,19 +15,31 @@ const features = [
     icon: <HeartHandshake size={24} />,
     iconBg: "icon--red",
     title: "Persönliche Betreuung",
-    text: "Wir nehmen uns Zeit für Ihre Anliegen und entwickeln individuelle Behandlungskonzepte.",
+    text: (
+      <>
+        Wir nehmen uns Zeit für Ihre Anliegen{" "}
+        <span style={{ whiteSpace: "nowrap" }}>und entwickeln</span>{" "}
+        individuelle Behandlungskonzepte.
+      </>
+    ),
   },
   {
     icon: <Stethoscope size={24} />,
     iconBg: "icon--blue",
     title: "Internistische Kompetenz",
-    text: "Umfassende internistische Versorgung — von der Vorsorge bis zur langfristigen Betreuung chronischer Erkrankungen.",
+    text: "Umfassende internistische Versorgung, von der Vorsorge bis zur langfristigen Betreuung chronischer Erkrankungen.",
   },
   {
     icon: <Droplets size={24} />,
     iconBg: "icon--navy",
     title: "Diabetologische Spezialisierung",
-    text: "Betreuung aller Diabetesformen — von der Diagnose bis zur langfristigen Therapie.",
+    text: (
+      <>
+        Betreuung aller Diabetesformen —{" "}
+        <span style={{ whiteSpace: "nowrap" }}>von der</span> Diagnose bis zur
+        langfristigen Therapie.
+      </>
+    ),
   },
   {
     icon: <Languages size={24} />,
