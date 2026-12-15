@@ -285,8 +285,8 @@ button.footer__col-link {
   /* Größere Tippflächen, auch für den Button "Aktuelles" */
   .footer__col-link,
   button.footer__col-link {
-    font-size: var(--fs-sm);
-    padding-block: 6px;
+    font-size: var(--fs-xs);
+    padding-block: 3px;
   }
 
   .footer__bottom {

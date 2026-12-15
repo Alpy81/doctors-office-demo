@@ -87,6 +87,7 @@ html {
 
 body {
   font-family: var(--font-body);
+  font-variant-numeric: lining-nums;
   font-size: var(--fs-base);
   color: var(--color-text);
   background-color: var(--color-white);

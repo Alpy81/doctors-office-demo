@@ -416,6 +416,6 @@
   }
 
   .team__card-tag {
-    font-size: calc(var(--fs-sm) * 1.03);
+    font-size: calc(var(--fs-sm) * 0.9);
   }
 }

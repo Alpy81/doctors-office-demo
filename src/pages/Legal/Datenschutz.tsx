@@ -74,7 +74,7 @@ export default function Datenschutz() {
 
             <div className="legal-section">
               <h2 className="legal-section__title">
-                3. Hosting & Server-Logfiles
+                3. Hosting und Server-Logfiles
               </h2>
               <p className="legal-section__text">
                 Beim Aufruf dieser Website werden durch den Hosting-Anbieter

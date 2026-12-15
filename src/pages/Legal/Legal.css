@@ -251,3 +251,42 @@
     padding: var(--space-lg);
   }
 }
+
+@media (max-width: 640px) {
+  .legal-hero {
+    min-height: 0;
+    padding-bottom: 3rem;
+  }
+
+  .legal-hero__content {
+    padding-top: calc(var(--navbar-height) + var(--space-lg));
+  }
+
+  .legal-hero__title {
+    font-size: var(--fs-xl);
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  .legal-hero__title svg {
+    display: none !important;
+  }
+
+  .legal-main {
+    padding-block: var(--section-pad);
+  }
+
+  .legal-content {
+    padding: var(--space-md);
+    gap: var(--section-gap);
+  }
+
+  .legal-section__text,
+  .legal-section__list li {
+    overflow-wrap: anywhere;
+  }
+
+  .legal-nav {
+    margin-top: var(--section-gap);
+  }
+}

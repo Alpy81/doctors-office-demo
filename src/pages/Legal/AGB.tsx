@@ -65,7 +65,7 @@ export default function AGB() {
 
             <div className="legal-section">
               <h2 className="legal-section__title">
-                3. Terminvereinbarung & Terminausfall
+                3. Terminvereinbarung und Terminausfall
               </h2>
               <p className="legal-section__text">
                 Termine können telefonisch, per E-Mail oder über das
@@ -98,7 +98,7 @@ export default function AGB() {
 
             <div className="legal-section">
               <h2 className="legal-section__title">
-                5. Individuelle Gesundheitsleistungen (IGeL) &
+                5. Individuelle Gesundheitsleistungen (IGeL) und
                 Selbstzahlerleistungen
               </h2>
               <p className="legal-section__text">
