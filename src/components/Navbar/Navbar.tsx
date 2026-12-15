@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { NavLink, useNavigate, useLocation } from "react-router-dom";
+import { DOCTOLIB_URL } from "../../config/doctolib";
 import { ChevronDown } from "lucide-react";
 import "./Navbar.css";
 import logo from "../../assets/images/logo.png";
@@ -208,9 +209,14 @@ export default function Navbar() {
         </nav>
         {/* CTA */}
         {isDiabetologiePage && (
-          <NavLink to="/kontakt" className="navbar__cta">
+          <a
+            href={DOCTOLIB_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__cta"
+          >
             Termin vereinbaren
-          </NavLink>
+          </a>
         )}
         {/* Burger */}
         <button

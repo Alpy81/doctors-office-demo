@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { NavLink } from "react-router-dom";
+import { DOCTOLIB_URL } from "../../config/doctolib";
 import {
   Microscope,
   Droplets,
@@ -340,15 +341,22 @@ export default function Leistungsspektrum() {
             <aside className="leistung-sidebar leistung-sidebar--offset-lg">
               {/* CTA Card */}
               <div className="leistung-sidebar__card leistung-sidebar__card--cta">
-                <h3 className="leistung-sidebar__title">Termin vereinbaren</h3>
+                <h3 className="leistung-sidebar__title">
+                  Diabetes-Termin online
+                </h3>
                 <p className="leistung-sidebar__text">
-                  Wir sind für Sie da — rufen Sie uns an oder schreiben Sie uns.
-                  Wir freuen uns auf Sie.
+                  Buchen Sie Ihre Diabetes-Sprechstunde bequem online über
+                  Doctolib.
                 </p>
-                <NavLink to="/kontakt" className="leistung-sidebar__btn">
+                <a
+                  href={DOCTOLIB_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="leistung-sidebar__btn"
+                >
                   <CalendarCheck size={17} />
-                  Jetzt Termin buchen
-                </NavLink>
+                  Online Termin buchen
+                </a>
               </div>
 
               {/* Weitere Leistungen */}

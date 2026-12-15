@@ -68,7 +68,7 @@ export default function Datenschutz() {
                 funktionsfähigen Website sowie unserer Inhalte und Leistungen
                 erforderlich ist. Die Verarbeitung erfolgt regelmäßig nur mit
                 Einwilligung der Nutzerin bzw. des Nutzers, soweit nicht eine
-                gesetzliche Erlaubnis die Verçarbeitung gestattet.
+                gesetzliche Erlaubnis die Verarbeitung gestattet.
               </p>
             </div>
 
@@ -193,7 +193,38 @@ export default function Datenschutz() {
             </div>
 
             <div className="legal-section">
-              <h2 className="legal-section__title">9. Ihre Rechte</h2>
+              <h2 className="legal-section__title">
+                9. Online-Terminbuchung über Doctolib
+              </h2>
+              <p className="legal-section__text">
+                Für die Online-Buchung von Diabetes-Sprechstunden verlinken wir
+                auf die Terminbuchung des Anbieters Doctolib GmbH, Mehringdamm
+                51, 10961 Berlin. Beim Aufruf unserer Website werden keine
+                personenbezogenen Daten an Doctolib übertragen. Erst wenn Sie
+                auf die Schaltfläche „Online Termin buchen“ klicken, werden Sie
+                auf die Website von Doctolib weitergeleitet. Ab diesem Zeitpunkt
+                gelten die Datenschutzhinweise von Doctolib, und Doctolib ist
+                für die dortige Datenverarbeitung verantwortlich. Weitere
+                Informationen finden Sie in der Datenschutzerklärung von
+                Doctolib unter{" "}
+                <a
+                  href="https://www.doctolib.de"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  www.doctolib.de
+                </a>
+                .
+              </p>
+              <p className="legal-section__text">
+                Rechtsgrundlage für die Verlinkung ist Art. 6 Abs. 1 lit. f
+                DSGVO. Unser berechtigtes Interesse liegt in einer einfachen
+                Terminvereinbarung für unsere Patientinnen und Patienten.
+              </p>
+            </div>
+
+            <div className="legal-section">
+              <h2 className="legal-section__title">10. Ihre Rechte</h2>
               <p className="legal-section__text">
                 Ihnen stehen im Rahmen der geltenden gesetzlichen Bestimmungen
                 folgende Rechte zu:
@@ -226,7 +257,7 @@ export default function Datenschutz() {
 
             <div className="legal-section">
               <h2 className="legal-section__title">
-                10. Zuständige Aufsichtsbehörde
+                11. Zuständige Aufsichtsbehörde
               </h2>
               <p className="legal-section__text">
                 Der Hessische Beauftragte für Datenschutz und
@@ -246,7 +277,7 @@ export default function Datenschutz() {
             </div>
 
             <div className="legal-section">
-              <h2 className="legal-section__title">11. Speicherdauer</h2>
+              <h2 className="legal-section__title">12. Speicherdauer</h2>
               <p className="legal-section__text">
                 Sofern innerhalb dieser Datenschutzerklärung keine speziellere
                 Speicherdauer genannt wurde, verbleiben Ihre personenbezogenen
