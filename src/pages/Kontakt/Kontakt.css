@@ -130,6 +130,10 @@
   background: var(--color-bg);
 }
 
+.kontakt-main__inner > * {
+  min-width: 0;
+}
+
 .kontakt-main__inner {
   display: grid;
   grid-template-columns: 1fr 480px;
@@ -454,6 +458,7 @@
 /* ============================================
      RESPONSIVE
      ============================================ */
+
 @media (max-width: 1024px) {
   .kontakt-hero__content {
     align-items: center;
@@ -469,7 +474,7 @@
   }
 
   .kontakt-main__inner {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .kontakt-sidebar {
@@ -492,10 +497,37 @@
   }
 
   .kontakt-form {
-    padding: var(--space-lg);
+    padding: var(--space-md);
+  }
+
+  .kontakt-hero {
+    min-height: 0;
+    padding-bottom: 3rem;
+  }
+
+  .kontakt-hero__content {
+    padding-top: calc(var(--navbar-height) + var(--space-lg));
+  }
+
+  .kontakt-main {
+    padding-block: var(--section-pad);
+  }
+
+  .kontakt-main__inner {
+    gap: var(--section-gap);
+  }
+
+  .kontakt-sidebar__card {
+    padding: var(--space-md);
   }
 
   .kontakt-map {
     height: 300px;
+    margin-top: var(--section-gap);
+  }
+
+  .kontakt-hero__title {
+    hyphens: auto;
+    overflow-wrap: break-word;
   }
 }

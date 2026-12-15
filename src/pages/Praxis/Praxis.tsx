@@ -51,7 +51,7 @@ const philosophie = [
   {
     icon: <ShieldCheck size={22} />,
     title: "Hausärztliche Versorgung",
-    text: "Von Vorsorge und Impfungen bis zur Behandlung chronischer Erkrankungen — alles unter einem Dach.",
+    text: "Von Vorsorge und Impfungen bis zur Behandlung chronischer Erkrankungen, alles unter einem Dach.",
   },
 ];
 
@@ -82,8 +82,8 @@ export default function Praxis() {
             Willkommen in der Praxis Chadli in Frankfurt-Fechenheim
           </h1>
           <p className="praxis-hero__subtitle">
-            Willkommen in der Praxis Chadli in Frankfurt-Fechenehim. Wir sind
-            eine hausärztlich-internistische und diabetologische
+            Wir begrüßen Sie in der Praxis Chadli in Frankfurt-Fechenehim. Wir
+            sind eine hausärztlich-internistische und diabetologische
             Schwerpunktpraxis.
           </p>
         </div>
@@ -160,7 +160,7 @@ export default function Praxis() {
                       <h3
                         style={{
                           fontFamily: "var(--font-heading)",
-                          fontSize: "var(--fs-sm)",
+                          fontSize: "var(--fs-md)",
                           fontWeight: 700,
                           color: "var(--color-primary)",
                           marginBottom: "3px",
@@ -189,7 +189,7 @@ export default function Praxis() {
       {/* CTA zur Vita */}
       <section
         style={{
-          padding: "var(--space-3xl) 0",
+          padding: "var(--section-pad) 0",
           background:
             "linear-gradient(135deg, #0d2145 0%, #1A3A6B 60%, #1a5276 100%)",
           textAlign: "center",

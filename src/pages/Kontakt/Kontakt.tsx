@@ -196,6 +196,7 @@ export default function Kontakt() {
                       <option value="">Bitte wählen...</option>
                       <option value="diabetologie">Diabetologie</option>
                       <option value="adipositas">Adipositas</option>
+                      <option value="schulungen">Schulungen</option>
                     </select>
                   </div>
 
@@ -230,7 +231,7 @@ export default function Kontakt() {
                         Datenschutzerklärung
                       </NavLink>{" "}
                       zur Kenntnis genommen und willige in die Verarbeitung
-                      meiner Angaben zur Bearbeitung meiner Anfrage ein. *
+                      meiner Angaben zur Bearbeitung meiner Anfrage ein.&nbsp;*
                     </span>
                   </label>
 

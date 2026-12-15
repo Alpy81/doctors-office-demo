@@ -557,6 +557,37 @@
   .praxis-rooms__grid {
     grid-template-columns: 1fr;
   }
+
+  .praxis-hero {
+    min-height: 0;
+    padding-bottom: 3rem;
+  }
+
+  .praxis-hero__content {
+    padding-top: calc(var(--navbar-height) + var(--space-lg));
+  }
+
+  .praxis-hero__tag {
+    justify-content: center;
+    text-align: center;
+    line-height: 1.6;
+    border-radius: var(--radius-lg);
+  }
+
+  .praxis-about,
+  .praxis-team,
+  .praxis-rooms {
+    padding-block: var(--section-pad);
+  }
+
+  .praxis-about__inner {
+    gap: var(--section-gap);
+  }
+
+  .praxis-team__header,
+  .praxis-rooms__header {
+    margin-bottom: var(--section-gap);
+  }
 }
 
 @media (max-width: 480px) {
