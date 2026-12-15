@@ -39,6 +39,10 @@
   --space-2xl: 6rem;
   --space-3xl: 8rem;
 
+  /* Abschnitts-Abstände (wachsen mit der Bildschirmbreite) */
+  --section-pad: clamp(3rem, 9vw, 7rem);
+  --section-gap: clamp(2rem, 6vw, 4rem);
+
   /* Layout */
   --max-width: 1440px;
   --max-width-wide: 2000px;
@@ -125,6 +129,17 @@ ul {
 
 .section--lg {
   padding-block: var(--space-3xl);
+}
+
+/* Zeilenumbruch nur auf Tablet und Handy */
+.br-mobile {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .br-mobile {
+    display: inline;
+  }
 }
 
 /* ============================================

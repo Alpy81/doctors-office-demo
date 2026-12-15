@@ -3,7 +3,7 @@
    ============================================ */
 .why-us {
   position: relative;
-  padding-block: var(--space-3xl);
+  padding-block: var(--section-pad);
   background: var(--color-white);
   overflow: hidden;
 }
@@ -139,6 +139,7 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   width: fit-content;
+  margin-bottom: -1.5rem;
 }
 
 .why-us__title {
@@ -147,6 +148,7 @@
   font-weight: 700;
   color: var(--color-primary);
   line-height: 1.2;
+  margin-bottom: -1rem;
 }
 
 .why-us__title span {
@@ -240,7 +242,7 @@
 @media (max-width: 1024px) {
   .why-us__inner {
     grid-template-columns: 1fr;
-    gap: var(--space-2xl);
+    gap: var(--section-gap);
   }
 
   .why-us__images {

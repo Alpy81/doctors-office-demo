@@ -157,7 +157,8 @@ export default function LeistungenPreview() {
         <div className="leistungen-preview__header">
           <span className="leistungen-preview__tag">Unser Angebot</span>
           <h2 className="leistungen-preview__title">
-            Leistungen für Ihre Gesundheit
+            Leistungen für <br className="br-mobile" />
+            Ihre Gesundheit
           </h2>
           <p className="leistungen-preview__subtitle">
             Von der hausärztlichen Grundversorgung bis zur spezialisierten

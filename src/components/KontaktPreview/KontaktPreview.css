@@ -2,7 +2,7 @@
    KONTAKT PREVIEW
    ============================================ */
 .kontakt-preview {
-  padding-block: var(--space-3xl);
+  padding-block: var(--section-pad);
   background: linear-gradient(135deg, #0d2145 0%, #1a3a6b 60%, #1a5276 100%);
   position: relative;
   overflow: hidden;
@@ -129,7 +129,7 @@
 .kontakt-preview__hours {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 16px;
 }
 
 .kontakt-preview__hour-row {
@@ -187,7 +187,7 @@
 .kontakt-preview__contacts {
   display: flex;
   flex-direction: column;
-  gap: var(--space-sm);
+  gap: var(--space-md);
 }
 
 .kontakt-preview__contact-item {
@@ -261,7 +261,7 @@
 @media (max-width: 1024px) {
   .kontakt-preview__inner {
     grid-template-columns: 1fr;
-    gap: var(--space-2xl);
+    gap: (calcvar(--section-gap) * 1.5);
   }
 
   .kontakt-preview__divider {

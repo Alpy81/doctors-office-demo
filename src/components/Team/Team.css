@@ -2,7 +2,7 @@
    TEAM
    ============================================ */
 .team {
-  padding-block: var(--space-3xl);
+  padding-block: var(--section-pad);
   background: var(--color-bg);
   position: relative;
   overflow: hidden;
@@ -27,7 +27,7 @@
 /* ── Header ── */
 .team__header {
   text-align: center;
-  margin-bottom: var(--space-2xl);
+  margin-bottom: var(--section-gap);
 }
 
 .team__tag {

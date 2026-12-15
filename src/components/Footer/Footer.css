@@ -265,17 +265,33 @@ button.footer__col-link {
   }
 }
 
+/* Smartphone */
 @media (max-width: 600px) {
   .footer__main {
     grid-template-columns: 1fr;
-    gap: var(--space-xl);
+    gap: var(--space-lg);
     padding-top: var(--space-lg);
-    padding-bottom: var(--space-2xl);
+    padding-bottom: var(--space-lg);
   }
 
   /* Navigation näher an Leistungen heranziehen */
   .footer__main > .footer__col:last-child {
     margin-top: calc(var(--space-md) * -1);
+  }
+
+  .footer__col {
+    gap: 0;
+  }
+
+  .footer__col-links {
+    gap: 0;
+  }
+
+  /* Größere Tippflächen, auch für den Button "Aktuelles" */
+  .footer__col-link,
+  button.footer__col-link {
+    font-size: var(--fs-sm);
+    padding-block: 6px;
   }
 
   .footer__bottom {

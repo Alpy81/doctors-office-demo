@@ -115,7 +115,7 @@ export default function KontaktPreview() {
                     Telefon
                   </span>
                   <a
-                    href="tel:+4969941392118"
+                    href="tel:+4969412430"
                     className="kontakt-preview__contact-value"
                   >
                     +49 (69) 41 24 30
@@ -142,7 +142,7 @@ export default function KontaktPreview() {
                 <div className="kontakt-preview__contact-info">
                   <span className="kontakt-preview__contact-label">E-Mail</span>
                   <a
-                    href="mailto:info@praxis-chadli.de"
+                    href="mailto:kontakt@praxis-chadli.de"
                     className="kontakt-preview__contact-value"
                   >
                     kontakt@praxis-chadli.de

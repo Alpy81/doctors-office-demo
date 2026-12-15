@@ -37,14 +37,15 @@ export default function Hero() {
           </h1>
 
           <p className="hero__subtitle" style={{ marginBottom: "0.01em" }}>
-            Willkommen in der Praxis Chadli in Frankfurt Fechenheim.
+            Willkommen in der Praxis Chadli in{" "}
+            <span className="hero__nowrap">Frankfurt-Fechenheim</span>.
           </p>
           <p className="hero__subtitle" style={{ marginBottom: "0.01em" }}>
             Wir sind eine{" "}
             <span id="spezial">diabetologische Schwerpunktpraxis</span> und
-            hausärztlich-internistische Praxis. Wir verbinden wir moderne
-            Medizin mit persönlicher Betreuuung und begleiten Sie individuell in
-            allen Fragen rund um Ihre Gesundheit.
+            hausärztlich-internistische Praxis. Wir verbinden moderne Medizin
+            mit persönlicher Betreuung und begleiten Sie individuell in allen
+            Fragen rund um Ihre Gesundheit.
           </p>
           <p className="hero__subtitle"></p>
 

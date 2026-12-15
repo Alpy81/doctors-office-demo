@@ -53,7 +53,8 @@ export default function Team() {
           <span className="team__tag">Unser Team</span>
           <h2 className="team__title">Lernen Sie unser Team kennen</h2>
           <p className="team__subtitle">
-            Zeit. Zuhören. Vertrauen. Darauf bauen wir unsere Medizin auf.
+            Zeit. Zuhören. Vertrauen. <br />
+            Darauf bauen wir unsere Medizin auf.
           </p>
         </div>
 

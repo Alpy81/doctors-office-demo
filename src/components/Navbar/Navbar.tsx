@@ -226,6 +226,43 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       <div className={`navbar__mobile ${mobileOpen ? "open" : ""}`}>
+        {/* Praxis Accordion */}
+        <div className="navbar__mobile-accordion">
+          <button
+            className="navbar__mobile-accordion-trigger"
+            onClick={() => setPraxisOpen(!praxisOpen)}
+          >
+            Praxis
+            <ChevronDown
+              size={18}
+              style={{
+                transform: praxisOpen ? "rotate(180deg)" : "rotate(0deg)",
+                transition: "transform 0.3s ease",
+              }}
+            />
+          </button>
+          {praxisOpen && (
+            <div className="navbar__mobile-accordion-items">
+              {praxis.map((item) => (
+                <button
+                  key={item.label}
+                  className="navbar__mobile-accordion-item"
+                  onClick={() => handlePraxisMobileClick(item)}
+                  style={{
+                    background: "none",
+                    border: "none",
+                    textAlign: "left",
+                    cursor: "pointer",
+                    width: "100%",
+                  }}
+                >
+                  {item.label}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
         {/* Leistungen Accordion */}
         <div className="navbar__mobile-accordion">
           <button
@@ -263,42 +300,7 @@ export default function Navbar() {
           )}
         </div>
 
-        {/* Praxis Accordion */}
-        <div className="navbar__mobile-accordion">
-          <button
-            className="navbar__mobile-accordion-trigger"
-            onClick={() => setPraxisOpen(!praxisOpen)}
-          >
-            Praxis
-            <ChevronDown
-              size={18}
-              style={{
-                transform: praxisOpen ? "rotate(180deg)" : "rotate(0deg)",
-                transition: "transform 0.3s ease",
-              }}
-            />
-          </button>
-          {praxisOpen && (
-            <div className="navbar__mobile-accordion-items">
-              {praxis.map((item) => (
-                <button
-                  key={item.label}
-                  className="navbar__mobile-accordion-item"
-                  onClick={() => handlePraxisMobileClick(item)}
-                  style={{
-                    background: "none",
-                    border: "none",
-                    textAlign: "left",
-                    cursor: "pointer",
-                    width: "100%",
-                  }}
-                >
-                  {item.label}
-                </button>
-              ))}
-            </div>
-          )}
-        </div>
+        {/* Diabetologie Accordion */}
         <div className="navbar__mobile-accordion">
           <button
             className="navbar__mobile-accordion-trigger"
@@ -334,6 +336,8 @@ export default function Navbar() {
             </div>
           )}
         </div>
+
+        {/* Schulungen Accordion */}
         <div className="navbar__mobile-accordion">
           <button
             className="navbar__mobile-accordion-trigger"
@@ -369,6 +373,7 @@ export default function Navbar() {
             </div>
           )}
         </div>
+
         <NavLink
           to="/kontakt"
           className="navbar__mobile-link"
