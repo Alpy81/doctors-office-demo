@@ -92,8 +92,9 @@ export default function Vorsorge() {
               {/* Info: Kassenleistungen */}
               <div className="leistung-kasse">
                 <p className="leistung-kasse__lead">
-                  Die gesetzliche Krankenkasse übernimmt die Kosten für folgende
-                  Vorsorgeuntersuchungen:
+                  Die gesetzliche Krankenkasse übernimmt die Kosten{" "}
+                  <span style={{ whiteSpace: "nowrap" }}>für folgende</span>{" "}
+                  Untersuchungen:
                 </p>
                 <ul className="leistung-kasse__facts">
                   <li className="leistung-kasse__fact">
