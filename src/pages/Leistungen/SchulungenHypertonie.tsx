@@ -11,7 +11,12 @@ import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 
 const programme = [
   {
-    title: "Hypertonie-Schulung nach Grüßer/Jörgens",
+    title: (
+      <>
+        Hypertonie-Schulung <br className="br-mobile" />
+        nach Grüßer/Jörgens
+      </>
+    ),
     audience: "Für Menschen mit Bluthochdruck",
     points: [
       "Bluthochdruck verstehen und Blutdruck richtig messen",
@@ -21,7 +26,12 @@ const programme = [
     ],
   },
   {
-    title: "IPM® – Modulare Hypertonie-Schulung",
+    title: (
+      <>
+        IPM® – Modulare <br className="br-mobile" />
+        Hypertonie-Schulung
+      </>
+    ),
     audience: "Für Menschen mit Bluthochdruck",
     points: [
       "Bluthochdruck verstehen",

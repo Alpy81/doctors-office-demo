@@ -118,8 +118,14 @@ const spezialProgramme = [
 const schwangerschaftsProgramme = [
   {
     title: "Individuelle Einzelschulung",
-    audience:
-      "Wir begleiten Frauen mit Gestationsdiabetes persönlich und individuell — von der Diagnosestellung bis zur Entbindung",
+    audience: (
+      <>
+        Wir begleiten Frauen mit Gestationsdiabetes persönlich{" "}
+        <br className="br-mobile" />
+        und individuell, von der Diagnosestellung bis zur Entbindung
+      </>
+    ),
+
     points: [
       "Gesunde Ernährung während der Schwangerschaft",
       "Blutzuckerselbstkontrolle",

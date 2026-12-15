@@ -215,12 +215,7 @@ export default function Diabetologie() {
                   Wir sind für Sie da — rufen Sie uns an oder schreiben Sie uns.
                   Wir freuen uns auf Sie.
                 </p>
-                // vorher
-                <NavLink to="/kontakt" className="leistung-sidebar__btn">
-                  <CalendarCheck size={17} />
-                  Jetzt Termin buchen
-                </NavLink>
-                // nachher
+
                 <a
                   href={DOCTOLIB_URL}
                   target="_blank"
