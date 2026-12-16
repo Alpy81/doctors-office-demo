@@ -82,7 +82,7 @@ export default function Praxis() {
             Willkommen in der Praxis Chadli in Frankfurt-Fechenheim
           </h1>
           <p className="praxis-hero__subtitle">
-            Wir begrüßen Sie in der Praxis Chadli in Frankfurt-Fechenehim. Wir
+            Wir begrüßen Sie in der Praxis Chadli in Frankfurt-Fechenheim. Wir
             sind eine hausärztlich-internistische und diabetologische
             Schwerpunktpraxis.
           </p>
@@ -156,8 +156,9 @@ export default function Praxis() {
                     >
                       {f.icon}
                     </div>
-                    <div style={{ paddingTop: "6px" }}>
+                    <div className="praxis-feature__body">
                       <h3
+                        className="praxis-feature__title"
                         style={{
                           fontFamily: "var(--font-heading)",
                           fontSize: "var(--fs-md)",

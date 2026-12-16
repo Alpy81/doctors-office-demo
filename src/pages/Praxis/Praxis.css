@@ -482,9 +482,14 @@
   display: none;
 }
 
+.praxis-feature__body {
+  padding-top: 6px;
+}
+
 /* ============================================
      RESPONSIVE
      ============================================ */
+
 @media (max-width: 1024px) {
   .praxis-hero__content {
     align-items: center;
@@ -587,6 +592,14 @@
   .praxis-team__header,
   .praxis-rooms__header {
     margin-bottom: var(--section-gap);
+  }
+
+  .praxis-feature__body {
+    padding-top: 0;
+  }
+
+  .praxis-feature__title {
+    line-height: 1.2;
   }
 }
 
