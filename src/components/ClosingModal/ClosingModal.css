@@ -238,9 +238,13 @@
 
 /* ── Responsive ── */
 @media (max-width: 480px) {
+  .closing-modal {
+    padding: var(--space-lg) 2rem;
+  }
+
   .closing-modal__card {
     /* dvh: berücksichtigt die Browserleisten auf dem Smartphone */
-    max-height: calc(100dvh - 2rem);
+    max-height: calc(100dvh - 5rem);
     gap: var(--space-xs);
     padding: var(--space-lg) var(--space-md) var(--space-md);
   }
