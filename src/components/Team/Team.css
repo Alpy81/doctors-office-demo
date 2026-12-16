@@ -418,4 +418,8 @@
   .team__card-tag {
     font-size: calc(var(--fs-sm) * 0.9);
   }
+
+  .team__subtitle {
+    line-height: 1.3;
+  }
 }

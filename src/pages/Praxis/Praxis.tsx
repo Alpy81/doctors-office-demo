@@ -170,10 +170,10 @@ export default function Praxis() {
                         {f.title}
                       </h3>
                       <span
+                        className="praxis-feature__text"
                         style={{
                           fontSize: "var(--fs-sm)",
                           color: "var(--color-text-light)",
-                          lineHeight: 1.7,
                         }}
                       >
                         {f.text}
@@ -207,7 +207,8 @@ export default function Praxis() {
               lineHeight: 1.4,
             }}
           >
-            Lernen Sie unser Team näher kennen
+            Lernen Sie unser Team{" "}
+            <span style={{ whiteSpace: "nowrap" }}>näher kennen</span>
           </p>
           <p
             style={{

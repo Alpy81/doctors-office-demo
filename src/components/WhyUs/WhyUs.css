@@ -278,4 +278,8 @@
     line-height: 1.2;
     margin-top: -1px;
   }
+
+  .why-us__feature-text {
+    line-height: 1.3;
+  }
 }
