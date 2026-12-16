@@ -316,6 +316,7 @@
 /* ============================================
      RESPONSIVE
      ============================================ */
+
 @media (max-width: 1200px) {
   .leistungen-preview__grid {
     --per-row: 3;
@@ -338,7 +339,7 @@
   }
 
   .leistungen-preview__card-title {
-    font-size: var(--fs-base);
+    font-size: var(--fs-md);
   }
 
   .leistungen-preview__card-text {
@@ -347,5 +348,26 @@
 
   .leistungen-preview__card-link {
     font-size: var(--fs-sm);
+  }
+
+  .leistungen-preview__card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: var(--space-sm);
+    row-gap: var(--space-sm);
+    align-items: center;
+  }
+
+  .leistungen-preview__card-text,
+  .leistungen-preview__card-link {
+    grid-column: 1 / -1;
+  }
+
+  .leistungen-preview__card-link {
+    justify-self: start;
+  }
+
+  .leistungen-preview__title-extra {
+    display: none;
   }
 }

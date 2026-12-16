@@ -90,7 +90,12 @@ const kategorien = [
       {
         icon: <ShieldCheck size={26} />,
         iconClass: "icon--green",
-        title: "Vorsorge und Gesundheits-Check-up",
+        title: (
+          <>
+            Vorsorge und Gesundheit
+            <span className="leistungen-preview__title-extra">s-Check-up</span>
+          </>
+        ),
         text: "Gezielte Vorsorgeuntersuchungen zur frühzeitigen Erkennung von Erkrankungen und zum langfristigen Erhalt Ihrer Gesundheit.",
         path: "/leistungen/vorsorge",
       },

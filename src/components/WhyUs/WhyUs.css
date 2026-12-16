@@ -273,4 +273,9 @@
   .why-us__badge {
     right: 8px;
   }
+
+  .why-us__feature-title {
+    line-height: 1.2;
+    margin-top: -1px;
+  }
 }

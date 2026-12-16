@@ -239,6 +239,37 @@
 /* ── Responsive ── */
 @media (max-width: 480px) {
   .closing-modal__card {
+    /* dvh: berücksichtigt die Browserleisten auf dem Smartphone */
+    max-height: calc(100dvh - 2rem);
+    gap: var(--space-xs);
     padding: var(--space-lg) var(--space-md) var(--space-md);
+  }
+
+  .closing-modal__close {
+    top: 10px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .closing-modal__icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .closing-modal__title {
+    font-size: var(--fs-md);
+  }
+
+  .closing-modal__list {
+    gap: 8px;
+  }
+
+  .closing-modal__item {
+    padding: 10px 14px;
+  }
+
+  .closing-modal__btn {
+    padding: 10px 32px;
   }
 }

@@ -704,4 +704,29 @@
   .team-page-grid--two .team-page-card {
     grid-template-columns: 1fr;
   }
+
+  .team-page-card__role {
+    font-size: var(--fs-sm);
+  }
+
+  .team-page-card__name {
+    font-size: var(--fs-lg);
+  }
+
+  .team-page-card__extra {
+    font-size: var(--fs-sm);
+  }
+
+  .team-page-card__extra-title {
+    font-size: var(--fs-base);
+  }
+
+  .team-page-card__extra-list span {
+    font-size: var(--fs-sm);
+  }
+
+  .team-page-card__degree-title,
+  .team-page-card__degree-focus {
+    font-size: var(--fs-sm);
+  }
 }

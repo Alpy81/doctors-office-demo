@@ -217,7 +217,10 @@ export default function Vita() {
                 <div className="team-page-card__body">
                   <h3 className="team-page-card__name">Diana Masalchi</h3>
                   <span className="team-page-card__role">
-                    Medizinische Fachangestellte (in Ausbildung)
+                    Medizinische Fachangestellte{" "}
+                    <span style={{ whiteSpace: "nowrap" }}>
+                      (in Ausbildung)
+                    </span>
                   </span>
                 </div>
               </div>
