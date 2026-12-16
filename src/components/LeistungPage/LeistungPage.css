@@ -522,14 +522,16 @@
   font-family: var(--font-heading);
   font-size: var(--fs-md);
   font-weight: 700;
+  line-height: 1.2;
   color: var(--color-primary);
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .leistung-program__audience {
   font-size: var(--fs-sm);
   color: var(--color-secondary);
   font-weight: 500;
+  line-height: 1.2;
   margin-bottom: var(--space-sm);
 }
 
