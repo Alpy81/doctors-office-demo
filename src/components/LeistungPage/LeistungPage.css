@@ -217,6 +217,7 @@
   font-family: var(--font-heading);
   font-size: var(--fs-lg);
   font-weight: 700;
+  line-height: 1.2;
   color: var(--color-primary);
   margin-bottom: var(--space-lg);
   position: relative;
@@ -1064,6 +1065,25 @@
 
   .flipcard__face {
     padding: var(--space-md);
+  }
+
+  .flipcard__face--front {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    column-gap: var(--space-sm);
+    row-gap: var(--space-sm);
+  }
+
+  .flipcard__face--front .flipcard__icon,
+  .flipcard__face--front .flipcard__title {
+    align-self: center;
+  }
+
+  .flipcard__face--front .flipcard__text,
+  .flipcard__face--front .flipcard__btn {
+    grid-column: 1 / -1;
+    align-self: start;
   }
 }
 
