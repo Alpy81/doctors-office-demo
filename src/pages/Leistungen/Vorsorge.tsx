@@ -73,7 +73,8 @@ export default function Vorsorge() {
             Früherkennung & Prävention
           </div>
           <h1 className="leistung-hero__title">
-            Vorsorge und Gesundheits- Check-up
+            Vorsorge und Gesundheits-
+            <span style={{ whiteSpace: "nowrap" }}>Check-up</span>
           </h1>
           <p className="leistung-hero__subtitle">
             Mit Vorsorgeuntersuchungen können wir gesundheitliche Risiken
