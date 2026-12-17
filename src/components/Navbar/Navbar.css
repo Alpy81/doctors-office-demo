@@ -363,7 +363,7 @@ button.navbar__dropdown-item {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(255, 255, 255, 0.98);
+  background: var(--color-primary-light);
   backdrop-filter: blur(16px);
   padding: var(--space-lg) var(--container-pad);
   flex-direction: column;
@@ -382,13 +382,13 @@ button.navbar__dropdown-item {
   display: block;
   font-size: var(--fs-md);
   font-weight: 500;
-  color: var(--color-primary);
+  color: var(--color-secondary-light);
+  border-bottom: 1px solid rgba(125, 212, 237, 0.25);
   padding-block: var(--space-xs);
-  border-bottom: 1px solid var(--color-neutral-light);
 }
 
 .navbar__mobile-accordion {
-  border-bottom: 1px solid var(--color-neutral-light);
+  border-bottom: 1px solid rgba(125, 212, 237, 0.25);
 }
 
 .navbar__mobile-accordion-trigger {
@@ -400,7 +400,7 @@ button.navbar__dropdown-item {
   border: none;
   font-size: var(--fs-md);
   font-weight: 500;
-  color: var(--color-primary);
+  color: var(--color-secondary-light);
   padding-block: var(--space-xs);
   cursor: pointer;
   text-align: left;
@@ -417,7 +417,7 @@ button.navbar__dropdown-item {
 .navbar__mobile-accordion-item {
   display: block;
   font-size: var(--fs-sm);
-  color: var(--color-text);
+  color: var(--color-white);
   padding-block: 6px;
 }
 
@@ -425,11 +425,7 @@ button.navbar__dropdown-item {
   margin-top: var(--space-md);
   text-align: center;
   padding: 14px;
-  background: linear-gradient(
-    135deg,
-    var(--color-secondary),
-    var(--color-primary-light)
-  );
+  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
   color: var(--color-white);
   border-radius: var(--radius-full);
   font-size: var(--fs-base);
