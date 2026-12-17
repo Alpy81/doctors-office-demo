@@ -45,8 +45,15 @@ const kategorien = [
       {
         icon: <Weight size={26} />,
         iconClass: "icon--teal",
-        title: "Adipositas-Therapie",
-        text: "Adipositas-Sprechstunde, Individuelle Beratung und moderne Therapiekonzepte zur nachhaltigen Gewichtsreduktion.\nIGeL-Leistung.",
+        title: "Adipositas-Sprechstunde",
+        text: (
+          <>
+            Adipositas-Sprechstunde, Individuelle Beratung und
+            <br className="leistungen-preview__text-break" /> moderne
+            Therapiekonzepte zur nachhaltigen Gewichtsreduktion.{"\n"}
+            IGeL-Leistung.
+          </>
+        ),
         path: "/leistungen/adipositas",
       },
     ],

@@ -187,6 +187,10 @@
   white-space: pre-line;
 }
 
+.leistungen-preview__text-break {
+  display: none;
+}
+
 .leistungen-preview__card-link {
   display: inline-flex;
   align-items: center;
@@ -369,5 +373,60 @@
 
   .leistungen-preview__title-extra {
     display: none;
+  }
+}
+
+/* iPad (601–1024px): größere Schriften + Icon links neben Titel */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .leistungen-preview__card-title {
+    font-size: var(--fs-md);
+  }
+
+  .leistungen-preview__card-text {
+    font-size: var(--fs-sm);
+  }
+
+  .leistungen-preview__card-link {
+    font-size: var(--fs-sm);
+  }
+
+  .leistungen-preview__card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    column-gap: var(--space-sm);
+    row-gap: var(--space-sm);
+    align-items: center;
+  }
+
+  .leistungen-preview__card-text,
+  .leistungen-preview__card-link {
+    grid-column: 1 / -1;
+    align-self: start;
+  }
+
+  .leistungen-preview__card-link {
+    justify-self: start;
+    align-self: end;
+  }
+
+  .leistungen-preview__title-extra {
+    display: none;
+  }
+}
+
+/* iPad (601–860px, 2 Kacheln pro Reihe): Kategorie-Abstand + einzelne letzte Kachel über volle Breite */
+@media (min-width: 601px) and (max-width: 860px) {
+  .leistungen-category {
+    padding: var(--space-md);
+  }
+
+  .leistungen-preview__card:last-child:nth-child(odd) {
+    flex: 0 0 100%;
+  }
+
+  .leistungen-preview__card:last-child:nth-child(odd)
+    .leistungen-preview__text-break {
+    display: inline;
   }
 }

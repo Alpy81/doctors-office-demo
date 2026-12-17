@@ -54,7 +54,7 @@
 
 .team__subtitle {
   font-size: var(--fs-base);
-  color: black;
+  color: #2980b9;
   max-width: 540px;
   margin-inline: auto;
   line-height: 1.8;
@@ -211,6 +211,7 @@
 
   .team__subtitle {
     line-height: 1.3;
+    color: #2980b9;
   }
 }
 
@@ -218,6 +219,7 @@
 @media (min-width: 601px) and (max-width: 1024px) {
   .team__grid {
     grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: 1fr;
     max-width: 760px;
     margin-inline: auto;
   }
@@ -267,5 +269,10 @@
   .team__card-tag::before {
     align-self: flex-start;
     margin-top: calc((1.4em - 6px) / 2);
+  }
+
+  .team__subtitle {
+    line-height: 1.4;
+    color: #2980b9;
   }
 }
