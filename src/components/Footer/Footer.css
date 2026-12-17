@@ -286,7 +286,7 @@ button.footer__col-link {
   .footer__col-link,
   button.footer__col-link {
     font-size: var(--fs-sm);
-    padding-block: 3px;
+    padding-block: 1px;
   }
 
   .footer__bottom {

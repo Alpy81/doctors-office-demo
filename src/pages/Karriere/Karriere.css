@@ -122,6 +122,10 @@
   width: fit-content;
 }
 
+.karriere-hero__tag svg {
+  display: none;
+}
+
 .karriere-hero__title {
   font-family: var(--font-heading);
   font-size: var(--fs-2xl);

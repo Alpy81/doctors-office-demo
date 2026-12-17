@@ -109,6 +109,10 @@
   width: fit-content;
 }
 
+.team-page-hero__tag svg {
+  display: none;
+}
+
 .team-page-hero__title {
   font-family: var(--font-heading);
   font-size: var(--fs-2xl);

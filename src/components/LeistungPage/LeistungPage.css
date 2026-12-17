@@ -123,6 +123,10 @@
   width: fit-content;
 }
 
+.leistung-hero__tag svg {
+  display: none;
+}
+
 .leistung-hero__title {
   font-family: var(--font-heading);
   font-size: var(--fs-2xl);
