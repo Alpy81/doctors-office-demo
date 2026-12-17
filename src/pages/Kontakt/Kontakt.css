@@ -109,6 +109,10 @@
   width: fit-content;
 }
 
+.kontakt-hero__tag svg {
+  display: none;
+}
+
 .kontakt-hero__title {
   font-family: var(--font-heading);
   font-size: var(--fs-2xl);

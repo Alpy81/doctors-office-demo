@@ -5,11 +5,12 @@ import {
   Droplets,
   Heart,
   Baby,
-  CalendarCheck,
+  ArrowRight,
   ChevronRight,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
+import SchulungCtaCard from "../../components/LeistungPage/SchulungCtaCard";
 
 const typ1Programme = [
   {
@@ -138,6 +139,18 @@ const schwangerschaftsProgramme = [
       "Individuelle Betreuung bis zur Entbindung",
     ],
   },
+];
+
+const weitereLeistungen = [
+  { label: "Hypertonie-Schulungen", path: "/leistungen/schulungen-hypertonie" },
+  { label: "Asthma-Schulung", path: "/leistungen/schulungen-asthma" },
+  {
+    label: "Herzinsuffizienz-Schulung",
+    path: "/leistungen/schulungen-herzinsuffizienz",
+  },
+  { label: "DMP-Programme", path: "/leistungen/dmp" },
+  { label: "Diabetologie", path: "/leistungen/diabetologie" },
+  { label: "Vorsorge & Check-up", path: "/leistungen/vorsorge" },
 ];
 
 export default function SchulungenDiabetes() {
@@ -336,23 +349,25 @@ export default function SchulungenDiabetes() {
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar leistung-sidebar--sticky">
-              {/* CTA Card */}
-              <div className="leistung-sidebar__card leistung-sidebar__card--cta">
-                <h3 className="leistung-sidebar__title">
-                  Interesse an einer Schulung?
-                </h3>
-                <p className="leistung-sidebar__text">
-                  Wir beraten Sie gerne persönlich und finden gemeinsam das
-                  passende Schulungsangebot. Vereinbaren Sie einfach einen
-                  Termin — wir freuen uns darauf, Sie auf Ihrem Weg zu
-                  begleiten.
-                </p>
-                <NavLink to="/kontakt" className="leistung-sidebar__btn">
-                  <CalendarCheck size={17} />
-                  Jetzt Termin buchen
-                </NavLink>
+            <aside className="leistung-sidebar leistung-sidebar--stretch">
+              {/* Weitere Leistungen */}
+              <div className="leistung-sidebar__card">
+                <h3 className="leistung-sidebar__title">Weitere Leistungen</h3>
+                <div className="leistung-sidebar__links">
+                  {weitereLeistungen.map((item) => (
+                    <NavLink
+                      key={item.path}
+                      to={item.path}
+                      className="leistung-sidebar__link"
+                    >
+                      <ArrowRight size={15} />
+                      {item.label}
+                    </NavLink>
+                  ))}
+                </div>
               </div>
+
+              <SchulungCtaCard />
             </aside>
           </div>
         </div>

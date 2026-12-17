@@ -399,6 +399,10 @@
   justify-content: space-between;
 }
 
+.leistung-sidebar--stretch {
+  align-self: stretch;
+}
+
 .leistung-sidebar__card {
   background: var(--color-white);
   border-radius: var(--radius-lg);
@@ -842,6 +846,11 @@
 /* ── Sidebar sticky (nur große Viewports) ── */
 @media (min-width: 1025px) and (min-height: 800px) {
   .leistung-sidebar--sticky {
+    position: sticky;
+    top: calc(var(--navbar-height) + var(--space-md));
+  }
+
+  .leistung-sidebar--stretch .leistung-sidebar__card--cta {
     position: sticky;
     top: calc(var(--navbar-height) + var(--space-md));
   }
