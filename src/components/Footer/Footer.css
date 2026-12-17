@@ -265,6 +265,38 @@ button.footer__col-link {
   }
 }
 
+/* iPad: Footer in zwei Spalten (links Brand + Leistungen, rechts die übrigen Menüs) */
+@media (min-width: 601px) and (max-width: 1099px) {
+  .footer__main {
+    display: block;
+    column-count: 2;
+    column-gap: var(--space-2xl);
+  }
+
+  .footer__main > * {
+    break-inside: avoid;
+    margin-bottom: var(--space-lg);
+  }
+
+  /* Diabetologie beginnt die rechte Spalte */
+  .footer__main > :nth-child(3) {
+    break-before: column;
+    -webkit-column-break-before: always;
+  }
+
+  /* Letzte Blöcke je Spalte ohne Extra-Abstand unten */
+  .footer__main > :nth-child(2),
+  .footer__main > :nth-child(5) {
+    margin-bottom: 0;
+  }
+
+  /* a) Logo + Text weiter hoch, b) Leistungen näher an den Text */
+  .footer__brand {
+    margin-top: calc(var(--space-md) * -1);
+    margin-bottom: var(--space-md);
+  }
+}
+
 /* Smartphone */
 @media (max-width: 600px) {
   .footer__main {

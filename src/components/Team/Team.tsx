@@ -38,7 +38,12 @@ const team = [
     image: mitarbeiterin,
     role: "Unser Praxisteam",
     name: "Gemeinsam für Sie da.",
-    text: "Mit Herz, Kompetenz und Respekt – für Sie da.",
+    text: (
+      <>
+        Mit Herz, Kompetenz und Respekt –{" "}
+        <span style={{ whiteSpace: "nowrap" }}>für Sie da.</span>
+      </>
+    ),
     isQuote: true,
     tags: ["Empfang", "Organisation", "Betreuung"],
   },
