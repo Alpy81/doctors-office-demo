@@ -2,6 +2,7 @@ import { NavLink } from "react-router-dom";
 import { Wind, ShieldCheck, ArrowRight, ChevronRight } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
+import SchulungCtaCard from "../../components/LeistungPage/SchulungCtaCard";
 
 const programme = [
   {
@@ -127,7 +128,7 @@ export default function SchulungenAsthma() {
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar leistung-sidebar--aligned">
+            <aside className="leistung-sidebar leistung-sidebar--aligned leistung-sidebar--bottom">
               {/* Weitere Leistungen */}
               <div className="leistung-sidebar__card">
                 <h3 className="leistung-sidebar__title">Weitere Leistungen</h3>
@@ -144,6 +145,7 @@ export default function SchulungenAsthma() {
                   ))}
                 </div>
               </div>
+              <SchulungCtaCard />
             </aside>
           </div>
         </div>

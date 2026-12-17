@@ -383,7 +383,7 @@
 
 .leistung-sidebar--aligned {
   grid-column: 2;
-  grid-row: 1 / span 3;
+  grid-row: 1 / span 4;
   height: auto;
   justify-content: flex-start;
   align-self: start;
@@ -392,6 +392,11 @@
 /* Asthma-Seite: Zeilenabstand kommt nur von den eigenen Abständen */
 .leistung-main__inner:has(.leistung-content--rows) {
   row-gap: 0;
+}
+
+.leistung-sidebar--bottom {
+  align-self: stretch;
+  justify-content: space-between;
 }
 
 .leistung-sidebar__card {
