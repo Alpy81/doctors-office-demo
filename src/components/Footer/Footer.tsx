@@ -4,6 +4,7 @@ import logo from "../../assets/images/logo.png";
 // ── ClosingModal Import ──
 import { useState } from "react";
 import ClosingModal from "../ClosingModal/ClosingModal";
+// ── Öffnungsstatus ──
 
 const leistungen = [
   { label: "Hausärztliche Versorgung", path: "/leistungen/hausaerztlich" },
@@ -81,12 +82,6 @@ export default function Footer() {
               Ihre diabetologische Schwerpunktpraxis und
               hausärztlich-internistische Praxis in Frankfurt-Fechenheim.
             </p>
-            <div className="footer__brand-badge">
-              <span className="footer__brand-badge-dot" />
-              <span className="footer__brand-badge-text">
-                Praxis aktuell geöffnet
-              </span>
-            </div>
           </div>
 
           {/* Leistungen */}

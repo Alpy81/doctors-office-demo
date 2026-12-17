@@ -822,6 +822,16 @@
     align-self: flex-start;
     margin-bottom: 0;
   }
+
+  .leistung-note {
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .leistung-note__text {
+    font-size: var(--fs-xs);
+    line-height: 1.6;
+  }
 }
 
 /* ── Sidebar sticky (nur große Viewports) ── */
