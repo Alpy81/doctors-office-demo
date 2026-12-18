@@ -4,7 +4,6 @@ import { DOCTOLIB_URL } from "../../config/doctolib";
 import {
   Droplets,
   Baby,
-  Activity,
   CalendarCheck,
   ArrowRight,
   ChevronRight,
@@ -25,7 +24,7 @@ const diabetesTypen = [
     back: "Bei Typ-1-Diabetes handelt es sich um eine Autoimmunerkrankung. Das körpereigene Immunsystem zerstört die insulinproduzierenden Zellen der Bauchspeicheldrüse, sodass nicht mehr ausreichend Insulin gebildet werden kann. Die Erkrankung beginnt häufig im Kindes- oder Jugendalter und macht eine lebenslange Insulintherapie erforderlich.",
   },
   {
-    icon: <Activity size={22} />,
+    icon: <Droplets size={22} />,
     title: "Diabetes mellitus Typ 2",
     front:
       "Typ-2-Diabetes ist eine Stoffwechselerkrankung, bei der die Wirkung des Insulins vermindert ist. Infolgedessen steigen die Blutzuckerwerte an.",

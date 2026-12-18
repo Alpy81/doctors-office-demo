@@ -1,13 +1,5 @@
 import { NavLink } from "react-router-dom";
-import {
-  BookOpen,
-  Activity,
-  Droplets,
-  Heart,
-  Baby,
-  ArrowRight,
-  ChevronRight,
-} from "lucide-react";
+import { BookOpen, ArrowRight, ChevronRight } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 import SchulungCtaCard from "../../components/LeistungPage/SchulungCtaCard";
@@ -209,15 +201,6 @@ export default function SchulungenDiabetes() {
               {/* Typ 1 */}
               <div>
                 <h2 className="leistung-content__section-title">
-                  <Droplets
-                    size={20}
-                    style={{
-                      display: "inline",
-                      marginRight: "8px",
-                      verticalAlign: "middle",
-                      color: "var(--color-secondary)",
-                    }}
-                  />
                   Schulungen bei Typ-1-Diabetes
                 </h2>
                 <div className="leistung-programs">
@@ -241,15 +224,6 @@ export default function SchulungenDiabetes() {
               {/* Typ 2 */}
               <div>
                 <h2 className="leistung-content__section-title">
-                  <Activity
-                    size={20}
-                    style={{
-                      display: "inline",
-                      marginRight: "8px",
-                      verticalAlign: "middle",
-                      color: "var(--color-secondary)",
-                    }}
-                  />
                   Schulungen bei Typ-2-Diabetes
                 </h2>
                 <div className="leistung-programs">
@@ -273,15 +247,6 @@ export default function SchulungenDiabetes() {
               {/* Spezialisierte Schulungen */}
               <div>
                 <h2 className="leistung-content__section-title">
-                  <Heart
-                    size={20}
-                    style={{
-                      display: "inline",
-                      marginRight: "8px",
-                      verticalAlign: "middle",
-                      color: "var(--color-secondary)",
-                    }}
-                  />
                   Spezialisierte Diabetes-Schulungen
                 </h2>
                 <div className="leistung-programs">
@@ -305,15 +270,6 @@ export default function SchulungenDiabetes() {
               {/* Schwangerschaftsdiabetes */}
               <div>
                 <h2 className="leistung-content__section-title">
-                  <Baby
-                    size={20}
-                    style={{
-                      display: "inline",
-                      marginRight: "8px",
-                      verticalAlign: "middle",
-                      color: "var(--color-secondary)",
-                    }}
-                  />
                   Schwangerschaftsdiabetes
                 </h2>
                 <div className="leistung-programs">
