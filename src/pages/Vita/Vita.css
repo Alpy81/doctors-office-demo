@@ -608,7 +608,8 @@
   }
 
   .team-page-section-title {
-    text-align: center;
+    line-height: 1.2;
+    margin-bottom: var(--space-lg);
   }
 
   .team-page-grid {
@@ -661,18 +662,6 @@
 
   .team-page-section {
     margin-bottom: calc(var(--section-gap) * 2);
-  }
-
-  .team-page-eyebrow {
-    margin-bottom: var(--space-lg);
-  }
-
-  .team-page-section-title {
-    margin-bottom: var(--space-md);
-  }
-
-  .team-page-divider {
-    margin-bottom: var(--space-md);
   }
 
   .team-page-hero {
@@ -732,5 +721,38 @@
   .team-page-card__degree-title,
   .team-page-card__degree-focus {
     font-size: var(--fs-sm);
+  }
+}
+
+/* ── iPad (641–1024px) ── */
+@media (min-width: 641px) and (max-width: 1024px) {
+  /* Arzt-Karte: Foto links, Text rechts */
+  .team-page-doctor {
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  }
+
+  .team-page-doctor__image {
+    aspect-ratio: auto;
+    min-height: 280px;
+  }
+
+  .team-page-doctor__body {
+    align-items: flex-start;
+    text-align: left;
+    padding: var(--space-md);
+    gap: var(--space-sm);
+  }
+
+  .team-page-doctor__name {
+    font-size: var(--fs-xl);
+  }
+
+  .team-page-doctor__qualis {
+    gap: var(--space-xs);
+    margin-top: var(--space-xs);
+  }
+
+  .team-page-doctor__role {
+    border-radius: var(--radius-sm);
   }
 }

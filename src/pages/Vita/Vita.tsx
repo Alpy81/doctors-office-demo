@@ -48,7 +48,8 @@ export default function Vita() {
             Unser Team
           </div>
           <h1 className="team-page-hero__title">
-            Menschen, denen Sie vertrauen können
+            Menschen, denen Sie{" "}
+            <span style={{ whiteSpace: "nowrap" }}>vertrauen können</span>
           </h1>
           <p className="team-page-hero__subtitle">
             Hinter jeder guten Praxis stehen Menschen mit Leidenschaft. Lernen
