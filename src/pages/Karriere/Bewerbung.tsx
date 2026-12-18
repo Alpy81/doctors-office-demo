@@ -62,12 +62,7 @@ export default function Bewerbung() {
       </section>
 
       {/* Formular */}
-      <section
-        style={{
-          background: "var(--color-bg)",
-          paddingBlock: "var(--space-3xl)",
-        }}
-      >
+      <section className="bewerbung-main">
         <div className="container">
           {submitted ? (
             <div
@@ -126,15 +121,7 @@ export default function Bewerbung() {
               </NavLink>
             </div>
           ) : (
-            <div
-              className="kontakt-form"
-              style={{
-                maxWidth: "760px",
-                marginInline: "auto",
-                border: "1.5px solid rgba(74, 184, 216, 0.35)",
-                borderRadius: "var(--radius-lg)",
-              }}
-            >
+            <div className="kontakt-form bewerbung-form">
               <div className="kontakt-form__row">
                 <div className="kontakt-form__group">
                   <label className="kontakt-form__label">Vorname *</label>
