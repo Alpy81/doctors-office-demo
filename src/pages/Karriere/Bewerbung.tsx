@@ -8,6 +8,7 @@ export default function Bewerbung() {
   const [submitted, setSubmitted] = useState(false);
   const [files, setFiles] = useState<FileList | null>(null);
   const [dragOver, setDragOver] = useState(false);
+  const [consent, setConsent] = useState(false);
 
   const [formData, setFormData] = useState({
     vorname: "",
@@ -242,11 +243,37 @@ export default function Bewerbung() {
                   )}
                 </div>
               </div>
+              {/* Einwilligung Datenschutz */}
+              <label className="kontakt-form__consent">
+                <input
+                  className="kontakt-form__checkbox"
+                  type="checkbox"
+                  checked={consent}
+                  onChange={(e) => setConsent(e.target.checked)}
+                />
+                <span>
+                  Ich habe die{" "}
+                  <NavLink
+                    to="/datenschutz"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Datenschutzerklärung
+                  </NavLink>{" "}
+                  zur Kenntnis genommen und willige in die Verarbeitung meiner
+                  Bewerbungsdaten zur Durchführung des Bewerbungsverfahrens
+                  ein.&nbsp;*
+                </span>
+              </label>
               <p className="kontakt-form__note">
                 * Pflichtfelder. Ihre Daten werden vertraulich behandelt und
                 nicht an Dritte weitergegeben.
               </p>
-              <button className="kontakt-form__submit" onClick={handleSubmit}>
+              <button
+                className="kontakt-form__submit"
+                onClick={handleSubmit}
+                disabled={!consent}
+              >
                 <Send size={17} />
                 Bewerbung absenden
               </button>
