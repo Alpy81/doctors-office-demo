@@ -149,11 +149,8 @@
 /* ── Main ── */
 .karriere-main {
   padding-block: var(--space-3xl);
-  background: var(--color-bg);
-}
-
-.karriere-main {
   padding-bottom: calc(var(--space-3xl) + 4rem);
+  background: var(--color-bg);
 }
 
 .karriere-main__inner {
@@ -432,6 +429,15 @@
 
   .karriere-main__inner {
     grid-template-columns: 1fr;
+    gap: var(--section-gap);
+  }
+
+  .karriere-main {
+    padding-block: var(--section-pad);
+  }
+
+  .karriere-content {
+    gap: var(--space-md);
   }
 
   .karriere-sidebar {
@@ -466,18 +472,6 @@
     padding-top: calc(var(--navbar-height) + var(--space-lg));
   }
 
-  .karriere-main {
-    padding-block: var(--section-pad);
-  }
-
-  .karriere-main__inner {
-    gap: var(--section-gap);
-  }
-
-  .karriere-content {
-    gap: var(--space-md);
-  }
-
   .karriere-content__lead {
     font-family: var(--font-body);
     font-size: var(--fs-base);
@@ -498,5 +492,46 @@
   .karriere-apply,
   .karriere-sidebar__card {
     padding: var(--space-md);
+  }
+}
+
+/* ── iPad: Bewerbungs-Karten nebeneinander ── */
+@media (min-width: 701px) and (max-width: 1024px) {
+  .karriere-main__inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md);
+    align-items: stretch;
+  }
+
+  .karriere-content {
+    display: contents;
+  }
+
+  .karriere-content__intro,
+  .karriere-content__lead,
+  .karriere-content__subtitle,
+  .karriere-benefits {
+    grid-column: 1 / -1;
+  }
+
+  .karriere-benefits {
+    margin-bottom: var(--space-md);
+  }
+
+  .karriere-apply {
+    margin-top: 0;
+  }
+
+  .karriere-apply__email {
+    overflow-wrap: anywhere;
+  }
+
+  .karriere-sidebar {
+    height: 100%;
+  }
+
+  .karriere-sidebar__card--cta {
+    flex: 1;
+    justify-content: center;
   }
 }

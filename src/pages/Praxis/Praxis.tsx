@@ -51,7 +51,12 @@ const philosophie = [
   {
     icon: <ShieldCheck size={22} />,
     title: "Hausärztliche Versorgung",
-    text: "Von Vorsorge und Impfungen bis zur Behandlung chronischer Erkrankungen, alles unter einem Dach.",
+    text: (
+      <>
+        Von Vorsorge und Impfungen bis zur Behandlung chronischer Erkrankungen,{" "}
+        <span style={{ whiteSpace: "nowrap" }}>alles unter einem Dach.</span>
+      </>
+    ),
   },
 ];
 
@@ -124,14 +129,7 @@ export default function Praxis() {
               </p>
 
               {/* Feature Icons */}
-              <div
-                style={{
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "1rem",
-                  marginTop: "0.5rem",
-                }}
-              >
+              <div className="praxis-features">
                 {philosophie.map((f, i) => (
                   <div
                     key={i}
