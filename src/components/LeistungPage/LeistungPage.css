@@ -496,16 +496,12 @@
 .leistung-sidebar__link svg {
   flex-shrink: 0;
   margin-top: calc((1.7em - 15px) / 2);
+  color: var(--color-secondary);
 }
 
 .leistung-sidebar__link:hover {
   background: var(--color-neutral-light);
   color: var(--color-primary);
-}
-
-.leistung-sidebar__link svg {
-  color: var(--color-secondary);
-  flex-shrink: 0;
 }
 
 /* ── Schulungsprogramme ── */
@@ -633,241 +629,6 @@
   box-shadow: 0 8px 22px rgba(74, 184, 216, 0.45);
 }
 
-/* ============================================
-     RESPONSIVE
-     ============================================ */
-@media (max-width: 1024px) {
-  .leistung-hero__content {
-    align-items: center;
-    text-align: center;
-  }
-
-  .leistung-main__inner:has(.leistung-content--rows) {
-    row-gap: var(--space-2xl);
-  }
-
-  .leistung-hero__breadcrumb {
-    justify-content: center;
-  }
-
-  .leistung-hero__tag {
-    margin-inline: auto;
-  }
-
-  .leistung-main__inner {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .leistung-content__section-title {
-    text-align: center;
-  }
-
-  .leistung-content__section-title::after {
-    left: 50%;
-    transform: translateX(-50%);
-  }
-
-  .leistung-content__intro {
-    text-align: center;
-  }
-
-  .leistung-list__item {
-    text-align: center;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .leistung-list__link {
-    align-self: center;
-  }
-
-  .leistung-program {
-    text-align: center;
-  }
-
-  .leistung-program__points {
-    align-items: stretch;
-    max-width: 320px;
-    margin-inline: auto;
-  }
-
-  .leistung-program__point {
-    justify-content: flex-start;
-    text-align: left;
-  }
-
-  .leistung-sidebar {
-    height: auto;
-    justify-content: flex-start;
-  }
-
-  .leistung-sidebar--aligned {
-    grid-column: 1;
-    grid-row: auto;
-  }
-
-  .leistung-sidebar--offset .leistung-sidebar__card:last-child,
-  .leistung-sidebar--offset-lg .leistung-sidebar__card:last-child,
-  .leistung-sidebar--offset-dmp .leistung-sidebar__card:last-child {
-    margin-top: 0;
-  }
-
-  .leistung-sidebar__card {
-    text-align: center;
-    align-items: center;
-  }
-
-  .leistung-sidebar__links {
-    align-items: stretch;
-    width: 100%;
-    max-width: 280px;
-    margin-inline: auto;
-  }
-
-  .leistung-sidebar__link {
-    justify-content: flex-start;
-    text-align: left;
-  }
-}
-
-@media (max-width: 640px) {
-  .leistung-list {
-    grid-template-columns: 1fr;
-  }
-
-  .leistung-content {
-    gap: var(--section-gap);
-  }
-
-  .leistung-content__intro {
-    margin-bottom: 0;
-  }
-
-  .leistung-sidebar__card {
-    padding: var(--space-md);
-    text-align: left;
-    align-items: stretch;
-  }
-
-  .leistung-sidebar__links {
-    gap: 2px;
-    max-width: 100%;
-    margin-inline: 0;
-  }
-
-  .leistung-main__inner:has(.leistung-content--rows) {
-    row-gap: 0;
-  }
-
-  .leistung-content--rows > .leistung-content__intro,
-  .leistung-row-programs {
-    margin-bottom: var(--section-gap);
-  }
-
-  .leistung-sidebar--aligned {
-    margin-top: var(--section-gap);
-  }
-
-  .leistung-main__inner {
-    gap: var(--section-gap);
-  }
-
-  .leistung-hint {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: var(--space-md);
-  }
-
-  .leistung-hint__btn {
-    width: 100%;
-    justify-content: center;
-  }
-
-  .leistung-hero__tag svg {
-    display: none;
-  }
-
-  .leistung-content__section-title svg {
-    display: none !important;
-  }
-
-  .leistung-hero__tag {
-    justify-content: center;
-    text-align: center;
-  }
-
-  .leistung-content__intro + .leistung-list {
-    margin-top: var(--space-md);
-  }
-
-  .leistung-hero {
-    min-height: 0;
-    padding-bottom: 3rem;
-  }
-
-  .leistung-hero__content {
-    padding-top: calc(var(--navbar-height) + var(--space-lg));
-    gap: var(--space-md);
-  }
-
-  .leistung-main {
-    padding-block: var(--section-pad);
-  }
-
-  .leistung-list__item {
-    flex-direction: row;
-    align-items: center;
-    text-align: left;
-    padding: var(--space-sm) var(--space-md);
-    gap: var(--space-sm);
-  }
-
-  .leistung-list__text {
-    padding-top: 0;
-    white-space: pre-line;
-  }
-
-  .leistung-list__link {
-    align-self: flex-start;
-    margin-bottom: 0;
-  }
-
-  .leistung-note {
-    gap: var(--space-sm);
-    padding: var(--space-sm) var(--space-md);
-  }
-
-  .leistung-note__text {
-    font-size: var(--fs-xs);
-    line-height: 1.6;
-  }
-}
-
-/* ── Sidebar sticky (nur große Viewports) ── */
-@media (min-width: 1025px) and (min-height: 800px) {
-  .leistung-sidebar--sticky {
-    position: sticky;
-    top: calc(var(--navbar-height) + var(--space-md));
-  }
-
-  .leistung-sidebar--stretch .leistung-sidebar__card--cta {
-    position: sticky;
-    top: calc(var(--navbar-height) + var(--space-md));
-  }
-}
-
-@media (max-width: 640px) {
-  .leistung-hero__fact {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-xs);
-  }
-
-  .leistung-hero__fact-badge {
-    min-width: 0;
-  }
-}
-
 /* ── Info-Box: Kassenleistungen (heller Inhaltsbereich) ── */
 .leistung-kasse {
   display: flex;
@@ -898,29 +659,39 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: var(--space-sm);
+  gap: 0;
 }
 
 .leistung-kasse__fact {
   display: flex;
-  align-items: center;
-  gap: var(--space-md);
-  padding: 12px 16px;
-  background: var(--color-white);
-  border: 1px solid var(--color-neutral-light);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 20px 0;
+  background: transparent;
+  border: none;
+  border-top: 1px solid rgba(74, 184, 216, 0.3);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.leistung-kasse__fact:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.leistung-kasse__fact:last-child {
+  padding-bottom: 0;
 }
 
 .leistung-kasse__badge {
   flex-shrink: 0;
-  min-width: 130px;
   padding: 6px 14px;
   text-align: center;
   white-space: nowrap;
   background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
   color: var(--color-white);
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-xs);
   font-size: var(--fs-xs);
   font-weight: 700;
 }
@@ -929,42 +700,6 @@
   font-size: var(--fs-sm);
   line-height: 1.6;
   color: var(--color-text);
-}
-
-@media (max-width: 640px) {
-  .leistung-kasse__fact {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    padding: 20px 0;
-    background: transparent;
-    border: none;
-    border-top: 1px solid rgba(74, 184, 216, 0.3);
-    border-radius: 0;
-    box-shadow: none;
-  }
-
-  .leistung-kasse__fact:first-child {
-    border-top: none;
-    padding-top: 0;
-  }
-
-  .leistung-kasse__fact:last-child {
-    padding-bottom: 0;
-  }
-
-  .leistung-kasse__badge {
-    min-width: 0;
-    border-radius: var(--radius-xs);
-  }
-
-  .leistung-kasse__facts {
-    gap: 0;
-  }
-
-  .leistung-kasse {
-    padding: var(--space-md);
-  }
 }
 
 /* ============================================
@@ -1088,6 +823,272 @@
   color: var(--color-secondary-light);
 }
 
+/* ── Sidebar sticky (nur große Viewports) ── */
+@media (min-width: 1025px) and (min-height: 800px) {
+  .leistung-sidebar--sticky {
+    position: sticky;
+    top: calc(var(--navbar-height) + var(--space-md));
+  }
+
+  .leistung-sidebar--stretch .leistung-sidebar__card--cta {
+    position: sticky;
+    top: calc(var(--navbar-height) + var(--space-md));
+  }
+}
+
+/* ============================================
+     RESPONSIVE
+     ============================================ */
+
+/* ── iPad + SP (≤1024px) ── */
+@media (max-width: 1024px) {
+  .leistung-hero__content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .leistung-main {
+    padding-block: var(--section-pad);
+  }
+
+  .leistung-main__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--section-gap);
+  }
+
+  .leistung-main__inner:has(.leistung-content--rows) {
+    row-gap: 0;
+  }
+
+  .leistung-content {
+    gap: var(--section-gap);
+  }
+
+  .leistung-hero__breadcrumb {
+    justify-content: center;
+  }
+
+  .leistung-hero__tag {
+    margin-inline: auto;
+  }
+
+  .leistung-content__section-title {
+    text-align: center;
+  }
+
+  .leistung-content__section-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .leistung-content__intro {
+    text-align: center;
+  }
+
+  .leistung-note {
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .leistung-note__text {
+    font-size: var(--fs-xs);
+    line-height: 1.6;
+  }
+
+  .leistung-list__item {
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .leistung-list__link {
+    align-self: center;
+  }
+
+  .leistung-program {
+    text-align: center;
+  }
+
+  .leistung-program__points {
+    align-items: stretch;
+    max-width: 320px;
+    margin-inline: auto;
+  }
+
+  .leistung-program__point {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .leistung-sidebar {
+    height: auto;
+    justify-content: flex-start;
+  }
+
+  .leistung-sidebar--aligned {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: var(--section-gap);
+  }
+
+  .leistung-sidebar--offset .leistung-sidebar__card:last-child,
+  .leistung-sidebar--offset-lg .leistung-sidebar__card:last-child,
+  .leistung-sidebar--offset-dmp .leistung-sidebar__card:last-child {
+    margin-top: 0;
+  }
+
+  .leistung-sidebar__card {
+    text-align: center;
+    align-items: center;
+  }
+
+  .leistung-sidebar__links {
+    align-items: stretch;
+    width: 100%;
+    max-width: 280px;
+    margin-inline: auto;
+  }
+
+  .leistung-sidebar__link {
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+/* ── SP (≤640px) ── */
+@media (max-width: 640px) {
+  .leistung-list {
+    grid-template-columns: 1fr;
+  }
+
+  .leistung-content__intro {
+    margin-bottom: 0;
+  }
+
+  .leistung-sidebar__card {
+    padding: var(--space-md);
+    text-align: left;
+    align-items: stretch;
+  }
+
+  .leistung-sidebar__links {
+    gap: 2px;
+    max-width: 100%;
+    margin-inline: 0;
+  }
+
+  .leistung-hint {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--space-md);
+  }
+
+  .leistung-hint__btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .leistung-content__section-title svg {
+    display: none !important;
+  }
+
+  .leistung-hero__tag {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .leistung-content__intro + .leistung-list {
+    margin-top: var(--space-md);
+  }
+
+  .leistung-hero {
+    min-height: 0;
+    padding-bottom: 3rem;
+  }
+
+  .leistung-hero__content {
+    padding-top: calc(var(--navbar-height) + var(--space-lg));
+    gap: var(--space-md);
+  }
+
+  .leistung-list__item {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    padding: var(--space-sm) var(--space-md);
+    gap: var(--space-sm);
+  }
+
+  .leistung-list__text {
+    padding-top: 0;
+    white-space: pre-line;
+  }
+
+  .leistung-list__link {
+    align-self: flex-start;
+    margin-bottom: 0;
+  }
+
+  .leistung-hero__fact {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-xs);
+  }
+
+  .leistung-hero__fact-badge {
+    min-width: 0;
+  }
+}
+
+/* ── iPad (641–1024px) ── */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .leistung-hero {
+    padding-bottom: var(--space-xl);
+  }
+
+  /* Sidebar-Karten nebeneinander */
+  .leistung-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  /* ungerade Anzahl: letzte Karte über volle Breite */
+  .leistung-sidebar__card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .leistung-sidebar__card--cta {
+    justify-content: center;
+  }
+
+  /* Sidebar-Karte mit Links: linksbündig */
+  .leistung-sidebar__card:has(.leistung-sidebar__links) {
+    text-align: left;
+    align-items: stretch;
+  }
+
+  .leistung-sidebar__links {
+    max-width: 100%;
+    margin-inline: 0;
+  }
+
+  .leistung-sidebar__links .leistung-sidebar__link {
+    margin-left: -12px;
+  }
+
+  /* Schulungs-Kacheln: linksbündig */
+  .leistung-program {
+    text-align: left;
+  }
+
+  .leistung-program__points {
+    max-width: none;
+    margin-inline: 0;
+  }
+}
+
+/* ── Flip-Karten ── */
 @media (max-width: 700px) {
   .flipcard-grid {
     grid-template-columns: 1fr;
@@ -1117,8 +1118,51 @@
   }
 }
 
+/* iPad (701–1024px): Icon links neben Titel */
+@media (min-width: 701px) and (max-width: 1024px) {
+  .flipcard-grid {
+    gap: var(--space-sm);
+  }
+
+  .flipcard__face {
+    padding: 1.25rem;
+  }
+
+  .flipcard__face--front {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    column-gap: 0.75rem;
+    row-gap: var(--space-sm);
+  }
+
+  .flipcard__title {
+    font-size: min(var(--fs-md), 2.2vw);
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  .flipcard__face--front .flipcard__icon,
+  .flipcard__face--front .flipcard__title {
+    align-self: center;
+  }
+
+  .flipcard__face--front .flipcard__text,
+  .flipcard__face--front .flipcard__btn {
+    grid-column: 1 / -1;
+    align-self: start;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .flipcard__inner {
     transition: none;
+  }
+}
+
+/* ── Kassenleistungen: kompakterer Innenabstand bis 1024px ── */
+@media (max-width: 1024px) {
+  .leistung-kasse {
+    padding: var(--space-md);
   }
 }
