@@ -65,58 +65,23 @@ export default function Bewerbung() {
       <section className="bewerbung-main">
         <div className="container">
           {submitted ? (
-            <div
-              style={{
-                textAlign: "center",
-                padding: "var(--space-2xl)",
-                background: "var(--color-white)",
-                borderRadius: "var(--radius-lg)",
-                boxShadow: "var(--shadow-sm)",
-                maxWidth: "760px",
-                marginInline: "auto",
-              }}
-            >
-              <div
-                style={{
-                  width: "70px",
-                  height: "70px",
-                  borderRadius: "50%",
-                  background: "rgba(74,184,216,0.12)",
-                  color: "var(--color-secondary)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontSize: "2rem",
-                  margin: "0 auto var(--space-md)",
-                }}
-              >
-                ✓
-              </div>
-              <h3
-                style={{
-                  fontFamily: "var(--font-heading)",
-                  fontSize: "var(--fs-lg)",
-                  color: "var(--color-primary)",
-                  marginBottom: "var(--space-sm)",
-                }}
-              >
-                Vielen Dank für Ihre Bewerbung!
+            <div className="bewerbung-thanks">
+              <div className="bewerbung-thanks__icon">✓</div>
+              <h3 className="bewerbung-thanks__title">
+                Vielen Dank{" "}
+                <span className="bewerbung-thanks__nowrap">
+                  für Ihre Bewerbung!
+                </span>
               </h3>
-              <p style={{ color: "var(--color-text-light)", lineHeight: 1.8 }}>
-                Wir haben Ihre Unterlagen erhalten und melden uns so schnell wie
-                möglich bei Ihnen.
+              <p className="bewerbung-thanks__text">
+                Wir haben Ihre Unterlagen erhalten und melden uns{" "}
+                <span className="bewerbung-thanks__nowrap">
+                  so schnell wie möglich{" "}
+                  <br className="bewerbung-thanks__break" />
+                  bei Ihnen.
+                </span>
               </p>
-              <NavLink
-                to="/karriere"
-                style={{
-                  display: "inline-flex",
-                  marginTop: "var(--space-lg)",
-                  color: "var(--color-secondary)",
-                  fontWeight: 600,
-                  fontSize: "var(--fs-sm)",
-                  textDecoration: "none",
-                }}
-              >
+              <NavLink to="/karriere" className="bewerbung-thanks__link">
                 ← Zurück zur Karriereseite
               </NavLink>
             </div>
@@ -229,11 +194,14 @@ export default function Bewerbung() {
                   onChange={handleChange}
                 />
               </div>
+
+              {/* Upload-Zone */}
               <div className="kontakt-form__group">
                 <label className="kontakt-form__label">
                   Unterlagen hochladen
                 </label>
                 <div
+                  className={`bewerbung-upload${dragOver ? " bewerbung-upload--active" : ""}`}
                   onDragOver={(e) => {
                     e.preventDefault();
                     setDragOver(true);
@@ -244,80 +212,29 @@ export default function Bewerbung() {
                     setFiles(e.dataTransfer.files);
                     setDragOver(false);
                   }}
-                  style={{
-                    border: `2px dashed ${
-                      dragOver
-                        ? "var(--color-secondary)"
-                        : "var(--color-neutral-light)"
-                    }`,
-                    borderRadius: "var(--radius-md)",
-                    padding: "var(--space-xl)",
-                    textAlign: "center",
-                    background: dragOver
-                      ? "rgba(74,184,216,0.05)"
-                      : "var(--color-white)",
-                    transition: "all 0.3s ease",
-                    cursor: "pointer",
-                  }}
                   onClick={() =>
                     document.getElementById("file-upload")?.click()
                   }
                 >
                   <input
                     id="file-upload"
+                    className="bewerbung-upload__input"
                     type="file"
                     multiple
                     accept=".pdf,.doc,.docx"
-                    style={{ display: "none" }}
                     onChange={(e) => setFiles(e.target.files)}
                   />
-                  <div
-                    style={{
-                      color: "var(--color-secondary)",
-                      marginBottom: "8px",
-                    }}
-                  >
-                    📎
-                  </div>
-                  <p
-                    style={{
-                      fontSize: "var(--fs-sm)",
-                      color: "var(--color-primary)",
-                      fontWeight: 600,
-                    }}
-                  >
+                  <div className="bewerbung-upload__icon">📎</div>
+                  <p className="bewerbung-upload__title">
                     Dateien hier ablegen oder klicken zum Auswählen
                   </p>
-                  <p
-                    style={{
-                      fontSize: "var(--fs-xs)",
-                      color: "var(--color-text-light)",
-                      marginTop: "4px",
-                    }}
-                  >
+                  <p className="bewerbung-upload__hint">
                     PDF, DOC, DOCX — max. 10 MB pro Datei
                   </p>
                   {files && files.length > 0 && (
-                    <div
-                      style={{
-                        marginTop: "var(--space-sm)",
-                        display: "flex",
-                        flexDirection: "column",
-                        gap: "4px",
-                      }}
-                    >
+                    <div className="bewerbung-upload__files">
                       {Array.from(files).map((file, i) => (
-                        <span
-                          key={i}
-                          style={{
-                            fontSize: "var(--fs-xs)",
-                            color: "var(--color-secondary)",
-                            background: "rgba(74,184,216,0.10)",
-                            padding: "4px 10px",
-                            borderRadius: "var(--radius-full)",
-                            display: "inline-block",
-                          }}
-                        >
+                        <span key={i} className="bewerbung-upload__file">
                           ✓ {file.name}
                         </span>
                       ))}
