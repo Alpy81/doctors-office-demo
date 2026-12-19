@@ -46,7 +46,7 @@ export default function Impressum() {
                 Internistische und diabetologische Schwerpunktpraxis
               </p>
               <p className="legal-section__text">
-                Faycal Mahmoud Chadli
+                Fayçal Mahmoud Chadli
                 <br />
                 Facharzt für Innere Medizin
                 <br />

@@ -137,7 +137,7 @@ export default function Karriere() {
                   className="karriere-apply__email"
                 >
                   <Mail size={17} />
-                  bewerbung@praxis-chadli.de
+                  kontakt@praxis-chadli.de
                 </a>
                 <p className="karriere-apply__text karriere-apply__text--bold">
                   Initiativbewerbungen sind jederzeit herzlich willkommen.

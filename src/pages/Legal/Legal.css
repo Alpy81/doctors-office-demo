@@ -247,6 +247,10 @@
     justify-content: center;
   }
 
+  .legal-main {
+    padding-block: var(--section-pad);
+  }
+
   .legal-content {
     padding: var(--space-lg);
   }
@@ -270,10 +274,6 @@
 
   .legal-hero__title svg {
     display: none !important;
-  }
-
-  .legal-main {
-    padding-block: var(--section-pad);
   }
 
   .legal-content {

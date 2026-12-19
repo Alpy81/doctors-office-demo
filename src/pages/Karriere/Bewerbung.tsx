@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { NavLink } from "react-router-dom";
 import { Send, ChevronRight, FileText } from "lucide-react";
 import "../Kontakt/Kontakt.css";
@@ -9,6 +9,15 @@ export default function Bewerbung() {
   const [files, setFiles] = useState<FileList | null>(null);
   const [dragOver, setDragOver] = useState(false);
   const [consent, setConsent] = useState(false);
+
+  const thanksRef = useRef<HTMLDivElement>(null);
+
+  // Nach dem Absenden zur Danke-Karte scrollen
+  useEffect(() => {
+    if (submitted) {
+      thanksRef.current?.scrollIntoView({ block: "start" });
+    }
+  }, [submitted]);
 
   const [formData, setFormData] = useState({
     vorname: "",
@@ -66,7 +75,7 @@ export default function Bewerbung() {
       <section className="bewerbung-main">
         <div className="container">
           {submitted ? (
-            <div className="bewerbung-thanks">
+            <div className="bewerbung-thanks" ref={thanksRef}>
               <div className="bewerbung-thanks__icon">✓</div>
               <h3 className="bewerbung-thanks__title">
                 Vielen Dank{" "}
