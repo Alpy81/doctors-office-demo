@@ -276,3 +276,10 @@
     color: #2980b9;
   }
 }
+
+/* ── Große Bildschirme (4K, Ultrawide) ── */
+@media (min-width: 3200px) {
+  .team__card-tag {
+    font-size: var(--fs-sm);
+  }
+}

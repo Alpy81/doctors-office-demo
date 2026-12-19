@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { FileText, ChevronRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import "./Legal.css";
 
 export default function Impressum() {
@@ -17,17 +17,7 @@ export default function Impressum() {
             <ChevronRight size={14} />
             <span>Impressum</span>
           </div>
-          <h1 className="legal-hero__title">
-            <FileText
-              size={22}
-              style={{
-                display: "inline",
-                marginRight: "10px",
-                verticalAlign: "middle",
-              }}
-            />
-            Impressum
-          </h1>
+          <h1 className="legal-hero__title">Impressum</h1>
         </div>
       </section>
 

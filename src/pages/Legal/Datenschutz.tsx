@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { ShieldCheck, ChevronRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import "./Legal.css";
 
 export default function Datenschutz() {
@@ -17,17 +17,7 @@ export default function Datenschutz() {
             <ChevronRight size={14} />
             <span>Datenschutz</span>
           </div>
-          <h1 className="legal-hero__title">
-            <ShieldCheck
-              size={22}
-              style={{
-                display: "inline",
-                marginRight: "10px",
-                verticalAlign: "middle",
-              }}
-            />
-            Datenschutzerklärung
-          </h1>
+          <h1 className="legal-hero__title">Datenschutzerklärung</h1>
         </div>
       </section>
 
