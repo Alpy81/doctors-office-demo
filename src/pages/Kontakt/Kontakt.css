@@ -145,6 +145,12 @@
   align-items: stretch;
 }
 
+.kontakt-main__inner--thanks {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 760px;
+  margin-inline: auto;
+}
+
 /* ── Formular ── */
 .kontakt-form__title {
   font-family: var(--font-heading);
@@ -179,6 +185,53 @@
   border-radius: var(--radius-lg);
   padding: var(--space-xl);
   box-shadow: var(--shadow-sm);
+}
+
+/* ── Danke-Karte ── */
+.kontakt-form--thanks {
+  align-items: center;
+  text-align: center;
+  gap: var(--space-lg);
+  scroll-margin-top: calc(var(--navbar-height) + var(--space-md));
+}
+
+.kontakt-thanks__icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(74, 184, 216, 0.12);
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.kontakt-thanks__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  color: var(--color-primary);
+}
+
+.kontakt-thanks__text {
+  font-size: var(--fs-base);
+  color: var(--color-text-light);
+  line-height: 1.5;
+}
+
+.kontakt-thanks__nowrap {
+  white-space: nowrap;
+}
+
+.kontakt-thanks__link {
+  color: var(--color-secondary);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  text-decoration: none;
+}
+
+.kontakt-thanks__break-sp {
+  display: none;
 }
 
 /* Formular-Spalte: Box wächst bis zur Unterkante der Sidebar */
@@ -479,10 +532,29 @@
 
   .kontakt-main__inner {
     grid-template-columns: minmax(0, 1fr);
+    gap: var(--section-gap);
   }
 
   .kontakt-sidebar {
     position: static;
+  }
+
+  .kontakt-main {
+    padding-block: var(--section-pad);
+  }
+
+  .kontakt-map {
+    margin-top: var(--section-gap);
+  }
+
+  .kontakt-form {
+    padding: var(--space-lg);
+  }
+
+  .kontakt-sidebar__hour-note {
+    white-space: normal;
+    text-align: right;
+    line-height: 1.2;
   }
 
   .kontakt-form__title {
@@ -513,25 +585,42 @@
     padding-top: calc(var(--navbar-height) + var(--space-lg));
   }
 
-  .kontakt-main {
-    padding-block: var(--section-pad);
-  }
-
-  .kontakt-main__inner {
-    gap: var(--section-gap);
-  }
-
   .kontakt-sidebar__card {
     padding: var(--space-md);
   }
 
   .kontakt-map {
     height: 300px;
-    margin-top: var(--section-gap);
   }
 
   .kontakt-hero__title {
     hyphens: auto;
     overflow-wrap: break-word;
+  }
+
+  .kontakt-form--thanks {
+    gap: var(--space-md);
+  }
+
+  .kontakt-thanks__title {
+    line-height: 1.3;
+  }
+
+  .kontakt-thanks__break-wide {
+    display: none;
+  }
+
+  .kontakt-thanks__break-sp {
+    display: inline;
+  }
+}
+
+/* ── iPad: Sidebar-Karten nebeneinander ── */
+@media (min-width: 701px) and (max-width: 1024px) {
+  .kontakt-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md);
+    align-items: stretch;
   }
 }

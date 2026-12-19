@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { NavLink } from "react-router-dom";
 import {
   Phone,
@@ -38,6 +38,14 @@ export default function Kontakt() {
 
   const [submitted, setSubmitted] = useState(false);
   const [consent, setConsent] = useState(false);
+  const thanksRef = useRef<HTMLDivElement>(null);
+
+  // Nach dem Absenden zur Danke-Karte scrollen
+  useEffect(() => {
+    if (submitted) {
+      thanksRef.current?.scrollIntoView({ block: "start" });
+    }
+  }, [submitted]);
 
   const handleChange = (
     e: React.ChangeEvent<
@@ -85,53 +93,38 @@ export default function Kontakt() {
       {/* Main */}
       <section className="kontakt-main">
         <div className="container">
-          <div className="kontakt-main__inner">
+          <div
+            className={`kontakt-main__inner${submitted ? " kontakt-main__inner--thanks" : ""}`}
+          >
             {/* Formular */}
             <div>
-              <h2 className="kontakt-form__title">Nachricht senden</h2>
+              {!submitted && (
+                <h2 className="kontakt-form__title">Nachricht senden</h2>
+              )}
               {submitted ? (
                 <div
-                  className="kontakt-form"
-                  style={{
-                    alignItems: "center",
-                    textAlign: "center",
-                    gap: "var(--space-lg)",
-                  }}
+                  className="kontakt-form kontakt-form--thanks"
+                  ref={thanksRef}
                 >
-                  <div
-                    style={{
-                      width: "70px",
-                      height: "70px",
-                      borderRadius: "50%",
-                      background: "rgba(74,184,216,0.12)",
-                      color: "var(--color-secondary)",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      fontSize: "2rem",
-                    }}
-                  >
-                    ✓
-                  </div>
-                  <h3
-                    style={{
-                      fontFamily: "var(--font-heading)",
-                      fontSize: "var(--fs-lg)",
-                      color: "var(--color-primary)",
-                    }}
-                  >
-                    Vielen Dank für Ihre Nachricht!
+                  <div className="kontakt-thanks__icon">✓</div>
+                  <h3 className="kontakt-thanks__title">
+                    Vielen Dank{" "}
+                    <span className="kontakt-thanks__nowrap">
+                      für Ihre Nachricht!
+                    </span>
                   </h3>
-                  <p
-                    style={{
-                      fontSize: "var(--fs-base)",
-                      color: "var(--color-text-light)",
-                      lineHeight: 1.8,
-                    }}
-                  >
-                    Wir haben Ihre Anfrage erhalten und melden uns so schnell
-                    wie möglich bei Ihnen.
+                  <p className="kontakt-thanks__text">
+                    Wir haben Ihre Anfrage erhalten und melden uns{" "}
+                    <br className="kontakt-thanks__break-wide" />
+                    <span className="kontakt-thanks__nowrap">
+                      so schnell wie möglich{" "}
+                      <br className="kontakt-thanks__break-sp" />
+                      bei Ihnen.
+                    </span>
                   </p>
+                  <NavLink to="/" className="kontakt-thanks__link">
+                    ← Zurück zur Startseite
+                  </NavLink>
                 </div>
               ) : (
                 <div className="kontakt-form">
@@ -256,128 +249,134 @@ export default function Kontakt() {
             </div>
 
             {/* Sidebar */}
-            <aside className="kontakt-sidebar">
-              {/* Kontaktdaten */}
-              <div className="kontakt-sidebar__card">
-                <h3 className="kontakt-sidebar__title">Kontaktdaten</h3>
-                <div className="kontakt-sidebar__items">
-                  <div className="kontakt-sidebar__item">
-                    <div className="kontakt-sidebar__icon">
-                      <Phone size={18} />
+            {!submitted && (
+              <aside className="kontakt-sidebar">
+                {/* Kontaktdaten */}
+                <div className="kontakt-sidebar__card">
+                  <h3 className="kontakt-sidebar__title">Kontaktdaten</h3>
+                  <div className="kontakt-sidebar__items">
+                    <div className="kontakt-sidebar__item">
+                      <div className="kontakt-sidebar__icon">
+                        <Phone size={18} />
+                      </div>
+                      <div className="kontakt-sidebar__item-body">
+                        <span className="kontakt-sidebar__item-label">
+                          Telefon
+                        </span>
+                        <a
+                          href="tel:06941 2430"
+                          className="kontakt-sidebar__item-value"
+                        >
+                          +49 (69) 41 24 30
+                        </a>
+                      </div>
                     </div>
-                    <div className="kontakt-sidebar__item-body">
-                      <span className="kontakt-sidebar__item-label">
-                        Telefon
-                      </span>
-                      <a
-                        href="tel:06941 2430"
-                        className="kontakt-sidebar__item-value"
-                      >
-                        +49 (69) 41 24 30
-                      </a>
-                    </div>
-                  </div>
 
-                  <div className="kontakt-sidebar__item">
-                    <div className="kontakt-sidebar__icon">
-                      <Printer size={18} />
+                    <div className="kontakt-sidebar__item">
+                      <div className="kontakt-sidebar__icon">
+                        <Printer size={18} />
+                      </div>
+                      <div className="kontakt-sidebar__item-body">
+                        <span className="kontakt-sidebar__item-label">Fax</span>
+                        <span className="kontakt-sidebar__item-value">
+                          +49 (69) 941 392 18
+                        </span>
+                      </div>
                     </div>
-                    <div className="kontakt-sidebar__item-body">
-                      <span className="kontakt-sidebar__item-label">Fax</span>
-                      <span className="kontakt-sidebar__item-value">
-                        +49 (69) 941 392 18
-                      </span>
-                    </div>
-                  </div>
 
-                  <div className="kontakt-sidebar__item">
-                    <div className="kontakt-sidebar__icon">
-                      <Mail size={18} />
+                    <div className="kontakt-sidebar__item">
+                      <div className="kontakt-sidebar__icon">
+                        <Mail size={18} />
+                      </div>
+                      <div className="kontakt-sidebar__item-body">
+                        <span className="kontakt-sidebar__item-label">
+                          E-Mail
+                        </span>
+                        <a
+                          href="mailto:kontakt@praxis-chadli.de"
+                          className="kontakt-sidebar__item-value"
+                        >
+                          kontakt@praxis-chadli.de
+                        </a>
+                      </div>
                     </div>
-                    <div className="kontakt-sidebar__item-body">
-                      <span className="kontakt-sidebar__item-label">
-                        E-Mail
-                      </span>
-                      <a
-                        href="mailto:kontakt@praxis-chadli.de"
-                        className="kontakt-sidebar__item-value"
-                      >
-                        kontakt@praxis-chadli.de
-                      </a>
-                    </div>
-                  </div>
 
-                  <div className="kontakt-sidebar__item">
-                    <div className="kontakt-sidebar__icon">
-                      <MapPin size={18} />
-                    </div>
-                    <div className="kontakt-sidebar__item-body">
-                      <span className="kontakt-sidebar__item-label">
-                        Adresse
-                      </span>
-                      <span className="kontakt-sidebar__item-value">
-                        Praxis Chadli
-                        <br />
-                        1. Obergeschoss
-                        <br />
-                        Alt-Fechenheim 76
-                        <br />
-                        60386 Frankfurt am Main
-                      </span>
+                    <div className="kontakt-sidebar__item">
+                      <div className="kontakt-sidebar__icon">
+                        <MapPin size={18} />
+                      </div>
+                      <div className="kontakt-sidebar__item-body">
+                        <span className="kontakt-sidebar__item-label">
+                          Adresse
+                        </span>
+                        <span className="kontakt-sidebar__item-value">
+                          Praxis Chadli
+                          <br />
+                          1. Obergeschoss
+                          <br />
+                          Alt-Fechenheim 76
+                          <br />
+                          60386 Frankfurt am Main
+                        </span>
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
 
-              {/* Sprechzeiten */}
-              <div className="kontakt-sidebar__card">
-                <h3 className="kontakt-sidebar__title">
-                  <Clock
-                    size={18}
-                    style={{
-                      display: "inline",
-                      marginRight: "8px",
-                      color: "var(--color-secondary)",
-                    }}
-                  />
-                  Sprechzeiten
-                </h3>
-                <div className="kontakt-sidebar__hours">
-                  {hours.map((h) => (
-                    <div className="kontakt-sidebar__hour-row" key={h.day}>
-                      <span className="kontakt-sidebar__hour-day">{h.day}</span>
-                      {h.time ? (
-                        <span className="kontakt-sidebar__hour-time">
-                          {h.time}
-                          {/* Hinweis Mittwochs-Nachmittag */}
-                          {h.note && (
-                            <span className="kontakt-sidebar__hour-note">
-                              {h.note}
-                            </span>
-                          )}
+                {/* Sprechzeiten */}
+                <div className="kontakt-sidebar__card">
+                  <h3 className="kontakt-sidebar__title">
+                    <Clock
+                      size={18}
+                      style={{
+                        display: "inline",
+                        marginRight: "8px",
+                        color: "var(--color-secondary)",
+                      }}
+                    />
+                    Sprechzeiten
+                  </h3>
+                  <div className="kontakt-sidebar__hours">
+                    {hours.map((h) => (
+                      <div className="kontakt-sidebar__hour-row" key={h.day}>
+                        <span className="kontakt-sidebar__hour-day">
+                          {h.day}
                         </span>
-                      ) : (
-                        <span className="kontakt-sidebar__hour-closed">
-                          Geschlossen
-                        </span>
-                      )}
-                    </div>
-                  ))}
+                        {h.time ? (
+                          <span className="kontakt-sidebar__hour-time">
+                            {h.time}
+                            {/* Hinweis Mittwochs-Nachmittag */}
+                            {h.note && (
+                              <span className="kontakt-sidebar__hour-note">
+                                {h.note}
+                              </span>
+                            )}
+                          </span>
+                        ) : (
+                          <span className="kontakt-sidebar__hour-closed">
+                            Geschlossen
+                          </span>
+                        )}
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            </aside>
+              </aside>
+            )}
           </div>
 
           {/* Google Maps */}
-          <div className="kontakt-map">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2557.947261984577!2d8.766419213180878!3d50.12470881064419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47bd0e23906467f1%3A0xc660eb4b8319a7b6!2sAlt-Fechenheim%2076%2C%2060386%20Frankfurt%20am%20Main!5e0!3m2!1sde!2sde!4v1776809355850!5m2!1sde!2sde"
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Praxis Dr. Chadli — Alt-Fechenheim 76, Frankfurt am Main"
-            />
-          </div>
+          {!submitted && (
+            <div className="kontakt-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2557.947261984577!2d8.766419213180878!3d50.12470881064419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47bd0e23906467f1%3A0xc660eb4b8319a7b6!2sAlt-Fechenheim%2076%2C%2060386%20Frankfurt%20am%20Main!5e0!3m2!1sde!2sde!4v1776809355850!5m2!1sde!2sde"
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Praxis Dr. Chadli — Alt-Fechenheim 76, Frankfurt am Main"
+              />
+            </div>
+          )}
         </div>
       </section>
     </>
