@@ -526,6 +526,13 @@
   white-space: nowrap;
 }
 
+/* Danke-Ansicht: Karte mittig im freien Bereich */
+.bewerbung-main--thanks {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 .bewerbung-thanks__break {
   display: none;
 }

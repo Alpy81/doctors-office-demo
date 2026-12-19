@@ -22,7 +22,8 @@
   position: relative;
   width: 100%;
   max-width: 520px;
-  max-height: calc(100vh - 2rem);
+  max-height: calc((100vh - 2rem) / var(--closing-scale, 1));
+  zoom: var(--closing-scale, 1);
   overflow-y: auto;
   display: flex;
   flex-direction: column;
@@ -275,5 +276,12 @@
 
   .closing-modal__btn {
     padding: 10px 32px;
+  }
+}
+
+/* ── Große Bildschirme (4K, Ultrawide) ── */
+@media (min-width: 3200px) {
+  .closing-modal {
+    --closing-scale: 1.4;
   }
 }

@@ -230,6 +230,13 @@
   text-decoration: none;
 }
 
+/* Danke-Ansicht: Karte mittig im freien Bereich */
+.kontakt-main--thanks {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 .kontakt-thanks__break-sp {
   display: none;
 }
@@ -559,11 +566,12 @@
 
   .kontakt-form__title {
     text-align: center;
+    padding-bottom: 0;
+    margin-bottom: var(--space-md);
   }
 
   .kontakt-form__title::after {
-    left: 50%;
-    transform: translateX(-50%);
+    display: none;
   }
 }
 
@@ -622,5 +630,28 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-md);
     align-items: stretch;
+  }
+}
+
+/* ── Große Bildschirme (4K, Ultrawide) ── */
+@media (min-width: 1025px) {
+  /* Formular-Spalte als Bezugspunkt für die schwebende Überschrift */
+  .kontakt-main__inner > div:first-child {
+    position: relative;
+  }
+
+  /* Überschrift über der Kachel, Strich entfällt */
+  .kontakt-form__title {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    right: 0;
+    text-align: center;
+    margin-bottom: var(--space-lg);
+    padding-bottom: 0;
+  }
+
+  .kontakt-form__title::after {
+    display: none;
   }
 }

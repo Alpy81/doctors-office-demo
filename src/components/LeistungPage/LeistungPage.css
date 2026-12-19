@@ -1166,3 +1166,32 @@
     padding: var(--space-md);
   }
 }
+
+/* ── Große Bildschirme (4K, Ultrawide) ── */
+@media (min-width: 3200px) {
+  .leistung-note {
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .leistung-note__break {
+    display: none;
+  }
+
+  .leistung-hero__break {
+    display: none;
+  }
+
+  .leistung-note__text {
+    font-size: var(--fs-xs);
+    line-height: 1.6;
+  }
+
+  .leistung-note__break {
+    display: inline;
+  }
+}
+
+.leistung-hero__break {
+  display: inline;
+}

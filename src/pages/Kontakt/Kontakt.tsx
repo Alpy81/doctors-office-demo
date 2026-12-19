@@ -91,7 +91,9 @@ export default function Kontakt() {
       </section>
 
       {/* Main */}
-      <section className="kontakt-main">
+      <section
+        className={`kontakt-main${submitted ? " kontakt-main--thanks" : ""}`}
+      >
         <div className="container">
           <div
             className={`kontakt-main__inner${submitted ? " kontakt-main__inner--thanks" : ""}`}

@@ -72,7 +72,9 @@ export default function Bewerbung() {
       </section>
 
       {/* Formular */}
-      <section className="bewerbung-main">
+      <section
+        className={`bewerbung-main${submitted ? " bewerbung-main--thanks" : ""}`}
+      >
         <div className="container">
           {submitted ? (
             <div className="bewerbung-thanks" ref={thanksRef}>

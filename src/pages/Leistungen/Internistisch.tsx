@@ -96,8 +96,8 @@ export default function Internistisch() {
                   <span className="leistung-note__label">Hinweis</span>
                   <p className="leistung-note__text">
                     Sollten für einzelne Leistungen Kosten für Sie anfallen,
-                    informieren wir Sie selbstverständlich vorab und
-                    transparent.
+                    informieren wir Sie <br className="leistung-note__break" />
+                    selbstverständlich vorab und transparent.
                   </p>
                 </div>
               </div>

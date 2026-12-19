@@ -59,7 +59,8 @@ export default function SchulungenHerzinsuffizienz() {
             Herzinsuffizienz-Schulung
           </div>
           <h1 className="leistung-hero__title">
-            Gemeinsam für ein starkes Herz
+            Gemeinsam für ein <br className="leistung-hero__break" />
+            starkes Herz
           </h1>
           <p className="leistung-hero__subtitle">
             Mit einer chronischen Herzschwäche leben bedeutet, den eigenen
