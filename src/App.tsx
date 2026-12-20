@@ -3,7 +3,6 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/Footer";
 import ScrollToTop from "./components/ScrollToTop";
-import CookieBanner from "./components/CookieBanner/CookieBanner";
 import VacationPopup from "./components/VacationPopup/VacationPopup";
 import { ANNOUNCEMENTS } from "./config/announcements";
 import Home from "./pages/Home";
@@ -32,32 +31,11 @@ import Impressum from "./pages/Legal/Impressum";
 import Datenschutz from "./pages/Legal/Datenschutz";
 
 function App() {
-  const [cookieAccepted, setCookieAccepted] = useState<boolean | null>(() => {
-    const saved = localStorage.getItem("cookieConsent");
-    return saved ? true : null;
-  });
-
+  // Urlaubs-Popup: einmal pro Sitzung, direkt beim ersten Aufruf
   const [showVacation, setShowVacation] = useState(() => {
-    const saved = localStorage.getItem("cookieConsent");
     const vacationSeen = sessionStorage.getItem("vacationSeen");
-    return saved && ANNOUNCEMENTS.vacation.active && !vacationSeen;
+    return ANNOUNCEMENTS.vacation.active && !vacationSeen;
   });
-
-  const handleCookieAccept = () => {
-    localStorage.setItem("cookieConsent", "accepted");
-    setCookieAccepted(true);
-    if (ANNOUNCEMENTS.vacation.active) {
-      setTimeout(() => setShowVacation(true), 400);
-    }
-  };
-
-  const handleCookieDecline = () => {
-    localStorage.setItem("cookieConsent", "declined");
-    setCookieAccepted(false);
-    if (ANNOUNCEMENTS.vacation.active) {
-      setTimeout(() => setShowVacation(true), 400);
-    }
-  };
 
   const handleVacationClose = () => {
     setShowVacation(false);
@@ -111,14 +89,6 @@ function App() {
         <Route path="/datenschutz" element={<Datenschutz />} />
       </Routes>
       <Footer />
-
-      {/* Cookie Banner */}
-      {cookieAccepted === null && (
-        <CookieBanner
-          onAccept={handleCookieAccept}
-          onDecline={handleCookieDecline}
-        />
-      )}
 
       {/* Vacation Popup */}
       {showVacation && <VacationPopup onClose={handleVacationClose} />}

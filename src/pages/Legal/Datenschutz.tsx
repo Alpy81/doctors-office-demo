@@ -172,18 +172,27 @@ export default function Datenschutz() {
               </p>
             </div>
             <div className="legal-section">
-              <h2 className="legal-section__title">7. Cookies</h2>
+              <h2 className="legal-section__title">
+                7. Cookies und lokale Speicherung
+              </h2>
               <p className="legal-section__text">
-                Unsere Website verwendet Cookies. Cookies sind kleine
-                Textdateien, die auf Ihrem Endgerät gespeichert werden.
-                Technisch notwendige Cookies sind für den Betrieb der Website
-                erforderlich und werden auf Grundlage von Art. 6 Abs. 1 lit. f
-                DSGVO gespeichert. Für alle weiteren Cookies, die nicht
-                technisch zwingend erforderlich sind, holen wir über unseren
-                Cookie-Banner Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO
-                ein. Sie können Ihre Einwilligung jederzeit mit Wirkung für die
-                Zukunft widerrufen bzw. Ihre Cookie-Einstellungen in Ihrem
-                Browser verwalten oder löschen.
+                Unsere Website verwendet keine Cookies und setzt keine Werkzeuge
+                zur Reichweitenmessung, Analyse oder Werbung ein.
+              </p>
+              <p className="legal-section__text">
+                Technisch notwendige Speicherung: Wenn wir auf der Website eine
+                Hinweismeldung anzeigen (z. B. zu Praxisferien), merkt sich Ihr
+                Browser für die Dauer Ihrer Sitzung (Session Storage), dass Sie
+                die Meldung geschlossen haben. Dieser Eintrag enthält keine
+                personenbezogenen Daten und wird beim Schließen des Browsers
+                bzw. Tabs automatisch gelöscht. Er ist erforderlich, damit die
+                Meldung nicht bei jedem Seitenwechsel erneut erscheint (§ 25
+                Abs. 2 Nr. 2 TDDDG).
+              </p>
+              <p className="legal-section__text">
+                Inhalte externer Anbieter (z. B. Google Maps) laden wir nur,
+                wenn Sie dies selbst durch einen Klick auslösen (siehe Ziffer
+                8).
               </p>
             </div>
 
