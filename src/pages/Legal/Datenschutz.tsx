@@ -190,14 +190,22 @@ export default function Datenschutz() {
             <div className="legal-section">
               <h2 className="legal-section__title">8. Google Maps</h2>
               <p className="legal-section__text">
-                Auf unserer Kontaktseite binden wir eine Karte des
-                Kartendienstes Google Maps ein, angeboten durch Google Ireland
-                Limited, Gordon House, Barrow Street, Dublin 4, Irland. Bei
-                Nutzung von Google Maps können Daten (u. a. Ihre IP-Adresse) an
-                Server von Google in den USA übermittelt werden. Die Einbindung
-                erfolgt im Interesse einer ansprechenden und leicht auffindbaren
-                Darstellung unserer Praxisanschrift (Art. 6 Abs. 1 lit. f
-                DSGVO). Weitere Informationen finden Sie in den
+                Auf unserer Kontaktseite bieten wir eine Karte des
+                Kartendienstes Google Maps an, angeboten durch Google Ireland
+                Limited, Gordon House, Barrow Street, Dublin 4, Irland. Die
+                Karte wird nicht automatisch geladen. Erst wenn Sie auf die
+                Schaltfläche „Karte laden“ klicken, wird eine Verbindung zu
+                Servern von Google hergestellt. Dabei können Daten (u. a. Ihre
+                IP-Adresse) an Google übermittelt und auch in den USA
+                verarbeitet werden. Wenn Sie auf „In Google Maps öffnen“
+                klicken, werden Sie auf die Website von Google weitergeleitet.
+              </p>
+              <p className="legal-section__text">
+                Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6
+                Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Ihre Entscheidung
+                wird nicht gespeichert. Sie gilt nur für den aktuellen
+                Seitenaufruf, und beim nächsten Besuch müssen Sie die Karte
+                erneut laden. Weitere Informationen finden Sie in den
                 Datenschutzhinweisen von Google unter{" "}
                 <a
                   href="https://policies.google.com/privacy"
@@ -211,23 +219,14 @@ export default function Datenschutz() {
             </div>
 
             <div className="legal-section">
-              <h2 className="legal-section__title">9. Google Fonts</h2>
+              <h2 className="legal-section__title">9. Schriftarten</h2>
               <p className="legal-section__text">
-                Diese Website nutzt zur einheitlichen Darstellung von
-                Schriftarten sogenannte Google Fonts. Beim Aufruf einer Seite
-                lädt Ihr Browser die benötigten Schriftarten in den
-                Browsercache, um Texte und Schriftarten korrekt anzuzeigen.
-                Dabei kann eine Verbindung zu Servern von Google in den USA
-                hergestellt werden. Weitere Informationen zu Google Fonts finden
-                Sie unter{" "}
-                <a
-                  href="https://developers.google.com/fonts/faq"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  developers.google.com/fonts/faq
-                </a>{" "}
-                sowie in der Datenschutzerklärung von Google.
+                Diese Website verwendet die Schriftarten „Inter“ und „Playfair
+                Display“. Die Schriftdateien werden lokal von unserem eigenen
+                Hosting ausgeliefert. Beim Aufruf der Website wird dafür keine
+                Verbindung zu Servern von Google oder anderen Schriftanbietern
+                hergestellt, und es werden keine personenbezogenen Daten an
+                diese übermittelt.
               </p>
             </div>
 

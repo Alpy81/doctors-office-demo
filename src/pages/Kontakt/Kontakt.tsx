@@ -40,6 +40,9 @@ export default function Kontakt() {
   const [submitted, setSubmitted] = useState(false);
   const [consent, setConsent] = useState(false);
 
+  // Google Maps wird erst nach Klick geladen (Datenschutz)
+  const [mapLoaded, setMapLoaded] = useState(false);
+
   // Versand-Status
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
@@ -422,16 +425,56 @@ export default function Kontakt() {
             )}
           </div>
 
-          {/* Google Maps */}
+          {/* Google Maps (Zwei-Klick-Lösung) */}
           {!submitted && (
-            <div className="kontakt-map">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2557.947261984577!2d8.766419213180878!3d50.12470881064419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47bd0e23906467f1%3A0xc660eb4b8319a7b6!2sAlt-Fechenheim%2076%2C%2060386%20Frankfurt%20am%20Main!5e0!3m2!1sde!2sde!4v1776809355850!5m2!1sde!2sde"
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Praxis Dr. Chadli — Alt-Fechenheim 76, Frankfurt am Main"
-              />
+            <div
+              className={`kontakt-map${mapLoaded ? "" : " kontakt-map--placeholder"}`}
+            >
+              {mapLoaded ? (
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2557.947261984577!2d8.766419213180878!3d50.12470881064419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47bd0e23906467f1%3A0xc660eb4b8319a7b6!2sAlt-Fechenheim%2076%2C%2060386%20Frankfurt%20am%20Main!5e0!3m2!1sde!2sde!4v1776809355850!5m2!1sde!2sde"
+                  allowFullScreen
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Praxis Dr. Chadli — Alt-Fechenheim 76, Frankfurt am Main"
+                />
+              ) : (
+                <div className="kontakt-map__consent">
+                  <div className="kontakt-map__icon">
+                    <MapPin size={26} />
+                  </div>
+                  <h3 className="kontakt-map__title">So finden Sie uns</h3>
+                  <p className="kontakt-map__text">
+                    Mit dem Laden der Karte werden Daten (z. B. Ihre IP-Adresse)
+                    an Google übermittelt. Weitere Informationen finden Sie in
+                    unserer{" "}
+                    <NavLink
+                      to="/datenschutz"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Datenschutzerklärung
+                    </NavLink>
+                    .
+                  </p>
+                  <div className="kontakt-map__actions">
+                    <button
+                      type="button"
+                      className="kontakt-map__btn"
+                      onClick={() => setMapLoaded(true)}
+                    >
+                      Karte laden
+                    </button>
+                    <a
+                      className="kontakt-map__link"
+                      href="https://www.google.com/maps/search/?api=1&query=Alt-Fechenheim+76+60386+Frankfurt+am+Main"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      In Google Maps öffnen
+                    </a>
+                  </div>
+                </div>
+              )}
             </div>
           )}
         </div>

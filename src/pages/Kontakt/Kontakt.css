@@ -675,3 +675,99 @@
     display: none;
   }
 }
+
+/* ── Map: Platzhalter vor dem Laden (Zwei-Klick-Lösung) ── */
+.kontakt-map.kontakt-map--placeholder {
+  height: auto;
+  min-height: 320px;
+  display: flex;
+  background: linear-gradient(
+    135deg,
+    rgba(74, 184, 216, 0.08),
+    rgba(26, 58, 107, 0.06)
+  );
+  border: 1px solid rgba(74, 184, 216, 0.25);
+  box-shadow: var(--shadow-sm);
+}
+
+.kontakt-map__consent {
+  margin: auto;
+  max-width: 560px;
+  padding: var(--space-lg) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-sm);
+}
+
+.kontakt-map__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(74, 184, 216, 0.15);
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kontakt-map__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.kontakt-map__text {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+.kontakt-map__text a {
+  color: var(--color-secondary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.kontakt-map__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-sm) var(--space-md);
+  margin-top: var(--space-xs);
+}
+
+.kontakt-map__btn {
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(74, 184, 216, 0.4);
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.kontakt-map__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(74, 184, 216, 0.55);
+}
+
+.kontakt-map__link {
+  color: var(--color-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.kontakt-map__link:hover {
+  color: var(--color-secondary);
+}
