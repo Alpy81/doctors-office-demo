@@ -324,7 +324,7 @@ export default function Kontakt() {
                           Telefon
                         </span>
                         <a
-                          href="tel:06941 2430"
+                          href="tel:+4969412430"
                           className="kontakt-sidebar__item-value"
                         >
                           +49 (69) 41 24 30

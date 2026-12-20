@@ -182,7 +182,6 @@ export default function Bewerbung() {
                     className="kontakt-form__input"
                     type="text"
                     name="vorname"
-                    placeholder="Ihr Vorname"
                     value={formData.vorname}
                     onChange={handleChange}
                   />
@@ -193,7 +192,6 @@ export default function Bewerbung() {
                     className="kontakt-form__input"
                     type="text"
                     name="nachname"
-                    placeholder="Ihr Nachname"
                     value={formData.nachname}
                     onChange={handleChange}
                   />
@@ -206,7 +204,6 @@ export default function Bewerbung() {
                     className="kontakt-form__input"
                     type="email"
                     name="email"
-                    placeholder="ihre@email.de"
                     value={formData.email}
                     onChange={handleChange}
                   />
@@ -217,7 +214,6 @@ export default function Bewerbung() {
                     className="kontakt-form__input"
                     type="tel"
                     name="telefon"
-                    placeholder="+49 000 000 000"
                     value={formData.telefon}
                     onChange={handleChange}
                   />
@@ -264,7 +260,6 @@ export default function Bewerbung() {
                     className="kontakt-form__input"
                     type="text"
                     name="eintrittstermin"
-                    placeholder="z. B. ab sofort / 01.06.2025"
                     value={formData.eintrittstermin}
                     onChange={handleChange}
                   />

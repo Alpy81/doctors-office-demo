@@ -55,9 +55,9 @@ export default function Impressum() {
             <div className="legal-section">
               <h2 className="legal-section__title">Kontakt</h2>
               <p className="legal-section__text">
-                Telefon: <a href="tel:+4969412430">069 41 24 30</a>
+                Telefon: <a href="tel:+4969412430">+49 (69) 41 24 30</a>
                 <br />
-                Telefax: 069 9413 9218
+                Telefax: +49 (69) 941 392 18
                 <br />
                 E-Mail:{" "}
                 <a href="mailto:kontakt@praxis-chadli.de">

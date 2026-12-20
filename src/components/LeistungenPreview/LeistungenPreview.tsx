@@ -139,7 +139,7 @@ const kategorien = [
       {
         icon: <Gauge size={26} />,
         iconClass: "icon--red",
-        title: "Hypertonie-Schulung",
+        title: "Hypertonie-Schulungen",
         text: "Wir unterstützen Sie dabei, Ihren Blutdruck besser zu verstehen, selbstständig zu kontrollieren und Ihre Therapie im Alltag umzusetzen.",
         path: "/leistungen/schulungen-hypertonie",
       },

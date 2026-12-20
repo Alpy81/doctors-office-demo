@@ -34,7 +34,7 @@ const diabetologie = [
 ];
 
 const schulungen = [
-  { label: "Diabetes-Schulung", path: "/leistungen/schulungen-diabetes" },
+  { label: "Diabetes-Schulungen", path: "/leistungen/schulungen-diabetes" },
   { label: "Hypertonie-Schulungen", path: "/leistungen/schulungen-hypertonie" },
   { label: "Asthma-Schulung", path: "/leistungen/schulungen-asthma" },
   {

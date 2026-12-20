@@ -90,7 +90,7 @@ export default function Karriere() {
           <div className="karriere-main__inner">
             {/* Content */}
             <div className="karriere-content">
-              <h1 className="karriere-content__intro">Offene Stellen</h1>
+              <h2 className="karriere-content__intro">Offene Stellen</h2>
 
               <p className="karriere-content__lead">
                 Wir freuen uns auf Bewerbungen engagierter Menschen, die
