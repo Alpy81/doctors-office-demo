@@ -34,10 +34,15 @@ export default function Kontakt() {
     telefon: "",
     anliegen: "",
     nachricht: "",
+    website: "", // Honeypot
   });
 
   const [submitted, setSubmitted] = useState(false);
   const [consent, setConsent] = useState(false);
+
+  // Versand-Status
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
   const thanksRef = useRef<HTMLDivElement>(null);
 
   // Nach dem Absenden zur Danke-Karte scrollen
@@ -55,9 +60,38 @@ export default function Kontakt() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e: React.MouseEvent) => {
+  // Absenden: Prüfung, Versand an /api/kontakt, dann Danke-Karte
+  const handleSubmit = async (e: React.MouseEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setError("");
+
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim());
+    if (
+      !formData.vorname.trim() ||
+      !formData.nachname.trim() ||
+      !emailOk ||
+      !formData.nachricht.trim()
+    ) {
+      setError("Bitte füllen Sie alle Pflichtfelder (*) korrekt aus.");
+      return;
+    }
+
+    setSending(true);
+    try {
+      const res = await fetch("/api/kontakt", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...formData, consent }),
+      });
+      if (!res.ok) throw new Error("Versand fehlgeschlagen");
+      setSubmitted(true);
+    } catch {
+      setError(
+        "Leider hat der Versand nicht geklappt. Bitte versuchen Sie es erneut oder rufen Sie uns an.",
+      );
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -207,7 +241,20 @@ export default function Kontakt() {
                       onChange={handleChange}
                     />
                   </div>
-
+                  {/* Honeypot: für Menschen unsichtbar, Bots füllen es aus */}
+                  <div className="kontakt-form__hp" aria-hidden="true">
+                    <label>
+                      Website
+                      <input
+                        type="text"
+                        name="website"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        value={formData.website}
+                        onChange={handleChange}
+                      />
+                    </label>
+                  </div>
                   {/* Einwilligung Datenschutz */}
                   <label className="kontakt-form__consent">
                     <input
@@ -238,13 +285,21 @@ export default function Kontakt() {
                     </span>
                   </p>
 
+                  {/* Fehlermeldung */}
+                  {error && (
+                    <p className="kontakt-form__error" role="alert">
+                      {error}
+                    </p>
+                  )}
+
+                  {/* Absenden-Button */}
                   <button
                     className="kontakt-form__submit"
                     onClick={handleSubmit}
-                    disabled={!consent}
+                    disabled={!consent || sending}
                   >
                     <Send size={17} />
-                    Nachricht absenden
+                    {sending ? "Wird gesendet…" : "Nachricht absenden"}
                   </button>
                 </div>
               )}

@@ -373,6 +373,26 @@
   box-shadow: none;
 }
 
+/* Fehlermeldung beim Versand */
+.kontakt-form__error {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid rgba(192, 57, 43, 0.3);
+  border-radius: var(--radius-md);
+  background: rgba(192, 57, 43, 0.08);
+  color: var(--color-accent);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
+/* Honeypot-Feld: außerhalb des sichtbaren Bereichs */
+.kontakt-form__hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 /* ── Sidebar ── */
 .kontakt-sidebar {
   display: flex;
