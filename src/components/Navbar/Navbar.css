@@ -378,6 +378,11 @@ button.navbar__dropdown-item {
   transform: translateX(0);
 }
 
+/* Gescrollt ist die Leiste kleiner: Panel schließt direkt darunter an */
+.navbar.scrolled .navbar__mobile {
+  top: 68px;
+}
+
 .navbar__mobile-link {
   display: block;
   font-size: var(--fs-md);
