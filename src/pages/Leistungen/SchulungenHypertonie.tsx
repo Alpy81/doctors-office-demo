@@ -1,11 +1,5 @@
 import { NavLink } from "react-router-dom";
-import {
-  HeartPulse,
-  Activity,
-  Weight,
-  ArrowRight,
-  ChevronRight,
-} from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 import SchulungCtaCard from "../../components/LeistungPage/SchulungCtaCard";
@@ -75,7 +69,6 @@ export default function SchulungenHypertonie() {
             <span>Hypertonie-Schulungen</span>
           </div>
           <div className="leistung-hero__tag">
-            <HeartPulse size={14} />
             Hypertonie- & Bluthochdruck-Schulungen
           </div>
           <h1 className="leistung-hero__title">
@@ -107,15 +100,6 @@ export default function SchulungenHypertonie() {
 
               <div>
                 <h2 className="leistung-content__section-title">
-                  <Activity
-                    size={20}
-                    style={{
-                      display: "inline",
-                      marginRight: "8px",
-                      verticalAlign: "middle",
-                      color: "var(--color-secondary)",
-                    }}
-                  />
                   Unsere Schulungsprogramme
                 </h2>
                 <div className="leistung-programs">
@@ -138,15 +122,6 @@ export default function SchulungenHypertonie() {
 
               <div>
                 <h2 className="leistung-content__section-title">
-                  <Weight
-                    size={20}
-                    style={{
-                      display: "inline",
-                      marginRight: "8px",
-                      verticalAlign: "middle",
-                      color: "var(--color-secondary)",
-                    }}
-                  />
                   Kombinierte Betreuung
                 </h2>
                 <p className="leistung-content__intro">
