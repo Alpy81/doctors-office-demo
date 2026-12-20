@@ -67,27 +67,37 @@ export default function Datenschutz() {
                 3. Hosting und Server-Logfiles
               </h2>
               <p className="legal-section__text">
-                Beim Aufruf dieser Website werden durch den Hosting-Anbieter
-                automatisch Informationen in Server-Logfiles gespeichert, die
-                Ihr Browser übermittelt. Dies umfasst insbesondere: Browsertyp
-                und -version, verwendetes Betriebssystem, Referrer-URL, Hostname
-                des zugreifenden Rechners, Uhrzeit der Serveranfrage und
-                IP-Adresse. Eine Zusammenführung dieser Daten mit anderen
-                Datenquellen erfolgt nicht. Rechtsgrundlage ist Art. 6 Abs. 1
-                lit. f DSGVO (berechtigtes Interesse an der technisch
-                fehlerfreien Darstellung und der Sicherheit der Website).
+                Diese Website wird bei Vercel Inc., 440 N Barranca Ave #4133,
+                Covina, CA 91723, USA („Vercel“) gehostet. Beim Aufruf der
+                Website werden durch den Hosting-Anbieter automatisch
+                Informationen in Server-Logfiles gespeichert, die Ihr Browser
+                übermittelt. Dies umfasst insbesondere: Browsertyp und -version,
+                verwendetes Betriebssystem, Referrer-URL, Hostname des
+                zugreifenden Rechners, Uhrzeit der Serveranfrage und IP-Adresse.
+                Eine Zusammenführung dieser Daten mit anderen Datenquellen
+                erfolgt nicht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO
+                (berechtigtes Interesse an der technisch fehlerfreien
+                Darstellung und der Sicherheit der Website).
+              </p>
+              <p className="legal-section__text">
+                Mit Vercel besteht ein Vertrag zur Auftragsverarbeitung nach
+                Art. 28 DSGVO. Vercel kann Daten auch in den USA verarbeiten.
+                Näheres dazu finden Sie unter Ziffer 6.
               </p>
             </div>
-
             <div className="legal-section">
               <h2 className="legal-section__title">4. Kontaktformular</h2>
               <p className="legal-section__text">
                 Wenn Sie uns über das Kontaktformular Anfragen zukommen lassen,
                 werden Ihre Angaben aus dem Formular inklusive der von Ihnen
                 dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und
-                für den Fall von Anschlussfragen bei uns gespeichert. Diese
-                Daten geben wir nicht ohne Ihre Einwilligung weiter. Die
-                Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b
+                für den Fall von Anschlussfragen bei uns verarbeitet. Das
+                Formular übermittelt Ihre Angaben per E-Mail an unser
+                Praxis-Postfach; eine Speicherung in einer Datenbank auf der
+                Website erfolgt nicht. Für den Versand dieser E-Mail setzen wir
+                den E-Mail-Dienstleister Resend ein (siehe Ziffer 6). Darüber
+                hinaus geben wir Ihre Daten nicht ohne Ihre Einwilligung weiter.
+                Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b
                 DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags
                 zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen
                 erforderlich ist. In allen übrigen Fällen beruht die
@@ -104,7 +114,6 @@ export default function Datenschutz() {
                 Verarbeitung nur mit Ihrer ausdrücklichen Einwilligung erfolgt.
               </p>
             </div>
-
             <div className="legal-section">
               <h2 className="legal-section__title">
                 5. Datenverarbeitung bei Online-Bewerbungen
@@ -115,15 +124,55 @@ export default function Datenschutz() {
                 über unser Bewerbungsformular übermitteln, verarbeiten wir
                 ausschließlich zum Zweck der Durchführung des
                 Bewerbungsverfahrens. Rechtsgrundlage ist § 26 BDSG i. V. m.
-                Art. 6 Abs. 1 lit. b DSGVO. Ihre Daten werden nach Abschluss des
+                Art. 6 Abs. 1 lit. b DSGVO.
+              </p>
+              <p className="legal-section__text">
+                Ablauf: Hochgeladene Dateien werden beim Absenden zunächst in
+                einem nicht öffentlich zugänglichen Zwischenspeicher bei Vercel
+                (Vercel Blob, Region Frankfurt am Main) abgelegt. Anschließend
+                werden Ihre Angaben und Dateien per E-Mail über den
+                Dienstleister Resend (siehe Ziffer 6) an uns versendet.
+                Unmittelbar nach dem Versand werden die Dateien aus dem
+                Zwischenspeicher gelöscht. Darüber hinaus bleiben Ihre
+                Bewerbungsunterlagen nur in unserem E-Mail-Postfach.
+              </p>
+              <p className="legal-section__text">
+                Ihre Daten werden spätestens sechs Monate nach Abschluss des
                 Bewerbungsverfahrens gelöscht, sofern keine gesetzlichen
                 Aufbewahrungspflichten entgegenstehen oder Sie einer längeren
                 Speicherung (z. B. für einen Talentpool) ausdrücklich zustimmen.
               </p>
             </div>
-
             <div className="legal-section">
-              <h2 className="legal-section__title">6. Cookies</h2>
+              <h2 className="legal-section__title">
+                6. Empfänger und Datenübermittlung in die USA
+              </h2>
+              <p className="legal-section__text">
+                Zur Bereitstellung der Website und der Formulare setzen wir
+                folgende Dienstleister ein, die als Auftragsverarbeiter nach
+                Art. 28 DSGVO für uns tätig sind:
+              </p>
+              <ul className="legal-section__list">
+                <li>
+                  Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA
+                  (Hosting und Zwischenspeicher für Bewerbungsunterlagen)
+                </li>
+                <li>
+                  Resend, Inc., 2261 Market Street #5039, San Francisco, CA
+                  94114, USA (E-Mail-Versand der Formulare)
+                </li>
+              </ul>
+              <p className="legal-section__text">
+                Beide Anbieter können Daten auch in den USA verarbeiten. Die
+                Übermittlung stützt sich auf den Angemessenheitsbeschluss der
+                EU-Kommission zum EU-U.S. Data Privacy Framework, nach dem beide
+                Anbieter zertifiziert sind, sowie ergänzend auf
+                Standardvertragsklauseln (Art. 46 DSGVO). Eine Kopie der
+                jeweiligen Garantien können Sie bei uns anfordern.
+              </p>
+            </div>
+            <div className="legal-section">
+              <h2 className="legal-section__title">7. Cookies</h2>
               <p className="legal-section__text">
                 Unsere Website verwendet Cookies. Cookies sind kleine
                 Textdateien, die auf Ihrem Endgerät gespeichert werden.
@@ -139,7 +188,7 @@ export default function Datenschutz() {
             </div>
 
             <div className="legal-section">
-              <h2 className="legal-section__title">7. Google Maps</h2>
+              <h2 className="legal-section__title">8. Google Maps</h2>
               <p className="legal-section__text">
                 Auf unserer Kontaktseite binden wir eine Karte des
                 Kartendienstes Google Maps ein, angeboten durch Google Ireland
@@ -162,7 +211,7 @@ export default function Datenschutz() {
             </div>
 
             <div className="legal-section">
-              <h2 className="legal-section__title">8. Google Fonts</h2>
+              <h2 className="legal-section__title">9. Google Fonts</h2>
               <p className="legal-section__text">
                 Diese Website nutzt zur einheitlichen Darstellung von
                 Schriftarten sogenannte Google Fonts. Beim Aufruf einer Seite
@@ -184,7 +233,7 @@ export default function Datenschutz() {
 
             <div className="legal-section">
               <h2 className="legal-section__title">
-                9. Online-Terminbuchung über Doctolib
+                10. Online-Terminbuchung über Doctolib
               </h2>
               <p className="legal-section__text">
                 Für die Online-Buchung von Diabetes-Sprechstunden verlinken wir
@@ -214,7 +263,7 @@ export default function Datenschutz() {
             </div>
 
             <div className="legal-section">
-              <h2 className="legal-section__title">10. Ihre Rechte</h2>
+              <h2 className="legal-section__title">11. Ihre Rechte</h2>
               <p className="legal-section__text">
                 Ihnen stehen im Rahmen der geltenden gesetzlichen Bestimmungen
                 folgende Rechte zu:
@@ -247,7 +296,7 @@ export default function Datenschutz() {
 
             <div className="legal-section">
               <h2 className="legal-section__title">
-                11. Zuständige Aufsichtsbehörde
+                12. Zuständige Aufsichtsbehörde
               </h2>
               <p className="legal-section__text">
                 Der Hessische Beauftragte für Datenschutz und
@@ -267,7 +316,7 @@ export default function Datenschutz() {
             </div>
 
             <div className="legal-section">
-              <h2 className="legal-section__title">12. Speicherdauer</h2>
+              <h2 className="legal-section__title">13. Speicherdauer</h2>
               <p className="legal-section__text">
                 Sofern innerhalb dieser Datenschutzerklärung keine speziellere
                 Speicherdauer genannt wurde, verbleiben Ihre personenbezogenen
