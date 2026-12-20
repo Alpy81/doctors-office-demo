@@ -1,14 +1,33 @@
 import { useEffect, useRef, useState } from "react";
 import { NavLink } from "react-router-dom";
+import { upload } from "@vercel/blob/client";
 import { Send, ChevronRight, FileText } from "lucide-react";
 import "../Kontakt/Kontakt.css";
 import "./Karriere.css";
+
+// ── Grenzen und erlaubte Dateitypen für den Upload ──
+const MAX_FILES = 3;
+const MAX_TOTAL_BYTES = 10 * 1024 * 1024; // 10 MB insgesamt
+
+const FILE_TYPES: Record<string, string> = {
+  pdf: "application/pdf",
+  doc: "application/msword",
+  docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+};
+
+// Dateityp anhand der Endung bestimmen (manche Browser melden bei .doc keinen Typ)
+const getFileType = (name: string) =>
+  FILE_TYPES[name.split(".").pop()?.toLowerCase() ?? ""];
 
 export default function Bewerbung() {
   const [submitted, setSubmitted] = useState(false);
   const [files, setFiles] = useState<FileList | null>(null);
   const [dragOver, setDragOver] = useState(false);
   const [consent, setConsent] = useState(false);
+
+  // Versand-Status
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
 
   const thanksRef = useRef<HTMLDivElement>(null);
 
@@ -27,6 +46,7 @@ export default function Bewerbung() {
     position: "",
     eintrittstermin: "",
     nachricht: "",
+    website: "", // Honeypot
   });
 
   const handleChange = (
@@ -37,9 +57,65 @@ export default function Bewerbung() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e: React.MouseEvent) => {
+  // Absenden: Prüfung, Datei-Upload, Versand an /api/bewerbung, dann Danke-Karte
+  const handleSubmit = async (e: React.MouseEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setError("");
+
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim());
+    if (
+      !formData.vorname.trim() ||
+      !formData.nachname.trim() ||
+      !emailOk ||
+      !formData.position ||
+      !formData.nachricht.trim()
+    ) {
+      setError("Bitte füllen Sie alle Pflichtfelder (*) korrekt aus.");
+      return;
+    }
+
+    const selected = files ? Array.from(files) : [];
+    if (selected.length > MAX_FILES) {
+      setError("Bitte laden Sie höchstens 3 Dateien hoch.");
+      return;
+    }
+    if (selected.some((f) => !getFileType(f.name))) {
+      setError("Erlaubt sind nur PDF-, DOC- und DOCX-Dateien.");
+      return;
+    }
+    if (selected.reduce((sum, f) => sum + f.size, 0) > MAX_TOTAL_BYTES) {
+      setError("Die Dateien dürfen zusammen höchstens 10 MB groß sein.");
+      return;
+    }
+
+    setSending(true);
+    try {
+      // 1. Dateien direkt in den privaten Zwischenspeicher hochladen
+      const uploads: { pathname: string; name: string }[] = [];
+      for (const file of selected) {
+        const blob = await upload(`bewerbungen/${file.name}`, file, {
+          access: "private",
+          handleUploadUrl: "/api/upload",
+          contentType: getFileType(file.name),
+        });
+        uploads.push({ pathname: blob.pathname, name: file.name });
+      }
+
+      // 2. Bewerbung mit den Datei-Verweisen an den Server senden
+      const res = await fetch("/api/bewerbung", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...formData, consent, uploads }),
+      });
+      if (!res.ok) throw new Error("Versand fehlgeschlagen");
+      setSubmitted(true);
+    } catch {
+      setError(
+        "Leider hat der Versand nicht geklappt. Bitte versuchen Sie es erneut oder rufen Sie uns an.",
+      );
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -241,7 +317,7 @@ export default function Bewerbung() {
                     Dateien hier ablegen oder klicken zum Auswählen
                   </p>
                   <p className="bewerbung-upload__hint">
-                    PDF, DOC, DOCX — max. 10 MB pro Datei
+                    PDF, DOC, DOCX — max. 3 Dateien, insgesamt 10 MB
                   </p>
                   {files && files.length > 0 && (
                     <div className="bewerbung-upload__files">
@@ -254,6 +330,22 @@ export default function Bewerbung() {
                   )}
                 </div>
               </div>
+
+              {/* Honeypot: für Menschen unsichtbar, Bots füllen es aus */}
+              <div className="kontakt-form__hp" aria-hidden="true">
+                <label>
+                  Website
+                  <input
+                    type="text"
+                    name="website"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    value={formData.website}
+                    onChange={handleChange}
+                  />
+                </label>
+              </div>
+
               {/* Einwilligung Datenschutz */}
               <label className="kontakt-form__consent">
                 <input
@@ -280,13 +372,21 @@ export default function Bewerbung() {
                 * Pflichtfelder. Ihre Daten werden vertraulich behandelt und
                 nicht an Dritte weitergegeben.
               </p>
+              {/* Fehlermeldung */}
+              {error && (
+                <p className="kontakt-form__error" role="alert">
+                  {error}
+                </p>
+              )}
+
+              {/* Absenden-Button */}
               <button
                 className="kontakt-form__submit"
                 onClick={handleSubmit}
-                disabled={!consent}
+                disabled={!consent || sending}
               >
                 <Send size={17} />
-                Bewerbung absenden
+                {sending ? "Wird gesendet…" : "Bewerbung absenden"}
               </button>
             </div>
           )}
