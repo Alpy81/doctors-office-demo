@@ -1167,6 +1167,38 @@
   }
 }
 
+/* ── Umbrüche (Hinweis-Kasten, Hero): nur ab 4K aktiv ── */
+.leistung-note__break,
+.leistung-hero__break {
+  display: none;
+}
+
+/* ── Flip-Karten: Icon links neben Titel (ab 1025px) ── */
+@media (min-width: 1025px) {
+  .flipcard__face--front {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    column-gap: var(--space-sm);
+    row-gap: var(--space-sm);
+  }
+
+  .flipcard__face--front .flipcard__icon,
+  .flipcard__face--front .flipcard__title {
+    align-self: center;
+  }
+
+  .flipcard__face--front .flipcard__text,
+  .flipcard__face--front .flipcard__btn {
+    grid-column: 1 / -1;
+    align-self: start;
+  }
+
+  .flipcard__title {
+    font-size: var(--fs-base);
+  }
+}
+
 /* ── Große Bildschirme (4K, Ultrawide) ── */
 @media (min-width: 3200px) {
   .leistung-note {
@@ -1174,24 +1206,13 @@
     padding: var(--space-sm) var(--space-md);
   }
 
-  .leistung-note__break {
-    display: none;
-  }
-
-  .leistung-hero__break {
-    display: none;
-  }
-
   .leistung-note__text {
     font-size: var(--fs-xs);
     line-height: 1.6;
   }
 
-  .leistung-note__break {
+  .leistung-note__break,
+  .leistung-hero__break {
     display: inline;
   }
-}
-
-.leistung-hero__break {
-  display: inline;
 }

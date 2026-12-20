@@ -430,3 +430,30 @@
     display: inline;
   }
 }
+
+/* Desktop & große Bildschirme (ab 1025px): Icon links neben Titel */
+@media (min-width: 1025px) {
+  .leistungen-preview__card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    column-gap: var(--space-sm);
+    row-gap: var(--space-sm);
+    align-items: center;
+  }
+
+  .leistungen-preview__card-text,
+  .leistungen-preview__card-link {
+    grid-column: 1 / -1;
+    align-self: start;
+  }
+
+  .leistungen-preview__card-link {
+    justify-self: start;
+    align-self: end;
+  }
+
+  .leistungen-preview__title-extra {
+    display: none;
+  }
+}

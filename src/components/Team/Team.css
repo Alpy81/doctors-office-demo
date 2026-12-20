@@ -277,6 +277,12 @@
   }
 }
 
+@media (min-width: 1025px) {
+  .team__subtitle {
+    line-height: 1.3;
+  }
+}
+
 /* ── Große Bildschirme (4K, Ultrawide) ── */
 @media (min-width: 3200px) {
   .team__card-tag {

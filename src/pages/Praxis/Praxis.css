@@ -634,3 +634,9 @@
     height: 200px;
   }
 }
+
+@media (min-width: 1025px) {
+  .praxis-feature__text {
+    line-height: 1.3;
+  }
+}
