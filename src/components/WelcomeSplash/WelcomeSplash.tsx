@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { FlagTR, FlagGB, FlagFR, FlagDZ } from "./Flags";
 import logo from "../../assets/images/logo.png";
 import "./WelcomeSplash.css";
@@ -48,6 +48,22 @@ const LANGUAGES = [
 export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
   const buttonRef = useRef<HTMLButtonElement>(null);
 
+  // === MARKER: WELCOME-SCHLIESSEN (weiches Ausblenden) ===
+  const [closing, setClosing] = useState(false);
+
+  const handleClose = useCallback(() => {
+    if (closing) return;
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (reduceMotion) {
+      onClose();
+      return;
+    }
+    setClosing(true);
+    window.setTimeout(onClose, 1000);
+  }, [closing, onClose]);
+
   // === MARKER: WELCOME-EFFEKTE (ESC, Fokus, Scroll-Sperre) ===
   useEffect(() => {
     buttonRef.current?.focus();
@@ -55,7 +71,7 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
     document.body.style.overflow = "hidden";
 
     const handleKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") handleClose();
       if (e.key === "Tab") e.preventDefault(); // nur ein Element im Dialog: Fokus bleibt im Dialog
     };
     document.addEventListener("keydown", handleKey);
@@ -64,12 +80,12 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
       document.removeEventListener("keydown", handleKey);
       document.body.style.overflow = previousOverflow;
     };
-  }, [onClose]);
+  }, [handleClose]);
 
   // === MARKER: WELCOME-JSX ===
   return (
     <div
-      className="welcome-splash"
+      className={`welcome-splash${closing ? " welcome-splash--closing" : ""}`}
       role="dialog"
       aria-modal="true"
       aria-labelledby="welcome-splash-title"
@@ -88,8 +104,10 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
 
         {/* === MARKER: WELCOME-TITEL === */}
         <h1 id="welcome-splash-title" className="welcome-splash__title">
-          Willkommen in der{" "}
-          <span className="welcome-splash__nowrap">Praxis Chadli.</span>
+          <span className="welcome-splash__title-first">
+            Willkommen in der{" "}
+            <span className="welcome-splash__nowrap">Praxis Chadli.</span>
+          </span>
           <span className="welcome-splash__title-second">
             Wir sprechen Ihre Sprache.
           </span>
@@ -115,7 +133,7 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
           ref={buttonRef}
           type="button"
           className="welcome-splash__btn"
-          onClick={onClose}
+          onClick={handleClose}
         >
           Weiter zur Website
           <svg

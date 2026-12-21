@@ -282,3 +282,107 @@
     font-size: 1.75rem;
   }
 }
+
+/* === MARKER: WELCOME-ANIMATION === */
+/* Der Splash selbst ist sofort deckend (kein Durchscheinen der Startseite);
+   nur die Inhalte erscheinen einzeln nacheinander.
+   Tempo hier zentral einstellbar:
+   --welcome-start = Wartezeit bis zum ersten Element
+   --welcome-step  = Abstand zwischen zwei Elementen
+   --welcome-dur   = Dauer des Einblendens pro Element */
+.welcome-splash {
+  --welcome-start: 0.4s;
+  --welcome-step: 0.8s;
+  --welcome-dur: 1.2s;
+}
+
+@keyframes welcome-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes welcome-rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes welcome-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.welcome-splash--closing {
+  animation: welcome-fade-out 1s ease forwards;
+  pointer-events: none;
+}
+
+/* Titel: zwei Sätze einzeln, Trennstrich blendet mit dem zweiten Satz ein */
+.welcome-splash__title-first {
+  display: block;
+}
+
+.welcome-splash__logo,
+.welcome-splash__title-first,
+.welcome-splash__title-second,
+.welcome-splash__card,
+.welcome-splash__btn {
+  animation: welcome-rise var(--welcome-dur) cubic-bezier(0.22, 1, 0.36, 1)
+    backwards;
+}
+
+.welcome-splash__title::after {
+  animation: welcome-fade var(--welcome-dur) ease backwards;
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 3);
+}
+
+/* Reihenfolge: 1 Logo, 2 Willkommen, 3 Wir sprechen Ihre Sprache,
+   4 Algerien, 5 Türkei, 6 England, 7 Frankreich, 8 Button */
+.welcome-splash__logo {
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 0);
+}
+.welcome-splash__title-first {
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 1);
+}
+.welcome-splash__title-second {
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 2);
+}
+.welcome-splash__card:nth-child(1) {
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 3);
+}
+.welcome-splash__card:nth-child(2) {
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 4);
+}
+.welcome-splash__card:nth-child(3) {
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 5);
+}
+.welcome-splash__card:nth-child(4) {
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 6);
+}
+.welcome-splash__btn {
+  animation-delay: calc(var(--welcome-start) + var(--welcome-step) * 7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-splash__logo,
+  .welcome-splash__title-first,
+  .welcome-splash__title-second,
+  .welcome-splash__title::after,
+  .welcome-splash__card,
+  .welcome-splash__btn {
+    animation: none;
+  }
+}
