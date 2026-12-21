@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 import VacationPopup from "./components/VacationPopup/VacationPopup";
+import WelcomeSplash from "./components/WelcomeSplash/WelcomeSplash";
 import { ANNOUNCEMENTS } from "./config/announcements";
 import Home from "./pages/Home";
 import Hausaerztlich from "./pages/Leistungen/Hausaerztlich";
@@ -31,6 +32,17 @@ import Impressum from "./pages/Legal/Impressum";
 import Datenschutz from "./pages/Legal/Datenschutz";
 
 function App() {
+  // === MARKER: APP-WELCOME-STATE ===
+  // Willkommens-Splash: einmal pro Sitzung, vor dem Urlaubshinweis
+  const [showWelcome, setShowWelcome] = useState(() => {
+    return !sessionStorage.getItem("welcomeSeen");
+  });
+
+  const handleWelcomeClose = () => {
+    setShowWelcome(false);
+    sessionStorage.setItem("welcomeSeen", "true");
+  };
+
   // Urlaubs-Popup: einmal pro Sitzung, direkt beim ersten Aufruf
   const [showVacation, setShowVacation] = useState(() => {
     const vacationSeen = sessionStorage.getItem("vacationSeen");
@@ -90,8 +102,13 @@ function App() {
       </Routes>
       <Footer />
 
-      {/* Vacation Popup */}
-      {showVacation && <VacationPopup onClose={handleVacationClose} />}
+      {/* === MARKER: APP-WELCOME-RENDER === */}
+      {showWelcome && <WelcomeSplash onClose={handleWelcomeClose} />}
+
+      {/* Vacation Popup: erst nach dem Willkommens-Splash */}
+      {!showWelcome && showVacation && (
+        <VacationPopup onClose={handleVacationClose} />
+      )}
     </BrowserRouter>
   );
 }

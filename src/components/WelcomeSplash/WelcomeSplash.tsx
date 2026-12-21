@@ -1,0 +1,125 @@
+import { useEffect, useRef } from "react";
+import { FlagTR, FlagGB, FlagFR, FlagDZ } from "./Flags";
+import logo from "../../assets/images/logo.png";
+import "./WelcomeSplash.css";
+
+// === MARKER: WELCOME-PROPS ===
+interface WelcomeSplashProps {
+  onClose: () => void;
+}
+
+// === MARKER: WELCOME-SPRACHEN ===
+const LANGUAGES = [
+  {
+    code: "ar",
+    name: "العربية",
+    welcome: "أهلاً وسهلاً! يسعدنا استقبالكم.",
+    speak: "نتحدث العربية.",
+    Flag: FlagDZ,
+    dir: "rtl",
+  },
+  {
+    code: "tr",
+    name: "Türkçe",
+    welcome: "Hoş geldiniz! Sizi aramızda görmekten mutluluk duyarız.",
+    speak: "Türkçe konuşuyoruz.",
+    Flag: FlagTR,
+    dir: "ltr",
+  },
+  {
+    code: "en",
+    name: "English",
+    welcome: "Welcome! We are glad to have you with us.",
+    speak: "We speak English.",
+    Flag: FlagGB,
+    dir: "ltr",
+  },
+  {
+    code: "fr",
+    name: "Français",
+    welcome: "Bienvenue ! Nous sommes ravis de vous accueillir.",
+    speak: "Nous parlons français.",
+    Flag: FlagFR,
+    dir: "ltr",
+  },
+] as const;
+
+// === MARKER: WELCOME-KOMPONENTE ===
+export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
+  const buttonRef = useRef<HTMLButtonElement>(null);
+
+  // === MARKER: WELCOME-EFFEKTE (ESC, Fokus, Scroll-Sperre) ===
+  useEffect(() => {
+    buttonRef.current?.focus();
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+      if (e.key === "Tab") e.preventDefault(); // nur ein Element im Dialog: Fokus bleibt im Dialog
+    };
+    document.addEventListener("keydown", handleKey);
+
+    return () => {
+      document.removeEventListener("keydown", handleKey);
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [onClose]);
+
+  // === MARKER: WELCOME-JSX ===
+  return (
+    <div
+      className="welcome-splash"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="welcome-splash-title"
+    >
+      <div className="welcome-splash__inner">
+        {/* === MARKER: WELCOME-LOGO === */}
+        <div className="welcome-splash__logo">
+          <div className="welcome-splash__logo-plate">
+            <img
+              className="welcome-splash__logo-img"
+              src={logo}
+              alt="Praxis Dr. Chadli"
+            />
+          </div>
+        </div>
+
+        {/* === MARKER: WELCOME-TITEL === */}
+        <h1 id="welcome-splash-title" className="welcome-splash__title">
+          Willkommen in der{" "}
+          <span className="welcome-splash__nowrap">Praxis Chadli.</span>
+          <span className="welcome-splash__title-second">
+            Wir sprechen Ihre Sprache.
+          </span>
+        </h1>
+
+        {/* === MARKER: WELCOME-KACHELN === */}
+        <ul className="welcome-splash__grid">
+          {LANGUAGES.map(({ code, welcome, speak, Flag, dir }) => (
+            <li key={code} className="welcome-splash__card" lang={code}>
+              <Flag />
+              <p className="welcome-splash__text" dir={dir}>
+                {welcome}
+              </p>
+              <p className="welcome-splash__speak" dir={dir}>
+                {speak}
+              </p>
+            </li>
+          ))}
+        </ul>
+
+        {/* === MARKER: WELCOME-BUTTON === */}
+        <button
+          ref={buttonRef}
+          type="button"
+          className="welcome-splash__btn"
+          onClick={onClose}
+        >
+          Weiter zur Website
+        </button>
+      </div>
+    </div>
+  );
+}
