@@ -975,6 +975,16 @@
     margin-bottom: 0;
   }
 
+  /* Schulungs-Kacheln: Überschrift, Zielgruppe und Punkte linksbündig */
+  .leistung-program {
+    text-align: left;
+  }
+
+  .leistung-program__points {
+    max-width: none;
+    margin-inline: 0;
+  }
+
   .leistung-sidebar__card {
     padding: var(--space-md);
     text-align: left;

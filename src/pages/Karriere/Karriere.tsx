@@ -31,7 +31,7 @@ const offeneStellen = [
   },
   {
     icon: <UserPlus size={22} />,
-    title: "Nichtärztliche Praxisassistent/-innen (NäPA)",
+    title: "Nichtärztliche Praxisassistent/-innen",
     text: "Unterstützung des Arztes bei delegierbaren ärztlichen Leistungen.",
   },
   {
