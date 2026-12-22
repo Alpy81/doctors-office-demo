@@ -77,7 +77,7 @@ const typ2Programme = [
 
 const spezialProgramme = [
   {
-    title: "Kontinuierliche Glukosemessung (CGM)",
+    title: "Kontinuierliche Glukosemessung",
     audience:
       "Einweisung und Schulung zum sicheren Umgang mit modernen Systemen der kontinuierlichen Glukosemessung",
     points: [

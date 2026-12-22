@@ -90,13 +90,12 @@ export default function Karriere() {
           <div className="karriere-main__inner">
             {/* Content */}
             <div className="karriere-content">
-              <h2 className="karriere-content__intro">Offene Stellen</h2>
-
               <p className="karriere-content__lead">
                 Wir freuen uns auf Bewerbungen engagierter Menschen, die
                 gemeinsam mit uns eine moderne internistische und
                 diabetologische Praxis mitgestalten möchten.
               </p>
+              <h2 className="karriere-content__intro">Offene Stellen</h2>
 
               <p className="karriere-content__subtitle">
                 Aktuell suchen wir insbesondere:

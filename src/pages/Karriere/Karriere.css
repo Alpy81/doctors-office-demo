@@ -621,6 +621,10 @@
     padding-bottom: 3rem;
   }
 
+  .karriere-hero-title2 {
+    line-height: 1.2;
+  }
+
   .karriere-hero__content {
     padding-top: calc(var(--navbar-height) + var(--space-lg));
   }
