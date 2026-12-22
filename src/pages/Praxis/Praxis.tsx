@@ -229,13 +229,14 @@ export default function Praxis() {
               alignItems: "center",
               gap: "8px",
               padding: "15px 40px",
-              background: "linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9)",
+              background:
+                "linear-gradient(135deg, var(--color-secondary-text), var(--color-primary))",
               color: "var(--color-white)",
               borderRadius: "var(--radius-full)",
               fontSize: "var(--fs-sm)",
               fontWeight: 600,
               textDecoration: "none",
-              boxShadow: "0 4px 16px rgba(74, 184, 216, 0.4)",
+              boxShadow: "0 4px 16px rgba(26, 112, 144, 0.4)",
             }}
           >
             Unser Team entdecken →
