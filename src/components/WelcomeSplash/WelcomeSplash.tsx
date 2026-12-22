@@ -54,7 +54,7 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
   const handleClose = useCallback(() => {
     if (closing) return;
     const reduceMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
+      "(prefers-reduced-motion: reduce), (max-width: 640px)",
     ).matches;
     if (reduceMotion) {
       onClose();
@@ -66,7 +66,7 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
 
   // === MARKER: WELCOME-EFFEKTE (ESC, Fokus, Scroll-Sperre) ===
   useEffect(() => {
-    buttonRef.current?.focus();
+    buttonRef.current?.focus({ preventScroll: true });
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
@@ -135,7 +135,7 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
           className="welcome-splash__btn"
           onClick={handleClose}
         >
-          Weiter zur Website
+          Weiter zur Praxis
           <svg
             className="welcome-splash__btn-arrow"
             viewBox="0 0 24 24"
