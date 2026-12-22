@@ -46,6 +46,7 @@ const LANGUAGES = [
 
 // === MARKER: WELCOME-KOMPONENTE ===
 export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
+  const dialogRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
 
   // === MARKER: WELCOME-SCHLIESSEN (weiches Ausblenden) ===
@@ -66,13 +67,17 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
 
   // === MARKER: WELCOME-EFFEKTE (ESC, Fokus, Scroll-Sperre) ===
   useEffect(() => {
-    buttonRef.current?.focus({ preventScroll: true });
+    dialogRef.current?.focus({ preventScroll: true });
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") handleClose();
-      if (e.key === "Tab") e.preventDefault(); // nur ein Element im Dialog: Fokus bleibt im Dialog
+      if (e.key === "Tab") {
+        // nur ein Element im Dialog: Fokus bleibt im Dialog (Ring erscheint erst per Tastatur)
+        e.preventDefault();
+        buttonRef.current?.focus({ preventScroll: true });
+      }
     };
     document.addEventListener("keydown", handleKey);
 
@@ -85,6 +90,8 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
   // === MARKER: WELCOME-JSX ===
   return (
     <div
+      ref={dialogRef}
+      tabIndex={-1}
       className={`welcome-splash${closing ? " welcome-splash--closing" : ""}`}
       role="dialog"
       aria-modal="true"
