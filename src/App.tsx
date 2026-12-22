@@ -30,6 +30,7 @@ import Bewerbung from "./pages/Karriere/Bewerbung";
 import AGB from "./pages/Legal/AGB";
 import Impressum from "./pages/Legal/Impressum";
 import Datenschutz from "./pages/Legal/Datenschutz";
+import NotFound from "./pages/NotFound/NotFound";
 
 function App() {
   // === MARKER: APP-WELCOME-STATE ===
@@ -99,6 +100,8 @@ function App() {
 
         <Route path="/impressum" element={<Impressum />} />
         <Route path="/datenschutz" element={<Datenschutz />} />
+        {/* === MARKER: APP-ROUTE-404 === */}
+        <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
 

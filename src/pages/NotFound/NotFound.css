@@ -1,0 +1,98 @@
+/* === MARKER: NOTFOUND-BASIS === */
+.not-found {
+  display: flex;
+  align-items: center;
+  min-height: 80vh;
+  padding: calc(var(--navbar-height) + var(--space-2xl)) 0 var(--space-3xl);
+  background: linear-gradient(
+    135deg,
+    var(--color-primary) 0%,
+    var(--color-primary-light) 100%
+  );
+  color: var(--color-white);
+}
+
+.not-found__inner {
+  max-width: 40rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.not-found__code {
+  margin: 0 0 var(--space-sm);
+  font-family: var(--font-heading);
+  font-size: clamp(5rem, 18vw, 10rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-secondary-light);
+}
+
+.not-found__title {
+  margin: 0 0 var(--space-md);
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  color: var(--color-white);
+}
+
+.not-found__text {
+  margin: 0 0 var(--space-xl);
+  font-size: var(--fs-md);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* === MARKER: NOTFOUND-BUTTONS === */
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-md);
+}
+
+.not-found__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform var(--transition-fast),
+    filter var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.not-found__btn--primary {
+  background: linear-gradient(135deg, var(--color-accent) 0%, #96281b 100%);
+  color: var(--color-white);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.not-found__btn--primary:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+}
+
+.not-found__btn--secondary {
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  color: var(--color-white);
+}
+
+.not-found__btn--secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* === MARKER: NOTFOUND-SP === */
+@media (max-width: 640px) {
+  .not-found__actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .not-found__btn {
+    width: 100%;
+    max-width: 20rem;
+  }
+}
