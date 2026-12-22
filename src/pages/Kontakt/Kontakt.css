@@ -90,7 +90,7 @@
 }
 
 .kontakt-hero__breadcrumb span {
-  color: var(--color-secondary);
+  color: var(--color-secondary-light);
 }
 
 .kontakt-hero__tag {
@@ -224,7 +224,7 @@
 }
 
 .kontakt-thanks__link {
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   font-weight: 600;
   font-size: var(--fs-sm);
   text-decoration: none;
@@ -305,7 +305,11 @@
   justify-content: center;
   gap: 8px;
   padding: 15px 36px;
-  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary-text),
+    var(--color-primary)
+  );
   color: var(--color-white);
   border: none;
   border-radius: var(--radius-full);
@@ -316,7 +320,7 @@
   transition:
     transform var(--transition-fast),
     box-shadow var(--transition-fast);
-  box-shadow: 0 4px 16px rgba(74, 184, 216, 0.4);
+  box-shadow: 0 4px 16px rgba(26, 112, 144, 0.4);
   width: fit-content;
   align-self: center;
   margin-inline: auto;
@@ -324,7 +328,7 @@
 
 .kontakt-form__submit:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(74, 184, 216, 0.55);
+  box-shadow: 0 8px 24px rgba(26, 112, 144, 0.55);
 }
 
 .kontakt-form__note {
@@ -356,7 +360,7 @@
 }
 
 .kontakt-form__consent a {
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   font-weight: 600;
   text-decoration: underline;
 }
@@ -503,7 +507,7 @@
 .kontakt-sidebar__hour-note {
   font-size: var(--fs-xs);
   font-weight: 500;
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   white-space: nowrap;
 }
 
@@ -519,7 +523,7 @@
 }
 
 .kontakt-sidebar__hour-closed {
-  color: var(--color-neutral);
+  color: var(--color-text-light);
   white-space: nowrap;
 }
 
@@ -726,7 +730,7 @@
 }
 
 .kontakt-map__text a {
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   font-weight: 600;
   text-decoration: underline;
 }
@@ -742,7 +746,11 @@
 
 .kontakt-map__btn {
   padding: 12px 28px;
-  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary-text),
+    var(--color-primary)
+  );
   color: var(--color-white);
   border: none;
   border-radius: var(--radius-full);
@@ -750,7 +758,7 @@
   font-size: var(--fs-sm);
   font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(74, 184, 216, 0.4);
+  box-shadow: 0 4px 16px rgba(26, 112, 144, 0.4);
   transition:
     transform var(--transition-fast),
     box-shadow var(--transition-fast);
@@ -758,7 +766,7 @@
 
 .kontakt-map__btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(74, 184, 216, 0.55);
+  box-shadow: 0 8px 24px rgba(26, 112, 144, 0.55);
 }
 
 .kontakt-map__link {

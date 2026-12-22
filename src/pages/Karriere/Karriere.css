@@ -103,7 +103,7 @@
 }
 
 .karriere-hero__breadcrumb span {
-  color: var(--color-secondary);
+  color: var(--color-secondary-light);
 }
 
 .karriere-hero__tag {
@@ -114,7 +114,7 @@
   background: rgba(74, 184, 216, 0.15);
   border: 1px solid rgba(74, 184, 216, 0.3);
   border-radius: var(--radius-full);
-  color: var(--color-secondary);
+  color: #b8e8f5;
   font-size: var(--fs-xs);
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -194,7 +194,7 @@
 
 .karriere-content__intro {
   font-size: var(--fs-xl);
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   line-height: 1.2;
   margin-bottom: var(--space-xs);
 }
@@ -309,7 +309,11 @@
   justify-content: center;
   gap: 8px;
   padding: 13px 20px;
-  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary-text),
+    var(--color-primary-light)
+  );
   color: var(--color-white);
   border-radius: var(--radius-full);
   font-size: var(--fs-sm);
@@ -351,7 +355,7 @@
 .karriere-content__subtitle {
   font-size: var(--fs-lg);
   font-weight: 600;
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   margin-bottom: var(--space-xs);
 }
 
@@ -371,7 +375,7 @@
   font-family: var(--font-heading);
   font-size: var(--fs-md);
   font-weight: 700;
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   margin-bottom: 6px;
 }
 
@@ -393,7 +397,7 @@
   width: fit-content;
   font-size: var(--fs-sm);
   font-weight: 600;
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   text-decoration: underline;
   margin-block: 4px;
 }
@@ -444,7 +448,7 @@
 }
 
 .bewerbung-upload__icon {
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   margin-bottom: 8px;
 }
 
@@ -469,7 +473,7 @@
 
 .bewerbung-upload__file {
   font-size: var(--fs-xs);
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   background: rgba(74, 184, 216, 0.1);
   padding: 4px 10px;
   border-radius: var(--radius-full);
@@ -516,7 +520,7 @@
 .bewerbung-thanks__link {
   display: inline-flex;
   margin-top: var(--space-lg);
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   font-weight: 600;
   font-size: var(--fs-sm);
   text-decoration: none;
@@ -701,6 +705,6 @@
 
 /* === MARKER: UPLOAD-FOKUS === */
 .bewerbung-upload:focus-visible {
-  outline: 3px solid var(--color-secondary);
+  outline: 3px solid var(--color-secondary-text);
   outline-offset: 3px;
 }

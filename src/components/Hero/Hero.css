@@ -117,7 +117,7 @@
   background: rgba(74, 184, 216, 0.15);
   border: 1px solid rgba(74, 184, 216, 0.35);
   border-radius: var(--radius-full);
-  color: var(--color-secondary-light);
+  color: #b8e8f5;
   font-size: var(--fs-xs);
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -167,7 +167,7 @@
 }
 
 #spezial {
-  color: var(--color-secondary);
+  color: var(--color-secondary-light);
 }
 
 .hero__nowrap {

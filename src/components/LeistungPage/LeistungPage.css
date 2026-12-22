@@ -104,7 +104,7 @@
 }
 
 .leistung-hero__breadcrumb span {
-  color: var(--color-secondary);
+  color: var(--color-secondary-light);
 }
 
 .leistung-hero__tag {
@@ -115,7 +115,7 @@
   background: rgba(74, 184, 216, 0.15);
   border: 1px solid rgba(74, 184, 216, 0.3);
   border-radius: var(--radius-full);
-  color: var(--color-secondary);
+  color: #b8e8f5;
   font-size: var(--fs-xs);
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -173,7 +173,7 @@
 .leistung-note__label {
   font-size: var(--fs-xs);
   font-weight: 700;
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -311,7 +311,7 @@
   width: fit-content;
   font-size: var(--fs-sm);
   font-weight: 600;
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   text-decoration: none;
   transition:
     color var(--transition-fast),
@@ -455,7 +455,11 @@
   justify-content: center;
   gap: 8px;
   padding: 13px 20px;
-  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary-text),
+    var(--color-primary-light)
+  );
   color: var(--color-white);
   border-radius: var(--radius-full);
   font-size: var(--fs-sm);
@@ -548,7 +552,7 @@
 
 .leistung-program__audience {
   font-size: var(--fs-sm);
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   font-weight: 500;
   line-height: 1.2;
   margin-bottom: var(--space-sm);
@@ -604,7 +608,7 @@
 .leistung-hint__label {
   font-size: var(--fs-xs);
   font-weight: 700;
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -621,7 +625,11 @@
   align-items: center;
   gap: 8px;
   padding: 12px 22px;
-  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary-text),
+    var(--color-primary)
+  );
   color: var(--color-white);
   border-radius: var(--radius-full);
   font-size: var(--fs-sm);
@@ -699,7 +707,11 @@
   padding: 6px 14px;
   text-align: center;
   white-space: nowrap;
-  background: linear-gradient(135deg, #7dd4ed, #4ab8d8, #2980b9);
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary-text),
+    var(--color-primary)
+  );
   color: var(--color-white);
   border-radius: var(--radius-xs);
   font-size: var(--fs-xs);
@@ -818,7 +830,7 @@
   font-family: inherit;
   font-size: var(--fs-sm);
   font-weight: 600;
-  color: var(--color-secondary);
+  color: var(--color-secondary-text);
   cursor: pointer;
   transition:
     gap var(--transition-fast),
