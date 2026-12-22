@@ -463,7 +463,7 @@
   .welcome-splash__title-second,
   .welcome-splash__title::after,
   .welcome-splash__card,
-  .welcute-splash__btn {
+  .welcome-splash__btn {
     animation: none;
   }
 }
