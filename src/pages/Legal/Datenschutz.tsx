@@ -180,14 +180,15 @@ export default function Datenschutz() {
                 zur Reichweitenmessung, Analyse oder Werbung ein.
               </p>
               <p className="legal-section__text">
-                Technisch notwendige Speicherung: Wenn wir auf der Website eine
-                Hinweismeldung anzeigen (z. B. zu Praxisferien), merkt sich Ihr
-                Browser für die Dauer Ihrer Sitzung (Session Storage), dass Sie
-                die Meldung geschlossen haben. Dieser Eintrag enthält keine
-                personenbezogenen Daten und wird beim Schließen des Browsers
-                bzw. Tabs automatisch gelöscht. Er ist erforderlich, damit die
-                Meldung nicht bei jedem Seitenwechsel erneut erscheint (§ 25
-                Abs. 2 Nr. 2 TDDDG).
+                Technisch notwendige Speicherung: Beim ersten Aufruf der Website
+                zeigen wir einen mehrsprachigen Willkommenshinweis, und
+                gegebenenfalls eine Hinweismeldung (z. B. zu Praxisferien). Ihr
+                Browser merkt sich für die Dauer Ihrer Sitzung (Session
+                Storage), dass Sie diese Hinweise geschlossen haben. Diese
+                Einträge enthalten keine personenbezogenen Daten und werden beim
+                Schließen des Browsers bzw. Tabs automatisch gelöscht. Sie sind
+                erforderlich, damit die Hinweise nicht bei jedem Seitenwechsel
+                erneut erscheinen (§ 25 Abs. 2 Nr. 2 TDDDG).
               </p>
               <p className="legal-section__text">
                 Inhalte externer Anbieter (z. B. Google Maps) laden wir nur,

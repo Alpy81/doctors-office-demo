@@ -84,11 +84,11 @@ export default function Praxis() {
             Adiposiologie
           </div>
           <h1 className="praxis-hero__title">
-            Willkommen in der Praxis Chadli in Frankfurt-Fechenheim
+            Willkommen in der Praxis Chadli in Frankfurt am Main
           </h1>
           <p className="praxis-hero__subtitle">
-            Wir begrüßen Sie in der Praxis Chadli in Frankfurt-Fechenheim. Wir
-            sind eine hausärztlich-internistische und diabetologische
+            Wir begrüßen Sie in der Praxis Chadli in Frankfurt am Main. Wir sind
+            eine hausärztlich-internistische und diabetologische
             Schwerpunktpraxis.
           </p>
         </div>

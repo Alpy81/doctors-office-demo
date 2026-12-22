@@ -38,7 +38,7 @@ export default function Hero() {
 
           <p className="hero__subtitle" style={{ marginBottom: "0.01em" }}>
             Willkommen in der Praxis Chadli in{" "}
-            <span className="hero__nowrap">Frankfurt-Fechenheim</span>.
+            <span className="hero__nowrap">Frankfurt am Main</span>.
           </p>
           <p className="hero__subtitle" style={{ marginBottom: "0.01em" }}>
             Wir sind eine{" "}
