@@ -698,3 +698,9 @@
     padding: var(--space-lg);
   }
 }
+
+/* === MARKER: UPLOAD-FOKUS === */
+.bewerbung-upload:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 3px;
+}

@@ -169,23 +169,37 @@ export default function Kontakt() {
                 <div className="kontakt-form">
                   <div className="kontakt-form__row">
                     <div className="kontakt-form__group">
-                      <label className="kontakt-form__label">Vorname *</label>
+                      <label
+                        className="kontakt-form__label"
+                        htmlFor="kontakt-vorname"
+                      >
+                        Vorname *
+                      </label>
                       <input
+                        id="kontakt-vorname"
                         className="kontakt-form__input"
                         type="text"
                         name="vorname"
-                        placeholder="Ihr Vorname"
+                        autoComplete="given-name"
+                        aria-required="true"
                         value={formData.vorname}
                         onChange={handleChange}
                       />
                     </div>
                     <div className="kontakt-form__group">
-                      <label className="kontakt-form__label">Nachname *</label>
+                      <label
+                        className="kontakt-form__label"
+                        htmlFor="kontakt-nachname"
+                      >
+                        Nachname *
+                      </label>
                       <input
+                        id="kontakt-nachname"
                         className="kontakt-form__input"
                         type="text"
                         name="nachname"
-                        placeholder="Ihr Nachname"
+                        autoComplete="family-name"
+                        aria-required="true"
                         value={formData.nachname}
                         onChange={handleChange}
                       />
@@ -194,23 +208,36 @@ export default function Kontakt() {
 
                   <div className="kontakt-form__row">
                     <div className="kontakt-form__group">
-                      <label className="kontakt-form__label">E-Mail *</label>
+                      <label
+                        className="kontakt-form__label"
+                        htmlFor="kontakt-email"
+                      >
+                        E-Mail *
+                      </label>
                       <input
+                        id="kontakt-email"
                         className="kontakt-form__input"
                         type="email"
                         name="email"
-                        placeholder="ihre@email.de"
+                        autoComplete="email"
+                        aria-required="true"
                         value={formData.email}
                         onChange={handleChange}
                       />
                     </div>
                     <div className="kontakt-form__group">
-                      <label className="kontakt-form__label">Telefon</label>
+                      <label
+                        className="kontakt-form__label"
+                        htmlFor="kontakt-telefon"
+                      >
+                        Telefon
+                      </label>
                       <input
+                        id="kontakt-telefon"
                         className="kontakt-form__input"
                         type="tel"
                         name="telefon"
-                        placeholder="+49 000 000 000"
+                        autoComplete="tel"
                         value={formData.telefon}
                         onChange={handleChange}
                       />
@@ -218,8 +245,14 @@ export default function Kontakt() {
                   </div>
 
                   <div className="kontakt-form__group">
-                    <label className="kontakt-form__label">Ihr Anliegen</label>
+                    <label
+                      className="kontakt-form__label"
+                      htmlFor="kontakt-anliegen"
+                    >
+                      Ihr Anliegen
+                    </label>
                     <select
+                      id="kontakt-anliegen"
                       className="kontakt-form__select"
                       name="anliegen"
                       value={formData.anliegen}
@@ -233,12 +266,17 @@ export default function Kontakt() {
                   </div>
 
                   <div className="kontakt-form__group">
-                    <label className="kontakt-form__label">
+                    <label
+                      className="kontakt-form__label"
+                      htmlFor="kontakt-nachricht"
+                    >
                       Ihre Nachricht *
                     </label>
                     <textarea
+                      id="kontakt-nachricht"
                       className="kontakt-form__textarea"
                       name="nachricht"
+                      aria-required="true"
                       placeholder="Wie können wir Ihnen helfen?"
                       value={formData.nachricht}
                       onChange={handleChange}

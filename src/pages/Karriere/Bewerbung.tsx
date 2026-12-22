@@ -177,21 +177,37 @@ export default function Bewerbung() {
             <div className="kontakt-form bewerbung-form">
               <div className="kontakt-form__row">
                 <div className="kontakt-form__group">
-                  <label className="kontakt-form__label">Vorname *</label>
+                  <label
+                    className="kontakt-form__label"
+                    htmlFor="bewerbung-vorname"
+                  >
+                    Vorname *
+                  </label>
                   <input
+                    id="bewerbung-vorname"
                     className="kontakt-form__input"
                     type="text"
                     name="vorname"
+                    autoComplete="given-name"
+                    aria-required="true"
                     value={formData.vorname}
                     onChange={handleChange}
                   />
                 </div>
                 <div className="kontakt-form__group">
-                  <label className="kontakt-form__label">Nachname *</label>
+                  <label
+                    className="kontakt-form__label"
+                    htmlFor="bewerbung-nachname"
+                  >
+                    Nachname *
+                  </label>
                   <input
+                    id="bewerbung-nachname"
                     className="kontakt-form__input"
                     type="text"
                     name="nachname"
+                    autoComplete="family-name"
+                    aria-required="true"
                     value={formData.nachname}
                     onChange={handleChange}
                   />
@@ -199,21 +215,36 @@ export default function Bewerbung() {
               </div>
               <div className="kontakt-form__row">
                 <div className="kontakt-form__group">
-                  <label className="kontakt-form__label">E-Mail *</label>
+                  <label
+                    className="kontakt-form__label"
+                    htmlFor="bewerbung-email"
+                  >
+                    E-Mail *
+                  </label>
                   <input
+                    id="bewerbung-email"
                     className="kontakt-form__input"
                     type="email"
                     name="email"
+                    autoComplete="email"
+                    aria-required="true"
                     value={formData.email}
                     onChange={handleChange}
                   />
                 </div>
                 <div className="kontakt-form__group">
-                  <label className="kontakt-form__label">Telefon</label>
+                  <label
+                    className="kontakt-form__label"
+                    htmlFor="bewerbung-telefon"
+                  >
+                    Telefon
+                  </label>
                   <input
+                    id="bewerbung-telefon"
                     className="kontakt-form__input"
                     type="tel"
                     name="telefon"
+                    autoComplete="tel"
                     value={formData.telefon}
                     onChange={handleChange}
                   />
@@ -221,12 +252,17 @@ export default function Bewerbung() {
               </div>
               <div className="kontakt-form__row">
                 <div className="kontakt-form__group">
-                  <label className="kontakt-form__label">
+                  <label
+                    className="kontakt-form__label"
+                    htmlFor="bewerbung-position"
+                  >
                     Ich bewerbe mich als *
                   </label>
                   <select
+                    id="bewerbung-position"
                     className="kontakt-form__select"
                     name="position"
+                    aria-required="true"
                     value={formData.position}
                     onChange={handleChange}
                   >
@@ -253,10 +289,14 @@ export default function Bewerbung() {
                   </select>
                 </div>
                 <div className="kontakt-form__group">
-                  <label className="kontakt-form__label">
+                  <label
+                    className="kontakt-form__label"
+                    htmlFor="bewerbung-eintrittstermin"
+                  >
                     Gewünschter Eintrittstermin
                   </label>
                   <input
+                    id="bewerbung-eintrittstermin"
                     className="kontakt-form__input"
                     type="text"
                     name="eintrittstermin"
@@ -266,12 +306,17 @@ export default function Bewerbung() {
                 </div>
               </div>
               <div className="kontakt-form__group">
-                <label className="kontakt-form__label">
+                <label
+                  className="kontakt-form__label"
+                  htmlFor="bewerbung-nachricht"
+                >
                   Anschreiben / Nachricht *
                 </label>
                 <textarea
+                  id="bewerbung-nachricht"
                   className="kontakt-form__textarea"
                   name="nachricht"
+                  aria-required="true"
                   placeholder="Erzählen Sie uns etwas über sich..."
                   value={formData.nachricht}
                   onChange={handleChange}
@@ -285,6 +330,15 @@ export default function Bewerbung() {
                 </label>
                 <div
                   className={`bewerbung-upload${dragOver ? " bewerbung-upload--active" : ""}`}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.target !== e.currentTarget) return;
+                    if (e.key === "Enter" || e.key === " ") {
+                      e.preventDefault();
+                      document.getElementById("file-upload")?.click();
+                    }
+                  }}
                   onDragOver={(e) => {
                     e.preventDefault();
                     setDragOver(true);
