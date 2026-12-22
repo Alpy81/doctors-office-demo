@@ -424,8 +424,8 @@
   }
 
   .welcome-splash__grid {
-    gap: 0.5rem;
-    margin-top: 0;
+    gap: 1rem;
+    margin-top: 0.5rem;
   }
 
   .welcome-splash__card {
@@ -453,6 +453,7 @@
 
   .welcome-splash__btn {
     min-height: 3rem;
+    margin-top: 1rem;
     font-size: 1rem;
   }
 
