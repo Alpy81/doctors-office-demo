@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
 import "./Footer.css";
-import logo from "../../assets/images/logo.png";
+import logo from "../../assets/images/logo.webp";
 // ── ClosingModal Import ──
 import { useState } from "react";
 import ClosingModal from "../ClosingModal/ClosingModal";

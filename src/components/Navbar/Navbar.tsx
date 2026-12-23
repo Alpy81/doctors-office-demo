@@ -3,7 +3,7 @@ import { NavLink, useNavigate, useLocation } from "react-router-dom";
 import { DOCTOLIB_URL } from "../../config/doctolib";
 import { ChevronDown } from "lucide-react";
 import "./Navbar.css";
-import logo from "../../assets/images/logo.png";
+import logo from "../../assets/images/logo.webp";
 import ClosingModal from "../ClosingModal/ClosingModal";
 
 const leistungen = [

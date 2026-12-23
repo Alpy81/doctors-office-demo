@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { FlagTR, FlagGB, FlagFR, FlagDZ } from "./Flags";
-import logo from "../../assets/images/logo.png";
+import logo from "../../assets/images/logo.webp";
 import "./WelcomeSplash.css";
 
 // === MARKER: WELCOME-PROPS ===
