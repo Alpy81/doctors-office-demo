@@ -52,7 +52,7 @@ export default function Karriere() {
       {/* Hero */}
       <section className="karriere-hero">
         <div className="karriere-hero__bg">
-          <img src={praxisteam} alt="Team Praxis Dr. Chadli" />
+          <img src={praxisteam} alt="Team Praxis Chadli" />
         </div>
         <div className="karriere-hero__overlay" />
         <div className="karriere-hero__deco">

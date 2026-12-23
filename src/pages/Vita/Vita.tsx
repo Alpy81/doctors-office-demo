@@ -18,7 +18,7 @@ const abschluesse = [
   },
 ];
 
-// Qualifikationen Dr. Chadli
+// Qualifikationen Chadli
 const qualifikationen = [
   "Facharzt für Innere Medizin",
   "Diabetologe DDG/LÄKH",

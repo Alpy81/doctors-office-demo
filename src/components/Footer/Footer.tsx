@@ -72,7 +72,7 @@ export default function Footer() {
               <div className="footer__logo-wrapper">
                 <div className="footer__logo-row">
                   <span className="footer__logo-name">Praxis</span>
-                  <img src={logo} alt="Praxis Dr. Chadli Logo" />
+                  <img src={logo} alt="Praxis Chadli Logo" />
                   <span className="footer__logo-name">Chadli</span>
                 </div>
               </div>
@@ -80,7 +80,7 @@ export default function Footer() {
             <div className="footer__divider" />
             <p className="footer__brand-text">
               Ihre diabetologische Schwerpunktpraxis und
-              hausärztlich-internistische Praxis in Frankfurt-Fechenheim.
+              hausärztlich-internistische Praxis in Frankfurt am Main.
             </p>
           </div>
 

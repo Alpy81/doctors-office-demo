@@ -104,7 +104,7 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
             <img
               className="welcome-splash__logo-img"
               src={logo}
-              alt="Praxis Dr. Chadli"
+              alt="Praxis Chadli"
             />
           </div>
         </div>

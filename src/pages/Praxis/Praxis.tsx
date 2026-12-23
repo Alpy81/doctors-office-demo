@@ -101,7 +101,7 @@ export default function Praxis() {
             {/* Bilder */}
             <div className="praxis-about__images">
               <div className="praxis-about__img-main">
-                <img src={arztUndAerztin} alt="Dr. Chadli und Frau Chadli" />
+                <img src={arztUndAerztin} alt="Chadli und Frau Chadli" />
               </div>
               <div className="praxis-about__img-secondary">
                 <img src={behandlungsraum2} alt="Behandlungsraum" />
