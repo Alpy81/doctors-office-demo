@@ -289,8 +289,8 @@
 .kontakt-form__input:focus,
 .kontakt-form__select:focus,
 .kontakt-form__textarea:focus {
-  border-color: var(--color-secondary);
-  box-shadow: 0 0 0 3px rgba(74, 184, 216, 0.12);
+  border-color: var(--color-secondary-text);
+  box-shadow: 0 0 0 3px rgba(26, 112, 144, 0.25);
 }
 
 .kontakt-form__textarea {

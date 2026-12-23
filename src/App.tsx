@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/Footer";
 import ScrollToTop from "./components/ScrollToTop";
+import PageMeta from "./components/PageMeta";
 import VacationPopup from "./components/VacationPopup/VacationPopup";
 import WelcomeSplash from "./components/WelcomeSplash/WelcomeSplash";
 import { ANNOUNCEMENTS } from "./config/announcements";
@@ -58,6 +59,7 @@ function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <PageMeta />
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
