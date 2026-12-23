@@ -101,10 +101,18 @@ export default function Praxis() {
             {/* Bilder */}
             <div className="praxis-about__images">
               <div className="praxis-about__img-main">
-                <img src={arztUndAerztin} alt="Chadli und Frau Chadli" />
+                <img
+                  src={arztUndAerztin}
+                  alt="Chadli und Frau Chadli"
+                  loading="lazy"
+                />
               </div>
               <div className="praxis-about__img-secondary">
-                <img src={behandlungsraum2} alt="Behandlungsraum" />
+                <img
+                  src={behandlungsraum2}
+                  alt="Behandlungsraum"
+                  loading="lazy"
+                />
               </div>
             </div>
 
@@ -255,7 +263,7 @@ export default function Praxis() {
             {raeume.map((r, i) => (
               <div className="praxis-rooms__card" key={i}>
                 <div className="praxis-rooms__card-image">
-                  <img src={r.image} alt={r.title} />
+                  <img src={r.image} alt={r.title} loading="lazy" />
                 </div>
                 <div className="praxis-rooms__card-body">
                   <h3 className="praxis-rooms__card-title">{r.title}</h3>

@@ -68,7 +68,7 @@ export default function Team() {
           {team.map((member, i) => (
             <div className="team__card" key={i}>
               <div className="team__card-image">
-                <img src={member.image} alt={member.alt} />
+                <img src={member.image} alt={member.alt} loading="lazy" />
               </div>
               <div className="team__card-body">
                 <span className="team__card-role">{member.role}</span>

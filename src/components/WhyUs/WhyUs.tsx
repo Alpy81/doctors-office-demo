@@ -57,10 +57,10 @@ export default function WhyUs() {
           {/* Linke Seite — Bilder */}
           <div className="why-us__images">
             <div className="why-us__img-main">
-              <img src={behandlungsraum} alt="Behandlungsraum" />
+              <img src={behandlungsraum} alt="Behandlungsraum" loading="lazy" />
             </div>
             <div className="why-us__img-secondary">
-              <img src={sprechzimmer} alt="Sprechzimmer" />
+              <img src={sprechzimmer} alt="Sprechzimmer" loading="lazy" />
             </div>
             <div className="why-us__badge">
               <span className="why-us__badge-number">100%</span>

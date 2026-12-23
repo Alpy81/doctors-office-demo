@@ -21,7 +21,9 @@ const getFileType = (name: string) =>
 
 export default function Bewerbung() {
   const [submitted, setSubmitted] = useState(false);
-  const [files, setFiles] = useState<FileList | null>(null);
+  // BEWERBUNG-STATE-DATEIEN: Liste der gewählten Dateien (vorher: FileList | null)
+  const [files, setFiles] = useState<File[]>([]);
+  const [fileError, setFileError] = useState("");
   const [dragOver, setDragOver] = useState(false);
   const [consent, setConsent] = useState(false);
 
@@ -57,6 +59,42 @@ export default function Bewerbung() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
+  // BEWERBUNG-DATEIEN-HINZUFUEGEN: Sofort-Prüfung beim Auswählen/Ablegen, Dateien werden ergänzt
+  const addFiles = (incoming: File[]) => {
+    let message = "";
+    const next = [...files];
+
+    for (const file of incoming) {
+      if (!getFileType(file.name)) {
+        message = "Erlaubt sind nur PDF-, DOC- und DOCX-Dateien.";
+        continue;
+      }
+      // Gleiche Datei nicht doppelt aufnehmen
+      if (next.some((f) => f.name === file.name && f.size === file.size)) {
+        continue;
+      }
+      if (next.length >= MAX_FILES) {
+        message = "Bitte laden Sie höchstens 3 Dateien hoch.";
+        continue;
+      }
+      const total = next.reduce((sum, f) => sum + f.size, 0) + file.size;
+      if (total > MAX_TOTAL_BYTES) {
+        message = "Die Dateien dürfen zusammen höchstens 10 MB groß sein.";
+        continue;
+      }
+      next.push(file);
+    }
+
+    setFiles(next);
+    setFileError(message);
+  };
+
+  // BEWERBUNG-DATEI-ENTFERNEN: einzelne Datei aus der Liste nehmen
+  const removeFile = (index: number) => {
+    setFiles(files.filter((_, i) => i !== index));
+    setFileError("");
+  };
+
   // Absenden: Prüfung, Datei-Upload, Versand an /api/bewerbung, dann Danke-Karte
   const handleSubmit = async (e: React.MouseEvent) => {
     e.preventDefault();
@@ -74,7 +112,8 @@ export default function Bewerbung() {
       return;
     }
 
-    const selected = files ? Array.from(files) : [];
+    // BEWERBUNG-SUBMIT-DATEIEN: files ist jetzt schon eine Liste (vorher: Array.from(files))
+    const selected = files;
     if (selected.length > MAX_FILES) {
       setError("Bitte laden Sie höchstens 3 Dateien hoch.");
       return;
@@ -346,20 +385,25 @@ export default function Bewerbung() {
                   onDragLeave={() => setDragOver(false)}
                   onDrop={(e) => {
                     e.preventDefault();
-                    setFiles(e.dataTransfer.files);
+                    // BEWERBUNG-DROP: Dateien prüfen und ergänzen (vorher: setFiles(e.dataTransfer.files))
+                    addFiles(Array.from(e.dataTransfer.files));
                     setDragOver(false);
                   }}
                   onClick={() =>
                     document.getElementById("file-upload")?.click()
                   }
                 >
+                  {/* BEWERBUNG-FILE-INPUT: Auswahl prüfen und ergänzen, danach Feld leeren */}
                   <input
                     id="file-upload"
                     className="bewerbung-upload__input"
                     type="file"
                     multiple
                     accept=".pdf,.doc,.docx"
-                    onChange={(e) => setFiles(e.target.files)}
+                    onChange={(e) => {
+                      addFiles(Array.from(e.target.files ?? []));
+                      e.target.value = "";
+                    }}
                   />
                   <div className="bewerbung-upload__icon">📎</div>
                   <p className="bewerbung-upload__title">
@@ -368,16 +412,37 @@ export default function Bewerbung() {
                   <p className="bewerbung-upload__hint">
                     PDF, DOC, DOCX — max. 3 Dateien, insgesamt 10 MB
                   </p>
-                  {files && files.length > 0 && (
+                  {/* BEWERBUNG-DATEILISTE: Liste mit Entfernen-Button je Datei */}
+                  {files.length > 0 && (
                     <div className="bewerbung-upload__files">
-                      {Array.from(files).map((file, i) => (
-                        <span key={i} className="bewerbung-upload__file">
+                      {files.map((file, i) => (
+                        <span
+                          key={`${file.name}-${i}`}
+                          className="bewerbung-upload__file"
+                        >
                           ✓ {file.name}
+                          <button
+                            type="button"
+                            className="bewerbung-upload__remove"
+                            aria-label={`Datei entfernen: ${file.name}`}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              removeFile(i);
+                            }}
+                          >
+                            ×
+                          </button>
                         </span>
                       ))}
                     </div>
                   )}
                 </div>
+                {/* BEWERBUNG-DATEI-FEHLER: Sofort-Meldung zur Dateiauswahl */}
+                {fileError && (
+                  <p className="kontakt-form__error" role="alert">
+                    {fileError}
+                  </p>
+                )}
               </div>
 
               {/* Honeypot: für Menschen unsichtbar, Bots füllen es aus */}

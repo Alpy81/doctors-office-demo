@@ -480,6 +480,27 @@
   display: inline-block;
 }
 
+/* BEWERBUNG-UPLOAD-REMOVE: Entfernen-Button an jeder Datei */
+.bewerbung-upload__remove {
+  background: none;
+  border: none;
+  margin-left: 6px;
+  padding: 2px 8px;
+  font-size: 1.15rem;
+  line-height: 1;
+  color: var(--color-secondary-text);
+  cursor: pointer;
+}
+
+.bewerbung-upload__remove:hover {
+  color: var(--color-primary);
+}
+
+.bewerbung-upload__remove:focus-visible {
+  outline: 2px solid var(--color-secondary-text);
+  outline-offset: 2px;
+}
+
 /* ── Bewerbung: Danke-Karte ── */
 .bewerbung-thanks {
   text-align: center;
