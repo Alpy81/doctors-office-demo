@@ -1,10 +1,10 @@
 // === MARKER: PAGEMETA-BASIS ===
-// Zentrale Seitentitel. Der Zusatz " – Praxis Dr. Chadli" wird automatisch angehängt.
+// Zentrale Seitentitel. Der Zusatz " – Praxis Chadli" wird automatisch angehängt.
 
-export const SITE_NAME = "Praxis Dr. Chadli";
+export const SITE_NAME = "Praxis Chadli";
 
 export const DEFAULT_TITLE =
-  "Praxis Dr. Chadli – Diabetologie & Hausarzt in Frankfurt am Main";
+  "Praxis Chadli – Diabetologie & Hausarzt in Frankfurt am Main";
 
 // === MARKER: PAGEMETA-TITEL ===
 // Schlüssel = Adresse der Seite, Wert = Kurzname, wie Besucher ihn im Menü sehen
