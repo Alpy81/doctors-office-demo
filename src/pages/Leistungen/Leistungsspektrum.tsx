@@ -338,7 +338,24 @@ export default function Leistungsspektrum() {
             </div>
 
             {/* Sidebar */}
-            <aside className="leistung-sidebar leistung-sidebar--offset-lg">
+            <aside className="leistung-sidebar leistung-sidebar--stretch">
+              {/* Weitere Leistungen */}
+              <div className="leistung-sidebar__card">
+                <h3 className="leistung-sidebar__title">Weitere Leistungen</h3>
+                <div className="leistung-sidebar__links">
+                  {weitereLeistungen.map((item) => (
+                    <NavLink
+                      key={item.path}
+                      to={item.path}
+                      className="leistung-sidebar__link"
+                    >
+                      <ArrowRight size={15} />
+                      {item.label}
+                    </NavLink>
+                  ))}
+                </div>
+              </div>
+
               {/* CTA Card */}
               <div className="leistung-sidebar__card leistung-sidebar__card--cta">
                 <h3 className="leistung-sidebar__title">
@@ -357,23 +374,6 @@ export default function Leistungsspektrum() {
                   <CalendarCheck size={17} />
                   Online Termin buchen
                 </a>
-              </div>
-
-              {/* Weitere Leistungen */}
-              <div className="leistung-sidebar__card">
-                <h3 className="leistung-sidebar__title">Weitere Leistungen</h3>
-                <div className="leistung-sidebar__links">
-                  {weitereLeistungen.map((item) => (
-                    <NavLink
-                      key={item.path}
-                      to={item.path}
-                      className="leistung-sidebar__link"
-                    >
-                      <ArrowRight size={15} />
-                      {item.label}
-                    </NavLink>
-                  ))}
-                </div>
               </div>
             </aside>
           </div>

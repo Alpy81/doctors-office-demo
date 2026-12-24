@@ -281,6 +281,14 @@
   .team__subtitle {
     line-height: 1.3;
   }
+
+  .team__card-tag {
+    font-size: var(--fs-sm);
+  }
+
+  .team-page-card__role {
+    line-height: 1.3;
+  }
 }
 
 /* ── Große Bildschirme (4K, Ultrawide) ── */
