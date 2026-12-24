@@ -324,7 +324,7 @@
 }
 
 .welcome-splash--closing {
-  animation: welcome-fade-out 1s ease forwards;
+  animation: welcome-fade-out 0.5s ease forwards;
   pointer-events: none;
 }
 

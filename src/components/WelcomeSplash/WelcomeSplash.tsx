@@ -62,7 +62,7 @@ export default function WelcomeSplash({ onClose }: WelcomeSplashProps) {
       return;
     }
     setClosing(true);
-    window.setTimeout(onClose, 1000);
+    window.setTimeout(onClose, 500);
   }, [closing, onClose]);
 
   // === MARKER: WELCOME-EFFEKTE (ESC, Fokus, Scroll-Sperre) ===
