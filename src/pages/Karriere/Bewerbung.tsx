@@ -96,7 +96,7 @@ export default function Bewerbung() {
   };
 
   // Absenden: Prüfung, Datei-Upload, Versand an /api/bewerbung, dann Danke-Karte
-  const handleSubmit = async (e: React.MouseEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
 
@@ -213,7 +213,11 @@ export default function Bewerbung() {
               </NavLink>
             </div>
           ) : (
-            <div className="kontakt-form bewerbung-form">
+            <form
+              className="kontakt-form bewerbung-form"
+              onSubmit={handleSubmit}
+              noValidate
+            >
               <div className="kontakt-form__row">
                 <div className="kontakt-form__group">
                   <label
@@ -496,13 +500,13 @@ export default function Bewerbung() {
               {/* Absenden-Button */}
               <button
                 className="kontakt-form__submit"
-                onClick={handleSubmit}
+                type="submit"
                 disabled={!consent || sending}
               >
                 <Send size={17} />
                 {sending ? "Wird gesendet…" : "Bewerbung absenden"}
               </button>
-            </div>
+            </form>
           )}
         </div>
       </section>

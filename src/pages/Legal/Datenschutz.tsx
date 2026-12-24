@@ -158,8 +158,8 @@ export default function Datenschutz() {
                   (Hosting und Zwischenspeicher für Bewerbungsunterlagen)
                 </li>
                 <li>
-                  Resend, Inc., 2261 Market Street #5039, San Francisco, CA
-                  94114, USA (E-Mail-Versand der Formulare)
+                  Plus Five Five, Inc. (Resend), 2261 Market Street #5039, San
+                  Francisco, CA 94114, USA (E-Mail-Versand der Formulare)
                 </li>
               </ul>
               <p className="legal-section__text">

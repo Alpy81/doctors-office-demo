@@ -64,7 +64,8 @@ export default function Kontakt() {
   };
 
   // Absenden: Prüfung, Versand an /api/kontakt, dann Danke-Karte
-  const handleSubmit = async (e: React.MouseEvent) => {
+  // KONTAKT-SUBMIT-HANDLER: Event-Typ jetzt FormEvent (vorher: MouseEvent)
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
 
@@ -166,7 +167,11 @@ export default function Kontakt() {
                   </NavLink>
                 </div>
               ) : (
-                <div className="kontakt-form">
+                <form
+                  className="kontakt-form"
+                  onSubmit={handleSubmit}
+                  noValidate
+                >
                   <div className="kontakt-form__row">
                     <div className="kontakt-form__group">
                       <label
@@ -333,16 +338,16 @@ export default function Kontakt() {
                     </p>
                   )}
 
-                  {/* Absenden-Button */}
+                  {/* Absenden-Button (KONTAKT-SUBMIT-BUTTON: type="submit", kein onClick mehr) */}
                   <button
+                    type="submit"
                     className="kontakt-form__submit"
-                    onClick={handleSubmit}
                     disabled={!consent || sending}
                   >
                     <Send size={17} />
                     {sending ? "Wird gesendet…" : "Nachricht absenden"}
                   </button>
-                </div>
+                </form>
               )}
             </div>
 
