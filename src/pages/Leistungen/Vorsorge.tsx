@@ -3,7 +3,7 @@ import {
   ShieldCheck,
   Droplets,
   FlaskConical,
-  Activity,
+  Calculator,
   Microscope,
   Heart,
   ArrowRight,
@@ -22,7 +22,7 @@ const vorsorge = [
     text: "Oraler Glukosetoleranztest (OGTT): Messung des Blutzuckers über mehrere Stunden nach Einnahme einer Glukoselösung",
   },
   {
-    icon: <Activity size={20} />,
+    icon: <Calculator size={20} />,
     text: "Berechnung des HOMA-Index zur Abklärung einer möglichen Insulinresistenz",
   },
   {
