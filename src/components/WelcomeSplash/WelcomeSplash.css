@@ -471,3 +471,14 @@
     animation: none;
   }
 }
+
+/* sanftes, langsames Einblenden der gesamten Lightbox */
+.welcome-splash:not(.welcome-splash--closing) {
+  animation: welcome-fade 1.4s ease backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-splash:not(.welcome-splash--closing) {
+    animation: none;
+  }
+}
