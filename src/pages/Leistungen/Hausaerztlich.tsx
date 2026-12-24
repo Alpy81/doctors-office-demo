@@ -21,7 +21,7 @@ const leistungen = [
     icon: <FlaskConical size={20} />,
     text: "Laboruntersuchungen\n(Blut, Stuhl und Urin)",
   },
-  { icon: <Activity size={20} />, text: "EKG" },
+  { icon: <Activity size={20} />, text: "EKG-Messung" },
   { icon: <Clock size={20} />, text: "Langzeit-Blutdruckmessung" },
   {
     icon: <Microscope size={20} />,

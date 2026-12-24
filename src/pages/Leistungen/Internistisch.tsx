@@ -22,7 +22,7 @@ const leistungen = [
   },
   {
     icon: <Heart size={20} />,
-    text: "Ultraschall der Halsschlagadern — (Messung der Gefäßwanddicke)",
+    text: "Ultraschall der Halsschlagadern (Messung der Gefäßwanddicke)",
   },
   {
     icon: <ShieldCheck size={20} />,
