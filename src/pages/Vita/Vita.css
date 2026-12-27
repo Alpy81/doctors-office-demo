@@ -404,6 +404,7 @@
 }
 
 .team-page-card__image {
+  position: relative;
   width: 100%;
   aspect-ratio: 4 / 3;
   background: linear-gradient(
@@ -425,6 +426,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.team-page-card__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .team-page-card__body {
