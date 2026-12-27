@@ -22,7 +22,7 @@ const LANGUAGES = [
   {
     code: "en",
     name: "English",
-    welcome: "Welcome! We are glad to have you with us.",
+    welcome: "Welcome! \nWe are glad to have you with us.",
     speak: "We speak English.",
     Flag: FlagGB,
     dir: "ltr",
@@ -30,7 +30,7 @@ const LANGUAGES = [
   {
     code: "fr",
     name: "Français",
-    welcome: "Bienvenue ! Nous sommes ravis de vous accueillir.",
+    welcome: "Bienvenue ! \nNous sommes ravis de vous accueillir.",
     speak: "Nous parlons français.",
     Flag: FlagFR,
     dir: "ltr",

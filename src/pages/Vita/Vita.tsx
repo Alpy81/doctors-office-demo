@@ -1,6 +1,8 @@
 import { NavLink } from "react-router-dom";
 import { Users, ChevronRight, User, GraduationCap } from "lucide-react";
 import "./Vita.css";
+import doktorVita from "../../assets/images/doktor-vita.webp";
+import nawelVita from "../../assets/images/nawel-vita.webp";
 
 // Akademische Abschlüsse Nawel Chiali
 const abschluesse = [
@@ -72,9 +74,11 @@ export default function Vita() {
             </div>
             <div className="team-page-doctor">
               <div className="team-page-doctor__image">
-                <div className="team-page-doctor__image-placeholder">
-                  <User size={44} />
-                </div>
+                <img
+                  className="team-page-doctor__img"
+                  src={doktorVita}
+                  alt="Fayçal Chadli, Arzt und Praxisinhaber"
+                />
               </div>
               <div className="team-page-doctor__body">
                 <span className="team-page-doctor__role">
@@ -128,9 +132,11 @@ export default function Vita() {
             <div className="team-page-grid team-page-grid--one">
               <div className="team-page-card">
                 <div className="team-page-card__image">
-                  <div className="team-page-card__image-placeholder">
-                    <User size={32} />
-                  </div>
+                  <img
+                    className="team-page-card__img"
+                    src={nawelVita}
+                    alt="Nawel Chiali, Praxismanagerin"
+                  />
                 </div>
                 <div className="team-page-card__body">
                   <h3 className="team-page-card__name">Nawel Chiali</h3>
