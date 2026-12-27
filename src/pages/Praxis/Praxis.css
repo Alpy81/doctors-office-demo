@@ -199,15 +199,13 @@
 
 .praxis-about__images {
   position: relative;
-  height: clamp(400px, 50vw, 580px);
+  height: auto;
 }
 
 .praxis-about__img-main {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 72%;
-  height: 88%;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-xl);
@@ -529,10 +527,6 @@
   .praxis-about__inner {
     grid-template-columns: 1fr;
     gap: var(--space-2xl);
-  }
-
-  .praxis-about__images {
-    height: clamp(320px, 70vw, 480px);
   }
 
   .praxis-about__tag {

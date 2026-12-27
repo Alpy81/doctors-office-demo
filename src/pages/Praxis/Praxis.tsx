@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import "./Praxis.css";
 import praxisteam from "../../assets/images/praxisteam.jpg";
-import arztUndAerztin from "../../assets/images/arzt-und-aerztin.jpg";
+import ueberuns from "../../assets/images/ueberuns.webp";
 import behandlungsraum2 from "../../assets/images/behandlungsraum2.jpg";
 import tresen from "../../assets/images/tresen.jpg";
 import sprechzimmer from "../../assets/images/sprechzimmer.jpg";
@@ -102,15 +102,8 @@ export default function Praxis() {
             <div className="praxis-about__images">
               <div className="praxis-about__img-main">
                 <img
-                  src={arztUndAerztin}
-                  alt="Chadli und Frau Chadli"
-                  loading="lazy"
-                />
-              </div>
-              <div className="praxis-about__img-secondary">
-                <img
-                  src={behandlungsraum2}
-                  alt="Behandlungsraum"
+                  src={ueberuns}
+                  alt="Das Team der Praxis Chadli"
                   loading="lazy"
                 />
               </div>
