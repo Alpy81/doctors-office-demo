@@ -1,5 +1,4 @@
 // Doctolib-Terminbuchung
-// TODO: Vollständige Profil-URL der Praxis eintragen
 const DOCTOLIB_PROFILE_URL =
   "https://www.doctolib.de/diabetologie/frankfurt-am-main/faycal-mahmoud-chadli";
 

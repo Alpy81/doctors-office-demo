@@ -1,7 +1,7 @@
 import "./Team.css";
 import arzt from "../../assets/images/arzt.jpg";
 import aerztin from "../../assets/images/aerztin.jpg";
-import mitarbeiterin from "../../assets/images/mitarbeiterin.jpg";
+import empfang from "../../assets/images/empfang.webp";
 
 const team = [
   {
@@ -35,7 +35,7 @@ const team = [
   },
 
   {
-    image: mitarbeiterin,
+    image: empfang,
     role: "Unser Praxisteam",
     name: "Gemeinsam für Sie da.",
     text: (
