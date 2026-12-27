@@ -264,14 +264,14 @@
 .hero__image-card {
   position: relative;
   width: 100%;
-  max-width: 520px;
+  max-width: 100%;
 }
 
 .hero__image-frame {
   position: relative;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 2;
   box-shadow: var(--shadow-xl);
 }
 

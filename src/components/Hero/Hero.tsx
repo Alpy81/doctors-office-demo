@@ -1,17 +1,11 @@
 import { NavLink } from "react-router-dom";
 import { Activity } from "lucide-react";
 import "./Hero.css";
-import praxisteam from "../../assets/images/praxisteam.jpg";
-import arztUndAerztin from "../../assets/images/arzt-und-aerztin.jpg";
+import ueberuns from "../../assets/images/ueberuns.webp";
 
 export default function Hero() {
   return (
     <section className="hero">
-      {/* Hintergrundbild */}
-      <div className="hero__bg">
-        <img src={praxisteam} alt="Praxisteam" />
-      </div>
-
       {/* Overlay */}
       <div className="hero__overlay" />
 
@@ -66,7 +60,7 @@ export default function Hero() {
           <div className="hero__image-card">
             {/* Hauptbild */}
             <div className="hero__image-frame">
-              <img src={arztUndAerztin} alt="Arzt und Ärztin" />
+              <img src={ueberuns} alt="Arztgespräch in der Praxis Chadli" />
             </div>
           </div>
         </div>
