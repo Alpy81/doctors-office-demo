@@ -98,6 +98,10 @@
   transition: transform 8s ease;
 }
 
+.team__card:first-child .team__card-image img {
+  object-position: 36% top;
+}
+
 .team__card:hover .team__card-image img {
   transform: scale(1.04);
 }

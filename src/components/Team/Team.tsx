@@ -1,5 +1,5 @@
 import "./Team.css";
-import arzt from "../../assets/images/doktor-team.webp";
+import arzt from "../../assets/images/doktor-team-new.webp";
 import aerztin from "../../assets/images/aerztin.jpg";
 import empfang from "../../assets/images/empfang.webp";
 
