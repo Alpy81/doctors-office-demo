@@ -3,6 +3,7 @@ import { Users, ChevronRight, User, GraduationCap } from "lucide-react";
 import "./Vita.css";
 import doktorVita from "../../assets/images/doktor-vita.webp";
 import nawelVita from "../../assets/images/nawel-vita.webp";
+import karolinaVita from "../../assets/images/karolina.webp";
 
 // Akademische Abschlüsse Nawel Chiali
 const abschluesse = [
@@ -234,9 +235,11 @@ export default function Vita() {
 
               <div className="team-page-card">
                 <div className="team-page-card__image">
-                  <div className="team-page-card__image-placeholder">
-                    <User size={32} />
-                  </div>
+                  <img
+                    className="team-page-card__img team-page-card__img--portrait"
+                    src={karolinaVita}
+                    alt="Karolina Strazebski, Medizinische Fachangestellte"
+                  />
                 </div>
                 <div className="team-page-card__body">
                   <h3 className="team-page-card__name">Karolina Strazebski</h3>

@@ -437,6 +437,10 @@
   object-position: center top;
 }
 
+.team-page-card__img--portrait {
+  object-position: center 40%;
+}
+
 .team-page-card__body {
   padding: var(--space-lg);
   display: flex;
