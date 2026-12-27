@@ -236,6 +236,14 @@
   }
 }
 
+@media (min-width: 641px) and (max-width: 1024px) {
+  .welcome-splash__card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 0.5rem);
+  }
+}
+
 /* === MARKER: WELCOME-DESKTOP (ab 1025px) === */
 @media (min-width: 1025px) {
   .welcome-splash__inner {
@@ -250,7 +258,7 @@
     font-size: 3.5rem;
   }
   .welcome-splash__grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.25rem;
   }
   .welcome-splash__card {

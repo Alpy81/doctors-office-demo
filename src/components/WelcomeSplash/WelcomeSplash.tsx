@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { FlagTR, FlagGB, FlagFR, FlagDZ } from "./Flags";
+import { FlagGB, FlagFR, FlagDZ } from "./Flags";
 import logo from "../../assets/images/logo.webp";
 import "./WelcomeSplash.css";
 
@@ -18,14 +18,7 @@ const LANGUAGES = [
     Flag: FlagDZ,
     dir: "rtl",
   },
-  {
-    code: "tr",
-    name: "Türkçe",
-    welcome: "Hoş geldiniz! Sizi aramızda görmekten mutluluk duyarız.",
-    speak: "Türkçe konuşuyoruz.",
-    Flag: FlagTR,
-    dir: "ltr",
-  },
+
   {
     code: "en",
     name: "English",
