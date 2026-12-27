@@ -9,18 +9,18 @@ import {
 import "./Praxis.css";
 import praxisteam from "../../assets/images/praxisteam.jpg";
 import ueberuns from "../../assets/images/ueberuns.webp";
-import behandlungsraum2 from "../../assets/images/behandlungsraum2.jpg";
+import behandlungsraum from "../../assets/images/behandlungsraum.webp";
 import tresen from "../../assets/images/tresen.jpg";
-import sprechzimmer from "../../assets/images/sprechzimmer.jpg";
+import schulungsraum from "../../assets/images/schulungsraum.webp";
 
 const raeume = [
   {
-    image: behandlungsraum2,
-    title: "Behandlungszimmer",
+    image: behandlungsraum,
+    title: "Behandlungsraum",
     text: "Räume für medizinische Untersuchungen und Behandlungen.",
   },
   {
-    image: sprechzimmer,
+    image: schulungsraum,
     title: "Schulungsraum",
     text: "Raum für Gruppenschulungen im Rahmen unserer verschiedenen Schulungsprogramme.",
   },
