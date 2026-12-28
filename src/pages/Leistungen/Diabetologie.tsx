@@ -13,6 +13,21 @@ import {
   RotateCcw,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
+import HeroSlider from "../../components/LeistungPage/HeroSlider";
+import diaSet from "../../assets/images/dia-set.webp";
+import diaSchwerpunkt from "../../assets/images/dia-schwerpunkt.webp";
+
+const heroSlides = [
+  {
+    src: diaSchwerpunkt,
+    alt: "Diabetologische Schwerpunktpraxis Chadli",
+    position: "100% center",
+  },
+  {
+    src: diaSet,
+    alt: "Diabetes-Set in der Praxis Chadli",
+  },
+];
 
 const diabetesTypen = [
   {
@@ -125,34 +140,37 @@ export default function Diabetologie() {
   return (
     <>
       {/* Hero */}
-      <section className="leistung-hero">
+      <section className="leistung-hero leistung-hero--slider">
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--2" />
         </div>
         <div className="leistung-hero__content">
-          <div className="leistung-hero__breadcrumb">
-            <NavLink to="/">Startseite</NavLink>
-            <ChevronRight size={14} />
-            <span>Leistungen</span>
-            <ChevronRight size={14} />
-            <span>Diabetologie</span>
+          <div className="leistung-hero__text">
+            <div className="leistung-hero__breadcrumb">
+              <NavLink to="/">Startseite</NavLink>
+              <ChevronRight size={14} />
+              <span>Leistungen</span>
+              <ChevronRight size={14} />
+              <span>Diabetologie</span>
+            </div>
+            <div className="leistung-hero__tag">
+              <Droplets size={14} />
+              Alle Diabetesformen inkl. Schwangerschaftsdiabetes
+            </div>
+            <h1 className="leistung-hero__title">
+              Diabetologische Schwerpunktpraxis
+            </h1>
+            <p className="leistung-hero__subtitle">
+              In unserer Praxis begleiten wir Menschen mit allen Formen von
+              Diabetes – von der ersten Diagnose bis zur langfristigen
+              Therapieanpassung. Wir verbinden moderne Medizin mit
+              verständlicher Aufklärung und persönlicher Unterstützung, damit
+              Sie im Alltag sicher und selbstbestimmt handeln können.
+            </p>
           </div>
-          <div className="leistung-hero__tag">
-            <Droplets size={14} />
-            Alle Diabetesformen inkl. Schwangerschaftsdiabetes
-          </div>
-          <h1 className="leistung-hero__title">
-            Diabetologische Schwerpunktpraxis
-          </h1>
-          <p className="leistung-hero__subtitle">
-            In unserer Praxis begleiten wir Menschen mit allen Formen von
-            Diabetes – von der ersten Diagnose bis zur langfristigen
-            Therapieanpassung. Wir verbinden moderne Medizin mit verständlicher
-            Aufklärung und persönlicher Unterstützung, damit Sie im Alltag
-            sicher und selbstbestimmt handeln können.
-          </p>
+          <HeroSlider slides={heroSlides} />
         </div>
       </section>
 
