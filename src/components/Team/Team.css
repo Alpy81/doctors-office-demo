@@ -102,6 +102,10 @@
   object-position: 36% top;
 }
 
+.team__card:nth-child(2) .team__card-image img {
+  object-position: left top;
+}
+
 .team__card:hover .team__card-image img {
   transform: scale(1.04);
 }

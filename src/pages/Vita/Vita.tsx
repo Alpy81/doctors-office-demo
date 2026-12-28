@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { Users, ChevronRight, User, GraduationCap } from "lucide-react";
+import { Users, ChevronRight, GraduationCap } from "lucide-react";
 import "./Vita.css";
 import doktorVita from "../../assets/images/doktor-vita.webp";
 import nawelVita from "../../assets/images/nawel-vita.webp";
@@ -191,11 +191,7 @@ export default function Vita() {
 
               {/* Christine Simon */}
               <div className="team-page-card">
-                <div className="team-page-card__image">
-                  <div className="team-page-card__image-placeholder">
-                    <User size={32} />
-                  </div>
-                </div>
+                <div className="team-page-card__image"></div>
                 <div className="team-page-card__body">
                   <h3 className="team-page-card__name">Christine Simon</h3>
                   <span className="team-page-card__role">

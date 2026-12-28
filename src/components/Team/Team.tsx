@@ -1,6 +1,6 @@
 import "./Team.css";
 import arzt from "../../assets/images/doktor-team-new.webp";
-import aerztin from "../../assets/images/nawel-vita.webp";
+import aerztin from "../../assets/images/nawel-diabetes.webp";
 import empfang from "../../assets/images/empfang.webp";
 
 const team = [
