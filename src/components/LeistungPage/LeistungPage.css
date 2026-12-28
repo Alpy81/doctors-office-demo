@@ -1398,3 +1398,19 @@
     transition: none;
   }
 }
+
+.hero-slider__controls {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.hero-slider__arrow {
+  position: static;
+  transform: none;
+}
+
+.hero-slider__arrow:hover {
+  transform: scale(1.08);
+}

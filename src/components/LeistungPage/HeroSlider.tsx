@@ -28,35 +28,37 @@ export default function HeroSlider({ slides }: { slides: Slide[] }) {
             aria-hidden={i !== index}
           />
         ))}
+
+        <div className="hero-slider__dots">
+          {slides.map((_, i) => (
+            <button
+              key={i}
+              type="button"
+              className={`hero-slider__dot${i === index ? " hero-slider__dot--active" : ""}`}
+              onClick={() => setIndex(i)}
+              aria-label={`Bild ${i + 1} anzeigen`}
+            />
+          ))}
+        </div>
       </div>
 
-      <button
-        type="button"
-        className="hero-slider__arrow hero-slider__arrow--prev"
-        onClick={prev}
-        aria-label="Vorheriges Bild"
-      >
-        <ChevronLeft size={22} />
-      </button>
-      <button
-        type="button"
-        className="hero-slider__arrow hero-slider__arrow--next"
-        onClick={next}
-        aria-label="Nächstes Bild"
-      >
-        <ChevronRight size={22} />
-      </button>
-
-      <div className="hero-slider__dots">
-        {slides.map((_, i) => (
-          <button
-            key={i}
-            type="button"
-            className={`hero-slider__dot${i === index ? " hero-slider__dot--active" : ""}`}
-            onClick={() => setIndex(i)}
-            aria-label={`Bild ${i + 1} anzeigen`}
-          />
-        ))}
+      <div className="hero-slider__controls">
+        <button
+          type="button"
+          className="hero-slider__arrow hero-slider__arrow--prev"
+          onClick={prev}
+          aria-label="Vorheriges Bild"
+        >
+          <ChevronLeft size={22} />
+        </button>
+        <button
+          type="button"
+          className="hero-slider__arrow hero-slider__arrow--next"
+          onClick={next}
+          aria-label="Nächstes Bild"
+        >
+          <ChevronRight size={22} />
+        </button>
       </div>
     </div>
   );
