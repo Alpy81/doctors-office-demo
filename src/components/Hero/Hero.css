@@ -97,7 +97,7 @@
   padding-top: calc(var(--navbar-height) + 3rem);
   padding-bottom: var(--space-3xl);
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
   gap: var(--space-2xl);
   align-items: center;
 }
