@@ -706,6 +706,11 @@
     min-height: 0;
   }
 
+  .team-page-grid--one .team-page-card__image,
+  .team-page-grid--two .team-page-card__image {
+    aspect-ratio: 3 / 4;
+  }
+
   .team-page-doctor__image-placeholder,
   .team-page-card__image-placeholder {
     width: 80px;
