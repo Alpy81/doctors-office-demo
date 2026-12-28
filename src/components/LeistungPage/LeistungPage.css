@@ -1414,3 +1414,8 @@
 .hero-slider__arrow:hover {
   transform: scale(1.08);
 }
+
+.hero-slider--single .hero-slider__controls,
+.hero-slider--single .hero-slider__dots {
+  display: none;
+}

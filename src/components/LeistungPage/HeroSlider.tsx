@@ -14,7 +14,7 @@ export default function HeroSlider({ slides }: { slides: Slide[] }) {
 
   return (
     <div
-      className="hero-slider"
+      className={`hero-slider${slides.length < 2 ? " hero-slider--single" : ""}`}
       aria-roledescription="carousel"
       aria-label="Bildergalerie"
     >

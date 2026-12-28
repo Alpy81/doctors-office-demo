@@ -2,6 +2,15 @@ import { NavLink } from "react-router-dom";
 import { BookOpen, ArrowRight, ChevronRight } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
 import SchulungCtaCard from "../../components/LeistungPage/SchulungCtaCard";
+import HeroSlider from "../../components/LeistungPage/HeroSlider";
+import schulungDiabetes from "../../assets/images/schulung-diabetes.webp";
+
+const heroSlides = [
+  {
+    src: schulungDiabetes,
+    alt: "Diabetes-Schulung in der Praxis Chadli",
+  },
+];
 
 const typ1Programme = [
   {
@@ -148,33 +157,36 @@ export default function SchulungenDiabetes() {
   return (
     <>
       {/* Hero */}
-      <section className="leistung-hero">
+      <section className="leistung-hero leistung-hero--slider">
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--2" />
         </div>
         <div className="leistung-hero__content">
-          <div className="leistung-hero__breadcrumb">
-            <NavLink to="/">Startseite</NavLink>
-            <ChevronRight size={14} />
-            <span>Schulungen</span>
-            <ChevronRight size={14} />
-            <span>Diabetes-Schulungen</span>
+          <div className="leistung-hero__text">
+            <div className="leistung-hero__breadcrumb">
+              <NavLink to="/">Startseite</NavLink>
+              <ChevronRight size={14} />
+              <span>Schulungen</span>
+              <ChevronRight size={14} />
+              <span>Diabetes-Schulungen</span>
+            </div>
+            <div className="leistung-hero__tag">
+              <BookOpen size={14} />
+              Diabetes-Schulungen
+            </div>
+            <h1 className="leistung-hero__title">
+              Gemeinsam zu mehr Sicherheit im Alltag
+            </h1>
+            <p className="leistung-hero__subtitle">
+              Ein gutes Diabetesmanagement bedeutet mehr als Medikamente oder
+              Insulin. Unsere strukturierten Diabetes-Schulungen helfen Ihnen,
+              Ihre Erkrankung besser zu verstehen und den Alltag sicher und
+              selbstbewusst zu meistern.
+            </p>
           </div>
-          <div className="leistung-hero__tag">
-            <BookOpen size={14} />
-            Diabetes-Schulungen
-          </div>
-          <h1 className="leistung-hero__title">
-            Gemeinsam zu mehr Sicherheit im Alltag
-          </h1>
-          <p className="leistung-hero__subtitle">
-            Ein gutes Diabetesmanagement bedeutet mehr als Medikamente oder
-            Insulin. Unsere strukturierten Diabetes-Schulungen helfen Ihnen,
-            Ihre Erkrankung besser zu verstehen und den Alltag sicher und
-            selbstbewusst zu meistern.
-          </p>
+          <HeroSlider slides={heroSlides} />
         </div>
       </section>
 
