@@ -18,7 +18,20 @@ import {
   Info,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
-import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
+import HeroSlider from "../../components/LeistungPage/HeroSlider";
+import impfpass from "../../assets/images/impfpass.webp";
+import blutabnahme from "../../assets/images/blutabnahme.webp";
+
+const heroSlides = [
+  {
+    src: impfpass,
+    alt: "Impfpass in der Praxis Chadli",
+  },
+  {
+    src: blutabnahme,
+    alt: "Blutabnahme in der Praxis Chadli",
+  },
+];
 
 const impfungen = [
   {
@@ -108,33 +121,33 @@ export default function Impfungen() {
   return (
     <>
       {/* Hero */}
-      <section className="leistung-hero">
-        <div className="leistung-hero__bg">
-          <img src={behandlungsraum} alt="Impfungen & Reisemedizin" />
-        </div>
+      <section className="leistung-hero leistung-hero--slider">
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--2" />
         </div>
         <div className="leistung-hero__content">
-          <div className="leistung-hero__breadcrumb">
-            <NavLink to="/">Startseite</NavLink>
-            <ChevronRight size={14} />
-            <span>Leistungen</span>
-            <ChevronRight size={14} />
-            <span>Impfungen und Reisemedizin</span>
+          <div className="leistung-hero__text">
+            <div className="leistung-hero__breadcrumb">
+              <NavLink to="/">Startseite</NavLink>
+              <ChevronRight size={14} />
+              <span>Leistungen</span>
+              <ChevronRight size={14} />
+              <span>Impfungen und Reisemedizin</span>
+            </div>
+            <div className="leistung-hero__tag">
+              <Syringe size={14} />
+              Impfschutz und Prävention
+            </div>
+            <h1 className="leistung-hero__title">Impfungen und Reisemedizin</h1>
+            <p className="leistung-hero__subtitle">
+              Ein guter Impfschutz ist ein wichtiger Bestandteil der
+              Gesundheitsvorsorge. Impfungen schützen nicht nur Sie selbst,
+              sondern auch Ihre Familie und Ihr Umfeld.
+            </p>
           </div>
-          <div className="leistung-hero__tag">
-            <Syringe size={14} />
-            Impfschutz und Prävention
-          </div>
-          <h1 className="leistung-hero__title">Impfungen und Reisemedizin</h1>
-          <p className="leistung-hero__subtitle">
-            Ein guter Impfschutz ist ein wichtiger Bestandteil der
-            Gesundheitsvorsorge. Impfungen schützen nicht nur Sie selbst,
-            sondern auch Ihre Familie und Ihr Umfeld.
-          </p>
+          <HeroSlider slides={heroSlides} />
         </div>
       </section>
 
