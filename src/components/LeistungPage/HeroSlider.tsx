@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 type Slide = {
   src: string;
   alt: string;
+  position?: string;
 };
 
 export default function HeroSlider({ slides }: { slides: Slide[] }) {
@@ -26,6 +27,9 @@ export default function HeroSlider({ slides }: { slides: Slide[] }) {
             src={slide.src}
             alt={slide.alt}
             aria-hidden={i !== index}
+            style={
+              slide.position ? { objectPosition: slide.position } : undefined
+            }
           />
         ))}
 

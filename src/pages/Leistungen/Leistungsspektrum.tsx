@@ -40,6 +40,7 @@ import HeroSlider from "../../components/LeistungPage/HeroSlider";
 import diabetesTest from "../../assets/images/diabetes-test.webp";
 import diabetesSet from "../../assets/images/diabetes-set.webp";
 import feed from "../../assets/images/feed.webp";
+import control from "../../assets/images/control.webp";
 
 type Item = { icon: ReactNode; text: string };
 
@@ -55,6 +56,11 @@ const heroSlides = [
   {
     src: feed,
     alt: "Einblick in die Praxis Chadli",
+  },
+  {
+    src: control,
+    alt: "Einblick in die Praxis Chadli",
+    position: "center 40%",
   },
 ];
 
