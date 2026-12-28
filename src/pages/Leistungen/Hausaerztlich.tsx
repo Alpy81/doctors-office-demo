@@ -14,7 +14,6 @@ import {
   ChevronRight,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
-import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 
 const leistungen = [
   {
@@ -55,9 +54,6 @@ export default function Hausaerztlich() {
     <>
       {/* Hero */}
       <section className="leistung-hero">
-        <div className="leistung-hero__bg">
-          <img src={behandlungsraum} alt="Behandlungsraum" />
-        </div>
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />

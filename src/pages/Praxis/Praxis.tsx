@@ -7,7 +7,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import "./Praxis.css";
-import ueberuns from "../../assets/images/ueberuns-new.webp";
+import ueberuns from "../../assets/images/doktor-ueber-uns.webp";
 import behandlungsraum from "../../assets/images/behandlungsraum.webp";
 import tresen from "../../assets/images/tresen.jpg";
 import schulungsraum from "../../assets/images/schulungsraum.webp";
