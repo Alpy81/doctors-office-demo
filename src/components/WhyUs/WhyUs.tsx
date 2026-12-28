@@ -7,7 +7,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import "./WhyUs.css";
-import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
+import behandlungsraum from "../../assets/images/behandlungsraum.webp";
 import sprechzimmer from "../../assets/images/sprechzimmer.jpg";
 
 const features = [

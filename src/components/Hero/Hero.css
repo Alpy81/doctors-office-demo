@@ -443,7 +443,7 @@
   }
 
   .hero__image-card {
-    max-width: 420px;
+    max-width: 600px;
   }
 
   .hero__float-card--top {
@@ -471,7 +471,7 @@
   }
 
   .hero__image-card {
-    max-width: 320px;
+    max-width: 100%;
   }
 
   .hero__float-card--top,
