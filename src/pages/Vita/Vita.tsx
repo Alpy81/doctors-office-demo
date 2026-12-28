@@ -111,11 +111,7 @@ export default function Vita() {
 
             <div className="team-page-grid team-page-grid--one">
               <div className="team-page-card">
-                <div className="team-page-card__image">
-                  <div className="team-page-card__image-placeholder">
-                    <User size={32} />
-                  </div>
-                </div>
+                <div className="team-page-card__image"></div>
                 <div className="team-page-card__body">
                   <h3 className="team-page-card__name">Rami Srour</h3>
                   <span className="team-page-card__role">
@@ -221,11 +217,7 @@ export default function Vita() {
 
             <div className="team-page-grid">
               <div className="team-page-card">
-                <div className="team-page-card__image">
-                  <div className="team-page-card__image-placeholder">
-                    <User size={32} />
-                  </div>
-                </div>
+                <div className="team-page-card__image"></div>
                 <div className="team-page-card__body">
                   <h3 className="team-page-card__name">Diana Masalchi</h3>
                   <span className="team-page-card__role">
