@@ -614,7 +614,7 @@
   }
 
   .team-page-doctor__image {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 3 / 4;
   }
 
   .team-page-doctor__body {
@@ -702,13 +702,8 @@
 
   .team-page-grid--one .team-page-card__image,
   .team-page-grid--two .team-page-card__image {
-    aspect-ratio: 4 / 3;
-    min-height: 0;
-  }
-
-  .team-page-grid--one .team-page-card__image,
-  .team-page-grid--two .team-page-card__image {
     aspect-ratio: 3 / 4;
+    min-height: 0;
   }
 
   .team-page-doctor__image-placeholder,
