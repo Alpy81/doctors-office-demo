@@ -36,9 +36,27 @@ import {
   ChevronRight,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
-import instrument from "../../assets/images/instrument.jpg";
+import HeroSlider from "../../components/LeistungPage/HeroSlider";
+import diabetesTest from "../../assets/images/diabetes-test.webp";
+import diabetesSet from "../../assets/images/diabetes-set.webp";
+import feed from "../../assets/images/feed.webp";
 
 type Item = { icon: ReactNode; text: string };
+
+const heroSlides = [
+  {
+    src: diabetesTest,
+    alt: "Diabetes-Test in der Praxis Chadli",
+  },
+  {
+    src: diabetesSet,
+    alt: "Diabetes-Set in der Praxis Chadli",
+  },
+  {
+    src: feed,
+    alt: "Einblick in die Praxis Chadli",
+  },
+];
 
 const diagnostik: Item[] = [
   {
@@ -217,33 +235,33 @@ export default function Leistungsspektrum() {
   return (
     <>
       {/* Hero */}
-      <section className="leistung-hero">
-        <div className="leistung-hero__bg">
-          <img src={instrument} alt="Medizinische Geräte" />
-        </div>
+      <section className="leistung-hero leistung-hero--slider">
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--2" />
         </div>
         <div className="leistung-hero__content">
-          <div className="leistung-hero__breadcrumb">
-            <NavLink to="/">Startseite</NavLink>
-            <ChevronRight size={14} />
-            <span>Diabetologie</span>
-            <ChevronRight size={14} />
-            <span>Unser Leistungsspektrum</span>
+          <div className="leistung-hero__text">
+            <div className="leistung-hero__breadcrumb">
+              <NavLink to="/">Startseite</NavLink>
+              <ChevronRight size={14} />
+              <span>Diabetologie</span>
+              <ChevronRight size={14} />
+              <span>Unser Leistungsspektrum</span>
+            </div>
+            <div className="leistung-hero__tag">
+              <Droplets size={14} />
+              Diabetologie
+            </div>
+            <h1 className="leistung-hero__title">Unser Leistungsspektrum</h1>
+            <p className="leistung-hero__subtitle">
+              Von der Diagnostik über moderne Therapie und Diabetestechnologie
+              bis zu Verlaufskontrollen und Schulungen — wir begleiten Sie mit
+              einem umfassenden diabetologischen Angebot.
+            </p>
           </div>
-          <div className="leistung-hero__tag">
-            <Droplets size={14} />
-            Diabetologie
-          </div>
-          <h1 className="leistung-hero__title">Unser Leistungsspektrum</h1>
-          <p className="leistung-hero__subtitle">
-            Von der Diagnostik über moderne Therapie und Diabetestechnologie bis
-            zu Verlaufskontrollen und Schulungen — wir begleiten Sie mit einem
-            umfassenden diabetologischen Angebot.
-          </p>
+          <HeroSlider slides={heroSlides} />
         </div>
       </section>
 

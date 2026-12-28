@@ -13,7 +13,6 @@ import {
   RotateCcw,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
-import instrument from "../../assets/images/instrument.jpg";
 
 const diabetesTypen = [
   {
@@ -127,9 +126,6 @@ export default function Diabetologie() {
     <>
       {/* Hero */}
       <section className="leistung-hero">
-        <div className="leistung-hero__bg">
-          <img src={instrument} alt="Medizinische Geräte" />
-        </div>
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />

@@ -7,7 +7,6 @@ import {
   ChevronRight,
 } from "lucide-react";
 import "./Praxis.css";
-import praxisteam from "../../assets/images/praxisteam.jpg";
 import ueberuns from "../../assets/images/ueberuns-new.webp";
 import behandlungsraum from "../../assets/images/behandlungsraum.webp";
 import tresen from "../../assets/images/tresen.jpg";
@@ -65,9 +64,6 @@ export default function Praxis() {
     <>
       {/* Hero */}
       <section className="praxis-hero">
-        <div className="praxis-hero__bg">
-          <img src={praxisteam} alt="Praxisteam" />
-        </div>
         <div className="praxis-hero__overlay" />
         <div className="praxis-hero__deco">
           <div className="praxis-hero__deco-circle praxis-hero__deco-circle--1" />

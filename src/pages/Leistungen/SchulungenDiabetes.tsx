@@ -1,7 +1,6 @@
 import { NavLink } from "react-router-dom";
 import { BookOpen, ArrowRight, ChevronRight } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
-import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
 import SchulungCtaCard from "../../components/LeistungPage/SchulungCtaCard";
 
 const typ1Programme = [
@@ -150,9 +149,6 @@ export default function SchulungenDiabetes() {
     <>
       {/* Hero */}
       <section className="leistung-hero">
-        <div className="leistung-hero__bg">
-          <img src={behandlungsraum} alt="Diabetes-Schulungen" />
-        </div>
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />
