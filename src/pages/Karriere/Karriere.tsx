@@ -11,7 +11,7 @@ import {
   HeartPulse,
 } from "lucide-react";
 import "./Karriere.css";
-import praxisteam from "../../assets/images/praxisteam.jpg";
+import teamPraxis from "../../assets/images/karriere-teampraxis.webp";
 
 const offeneStellen = [
   {
@@ -51,36 +51,39 @@ export default function Karriere() {
     <>
       {/* Hero */}
       <section className="karriere-hero">
-        <div className="karriere-hero__bg">
-          <img src={praxisteam} alt="Team Praxis Chadli" />
-        </div>
         <div className="karriere-hero__overlay" />
         <div className="karriere-hero__deco">
           <div className="karriere-hero__deco-circle karriere-hero__deco-circle--1" />
           <div className="karriere-hero__deco-circle karriere-hero__deco-circle--2" />
         </div>
         <div className="karriere-hero__content">
-          <div className="karriere-hero__breadcrumb">
-            <NavLink to="/">Startseite</NavLink>
-            <ChevronRight size={14} />
-            <span>Karriere</span>
+          <div className="karriere-hero__text">
+            <div className="karriere-hero__breadcrumb">
+              <NavLink to="/">Startseite</NavLink>
+              <ChevronRight size={14} />
+              <span>Karriere</span>
+            </div>
+            <div className="karriere-hero__tag">
+              <Briefcase size={14} />
+              Wir suchen Verstärkung
+            </div>
+            <h1 className="karriere-hero__title">
+              Werden Sie Teil der <br></br>Praxis Chadli
+            </h1>
+            <h2 className="karriere-hero-title2">
+              Medizin mit Kompetenz.
+              <br /> Zeit für Menschen.
+            </h2>
+            <p className="karriere-hero__subtitle">
+              Sie möchten in einer internistischen Praxis arbeiten, in der
+              Teamgeist, Wertschätzung und eine hochwertige Patientenversorgung
+              im Mittelpunkt stehen? Dann freuen wir uns darauf, Sie
+              kennenzulernen.
+            </p>
           </div>
-          <div className="karriere-hero__tag">
-            <Briefcase size={14} />
-            Wir suchen Verstärkung
+          <div className="karriere-hero__media">
+            <img src={teamPraxis} alt="Das Team der Praxis Chadli" />
           </div>
-          <h1 className="karriere-hero__title">
-            Werden Sie Teil der <br></br>Praxis Chadli
-          </h1>
-          <h2 className="karriere-hero-title2">
-            Medizin mit Kompetenz.
-            <br /> Zeit für Menschen.
-          </h2>
-          <p className="karriere-hero__subtitle">
-            Sie möchten in einer internistischen Praxis arbeiten, in der
-            Teamgeist, Wertschätzung und eine hochwertige Patientenversorgung im
-            Mittelpunkt stehen? Dann freuen wir uns darauf, Sie kennenzulernen.
-          </p>
         </div>
       </section>
 
