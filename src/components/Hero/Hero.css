@@ -478,4 +478,21 @@
   .hero__float-card--bottom {
     display: none;
   }
+
+  .hero__left,
+  .hero__right {
+    display: contents;
+  }
+
+  .hero__content {
+    gap: var(--space-lg);
+  }
+
+  .hero__actions {
+    order: 1;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
 }
