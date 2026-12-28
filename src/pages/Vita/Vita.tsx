@@ -250,7 +250,7 @@ export default function Vita() {
                   />
                 </div>
                 <div className="team-page-card__body">
-                  <h3 className="team-page-card__name">Nelja Zgodic</h3>
+                  <h3 className="team-page-card__name">Nejla Zgodic</h3>
                   <span className="team-page-card__role">
                     Medizinische Fachangestellte
                   </span>
@@ -261,7 +261,7 @@ export default function Vita() {
               <div className="team-page-card">
                 <div className="team-page-card__image">
                   <img
-                    className="team-page-card__img team-page-card__img--portrait"
+                    className="team-page-card__img team-page-card__img--portrait team-page-card__img--zoom"
                     src={dibaVita}
                     alt="Diba Zeyrek, Medizinische Fachangestellte"
                   />

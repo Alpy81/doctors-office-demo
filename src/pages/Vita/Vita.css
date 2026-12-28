@@ -441,6 +441,15 @@
   object-position: center 40%;
 }
 
+.team-page-card__img--zoom {
+  transform-origin: 54% 8%;
+  scale: 1.4;
+}
+
+.team-page-card__image {
+  overflow: hidden;
+}
+
 .team-page-card__body {
   padding: var(--space-lg);
   display: flex;
