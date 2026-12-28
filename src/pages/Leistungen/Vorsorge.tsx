@@ -10,7 +10,15 @@ import {
   ChevronRight,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
-import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
+import HeroSlider from "../../components/LeistungPage/HeroSlider";
+import blutabnahme from "../../assets/images/blutabnahme.webp";
+
+const heroSlides = [
+  {
+    src: blutabnahme,
+    alt: "Blutabnahme in der Praxis Chadli",
+  },
+];
 
 const vorsorge = [
   {
@@ -51,36 +59,36 @@ export default function Vorsorge() {
   return (
     <>
       {/* Hero */}
-      <section className="leistung-hero">
-        <div className="leistung-hero__bg">
-          <img src={behandlungsraum} alt="Vorsorge & Check-up" />
-        </div>
+      <section className="leistung-hero leistung-hero--slider">
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--2" />
         </div>
         <div className="leistung-hero__content">
-          <div className="leistung-hero__breadcrumb">
-            <NavLink to="/">Startseite</NavLink>
-            <ChevronRight size={14} />
-            <span>Leistungen</span>
-            <ChevronRight size={14} />
-            <span>Vorsorge & Check-up</span>
+          <div className="leistung-hero__text">
+            <div className="leistung-hero__breadcrumb">
+              <NavLink to="/">Startseite</NavLink>
+              <ChevronRight size={14} />
+              <span>Leistungen</span>
+              <ChevronRight size={14} />
+              <span>Vorsorge & Check-up</span>
+            </div>
+            <div className="leistung-hero__tag">
+              <ShieldCheck size={14} />
+              Früherkennung & Prävention
+            </div>
+            <h1 className="leistung-hero__title">
+              Vorsorge und Gesundheits-
+              <span style={{ whiteSpace: "nowrap" }}>Check-up</span>
+            </h1>
+            <p className="leistung-hero__subtitle">
+              Mit Vorsorgeuntersuchungen können wir gesundheitliche Risiken
+              frühzeitig erkennen. Wir beraten Sie, welche Untersuchungen für
+              Sie sinnvoll sind, und besprechen die Ergebnisse mit Ihnen.
+            </p>
           </div>
-          <div className="leistung-hero__tag">
-            <ShieldCheck size={14} />
-            Früherkennung & Prävention
-          </div>
-          <h1 className="leistung-hero__title">
-            Vorsorge und Gesundheits-
-            <span style={{ whiteSpace: "nowrap" }}>Check-up</span>
-          </h1>
-          <p className="leistung-hero__subtitle">
-            Mit Vorsorgeuntersuchungen können wir gesundheitliche Risiken
-            frühzeitig erkennen. Wir beraten Sie, welche Untersuchungen für Sie
-            sinnvoll sind, und besprechen die Ergebnisse mit Ihnen.
-          </p>
+          <HeroSlider slides={heroSlides} />
         </div>
       </section>
 

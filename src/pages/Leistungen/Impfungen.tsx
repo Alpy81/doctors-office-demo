@@ -20,16 +20,11 @@ import {
 import "../../components/LeistungPage/LeistungPage.css";
 import HeroSlider from "../../components/LeistungPage/HeroSlider";
 import impfpass from "../../assets/images/impfpass.webp";
-import blutabnahme from "../../assets/images/blutabnahme.webp";
 
 const heroSlides = [
   {
     src: impfpass,
     alt: "Impfpass in der Praxis Chadli",
-  },
-  {
-    src: blutabnahme,
-    alt: "Blutabnahme in der Praxis Chadli",
   },
 ];
 
