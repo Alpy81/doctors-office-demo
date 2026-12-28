@@ -234,7 +234,7 @@
 
   .team__card {
     display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 
   .team__card-image {
@@ -249,7 +249,7 @@
 
   .team__card-body {
     justify-content: center;
-    padding: var(--space-lg);
+    padding: var(--space-lg) var(--space-md);
   }
 
   .team__card-role {
@@ -272,6 +272,7 @@
     font-size: var(--fs-base);
     align-items: flex-start;
     line-height: 1.4;
+    padding-inline: 0;
   }
 
   .team__card-tag::before {
