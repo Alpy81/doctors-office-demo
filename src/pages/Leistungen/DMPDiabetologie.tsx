@@ -19,7 +19,15 @@ import {
   Cigarette,
 } from "lucide-react";
 import "../../components/LeistungPage/LeistungPage.css";
-import behandlungsraum from "../../assets/images/behandlungsraum2.jpg";
+import HeroSlider from "../../components/LeistungPage/HeroSlider";
+import dmp from "../../assets/images/dmp.webp";
+
+const heroSlides = [
+  {
+    src: dmp,
+    alt: "Strukturierte Langzeitbetreuung in der Praxis Chadli",
+  },
+];
 
 const dmpTyp1 = [
   {
@@ -175,37 +183,38 @@ export default function DMPDiabetologie() {
   return (
     <>
       {/* Hero */}
-      <section className="leistung-hero">
-        <div className="leistung-hero__bg">
-          <img src={behandlungsraum} alt="DMP-Programme" />
-        </div>
+      <section className="leistung-hero leistung-hero--slider">
         <div className="leistung-hero__overlay" />
         <div className="leistung-hero__deco">
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--1" />
           <div className="leistung-hero__deco-circle leistung-hero__deco-circle--2" />
         </div>
         <div className="leistung-hero__content">
-          <div className="leistung-hero__breadcrumb">
-            <NavLink to="/">Startseite</NavLink>
-            <ChevronRight size={14} />
-            <span>Leistungen</span>
-            <ChevronRight size={14} />
-            <span>DMP-Programme</span>
+          <div className="leistung-hero__text">
+            <div className="leistung-hero__breadcrumb">
+              <NavLink to="/">Startseite</NavLink>
+              <ChevronRight size={14} />
+              <span>Leistungen</span>
+              <ChevronRight size={14} />
+              <span>DMP-Programme</span>
+            </div>
+            <div className="leistung-hero__tag">
+              <ClipboardList size={14} />
+              Strukturierte Behandlung & Langzeitbetreuung
+            </div>
+            <h1 className="leistung-hero__title">
+              DMP – Disease-Management-Programme
+            </h1>
+            <p className="leistung-hero__subtitle">
+              Chronische Erkrankungen erfordern eine langfristige und
+              koordinierte medizinische Betreuung. Im Rahmen der
+              Disease-Management-Programme (DMP) begleiten wir Sie nach den
+              aktuellen medizinischen Leitlinien mit regelmäßigen Kontrollen,
+              individueller Therapie und einer engen Zusammenarbeit mit weiteren
+              Fachärzten.
+            </p>
           </div>
-          <div className="leistung-hero__tag">
-            <ClipboardList size={14} />
-            Strukturierte Behandlung & Langzeitbetreuung
-          </div>
-          <h1 className="leistung-hero__title">
-            DMP – Disease-Management-Programme
-          </h1>
-          <p className="leistung-hero__subtitle">
-            Chronische Erkrankungen erfordern eine langfristige und koordinierte
-            medizinische Betreuung. Im Rahmen der Disease-Management-Programme
-            (DMP) begleiten wir Sie nach den aktuellen medizinischen Leitlinien
-            mit regelmäßigen Kontrollen, individueller Therapie und einer engen
-            Zusammenarbeit mit weiteren Fachärzten.
-          </p>
+          <HeroSlider slides={heroSlides} />
         </div>
       </section>
 
