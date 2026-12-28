@@ -158,9 +158,11 @@ export default function Vita() {
             <div className="team-page-grid team-page-grid--two">
               <div className="team-page-card">
                 <div className="team-page-card__image">
-                  <div className="team-page-card__image-placeholder">
-                    <User size={32} />
-                  </div>
+                  <img
+                    className="team-page-card__img"
+                    src={nawelVita}
+                    alt="Nawel Chiali, Praxismanagerin"
+                  />
                 </div>
                 <div className="team-page-card__body">
                   <h3 className="team-page-card__name">Nawel Chiali</h3>
