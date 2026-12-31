@@ -214,7 +214,7 @@
   }
 
   .team__card-tag {
-    font-size: calc(var(--fs-sm) * 0.9);
+    font-size: calc(var(--fs-base) * 0.9);
   }
 
   .team__subtitle {

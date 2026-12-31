@@ -612,7 +612,7 @@
   }
 
   .praxis-about__inner {
-    gap: var(--section-gap);
+    gap: calc(var(--section-gap) + var(--space-sm));
   }
 
   .praxis-team__header,

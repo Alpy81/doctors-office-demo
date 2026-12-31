@@ -579,7 +579,7 @@
   gap: 10px;
   font-size: var(--fs-sm);
   color: var(--color-text);
-  line-height: 1.6;
+  line-height: 1.2;
 }
 
 .leistung-program__point-dot {
@@ -1063,11 +1063,17 @@
   .leistung-list__text {
     padding-top: 0;
     white-space: pre-line;
+    line-height: 1.1;
   }
 
   .leistung-list__link {
     align-self: flex-start;
     margin-bottom: 0;
+  }
+
+  .leistung-list__content {
+    justify-content: center;
+    gap: 2px;
   }
 
   .leistung-hero__fact {
